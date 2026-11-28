@@ -5,7 +5,8 @@
   "repository": {
     "base_head": "3efb0bd5fa54b48044fef21fc93332781657c355",
     "branch": "main",
-    "taxonomy_version": "1.2.0"
+    "taxonomy_version": "1.2.0",
+    "final_content_commit": "6c487b054f31c3c39bc8110c07ad177e13da7958"
   },
   "search_summary": {
     "dedup_periods": [
@@ -1378,15 +1379,23 @@
       "python tests/build.test.py": "pass: 1 test",
       "local_content_parity": "pass: 10 ordered JSON/HTML/screen entries, with matching dates, titles, summaries, meanings and sources; procurement note appears once in scope only; homepage, archive and search consistent."
     },
-    "public_verification": "pending",
+    "public_verification": "pass: HTTP 200 for the public issue, homepage, archive and search index; canonical content, dates, and source URLs agree for 10 ordered entries; procurement zero-update note appears only once in scope.",
     "template_observation": "网页模板将 SpinFront 品牌和 NMR / EPR Daily Brief · 日期分行；版权文字和纯文本邮箱保留，屏幕版按规则使用合并第一行。"
   },
   "final_review_status": "approved",
   "deployment": {
-    "build": "pending",
-    "pages_deploy": "pending",
+    "build": "success",
+    "pages_deploy": "success",
     "public_issue_url": "https://plastocyanin.org/spinfront/2026-11-29/",
     "public_archive_url": "https://plastocyanin.org/spinfront/",
-    "public_verification": "pending"
+    "public_verification": "pass",
+    "actions_run": 46194874299,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/46194874299",
+    "archive_totals": {
+      "issues": 101,
+      "items": 889
+    },
+    "procurement_display": "no tender; no-update note in scope only",
+    "search_verification": "pass"
   }
 }

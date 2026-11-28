@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-11-29",
+  "scope_note": "截至北京时间 2026-11-29 06:00，优先检查近 24 小时，回扫 11 月 22–28 日。可明确落入 24 小时的合格条目不足 5 条，已启动增强搜索，覆盖国内外专业及高影响期刊、预印本与机构、仪器软件、应用、会议和采购。登记候选中排除历史重复 19 个、日期无法确定 3 个。本期刊发 10 条；论文仅能核到日期，均标注近 7 天扩展。增强后达到 8 条，未启动第二级深度增强。采购与需求动态：本期未检索到新增已核实公告。核查采购意向、需求征集和市场调研、招标和询比、更正、成交、终止及合同，共登记 21 个候选。部分政府采购搜索返回访问提示、合同和意向入口不可读；复查官方列表和东方招标公开接口后，未获取部分线索的原文。已刊公告不重复收录。",
+  "items": [
+    {
+      "item_id": "SF-20261129-01",
+      "report_date": "2026-11-29",
+      "item_no": 1,
+      "title_cn": "约 15 mT 的低场 NMR 谱仪演示受控非门",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "instrumentation",
+        "quantum_spin"
+      ],
+      "sample_systems": [
+        "氟代丙二酸二乙酯"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Masui 等搭建了一台面向学生实验室的低场 NMR 谱仪，使用约 15 mT 的磁体、自制电子学和经 T₁ 调节的氟代丙二酸二乙酯样品，无需液氦环境。实验演示了赝纯态制备和受控非门（CNOT），读出来自大量核自旋产生的横向磁化。",
+      "meaning_cn": "这套装置把低场均匀性、射频控制和弛豫等待时间纳入同一个教学实验。复现实验时，可先验证单自旋旋转，再比较受控操作前后的输出谱；样品从高度混合态出发，宏观读出只能验证演示逻辑，不能由此推断可扩展量子计算性能。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108205",
+      "doi": "10.1016/j.jmr.2026.108205",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-02",
+      "report_date": "2026-11-29",
+      "item_no": 2,
+      "title_cn": "600 MHz ¹H qNMR 定量牙科树脂的可萃取单体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "polymers",
+        "quality_control"
+      ],
+      "sample_systems": [
+        "牙科甲基丙烯酸酯树脂",
+        "Bis-GMA",
+        "TEGDMA"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Ahmed 等用 600 MHz ¹H qNMR 测定固化牙科树脂经 75% 乙醇水溶液萃取后的两种残余单体，结合可溯源外标和残余溶剂内标开展绝对定量。与未添加对照相比，含原花青素的配方释放到萃取液中的两种单体减少，检测达到低微克量级。",
+      "meaning_cn": "外标结合溶剂峰可减少向样品加标所需的步骤。换新配方时，仍需核查定量峰重叠、萃取回收率和测量不确定度；乙醇强化萃取给出的是规定条件下的可提取量，不能直接换算为口腔中的实际释放或暴露。",
+      "publication_date": "2026-11-24",
+      "time_scope": "7d_extension",
+      "source": "Dental Materials",
+      "url": "https://doi.org/10.1016/j.dental.2026.11.003",
+      "doi": "10.1016/j.dental.2026.11.003",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-03",
+      "report_date": "2026-11-29",
+      "item_no": 3,
+      "title_cn": "多相 NMR 区分脂质纳米颗粒内脂质的化学环境",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multidimensional_nmr",
+        "dosy",
+        "cpmg"
+      ],
+      "application_ids": [
+        "pharma"
+      ],
+      "sample_systems": [
+        "脂质纳米颗粒",
+        "可离子化脂质",
+        "PEG 脂质"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Sakhaii 等用扩散过滤的 perfect-echo CPMG、HSQC 和 HSQC-iDOSY 分析脂质纳米颗粒原配方。弛豫与扩散读出区分了多个可离子化脂质群体。半定量 HSQC 估计，在所研究配方中，约 7%–30% 的可离子化脂质位于颗粒表面。",
+      "meaning_cn": "同一样品上联用扩散过滤和 T₂ 测量，可以检查峰强变化来自颗粒相关群体比例，还是不同运动环境导致的弛豫差别。表面比例依赖 HSQC 传递、峰归属和配方条件；跨配方比较前应验证响应因子。这是预印本，尚未经同行评审。",
+      "publication_date": "2026-11-27",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-11677250/v1",
+      "doi": "10.21203/rs.3.rs-11677250/v1",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-04",
+      "report_date": "2026-11-29",
+      "item_no": 4,
+      "title_cn": "钒酰中心 EPR 参数可约束硅表面配位模型",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "sample_systems": [
+        "钒酰酞菁",
+        "水合钒酰离子",
+        "SBA-15 负载钒氧"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Tiryaki 等用密度泛函计算，将钒酰中心的 g 张量和 ⁵¹V 超精细张量与既有 EPR 数据对照。三点锚定的四面体模型给出 g∥ 约 1.88，低于 SBA-15 负载样品的实测值 1.939；加入第四个赤道氧供体后，模型与实测更接近。",
+      "meaning_cn": "对负载钒酰中心归属时，g∥ 与 ⁵¹V 超精细可先筛去不合适的配位数；多个四配位模型若给出接近的参数，可再看 ²⁹Si 或 ¹H 耦合是否有辨别力。这里的判别主要来自计算与已有谱学比对，未以新实验证实每种供体；稿件为预印本。",
+      "publication_date": "2026-11-27",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-11774098/v1",
+      "doi": "10.21203/rs.3.rs-11774098/v1",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-05",
+      "report_date": "2026-11-29",
+      "item_no": 5,
+      "title_cn": "7 T ¹H MRS 记录单次头球前后的运动皮层代谢物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "life_science"
+      ],
+      "sample_systems": [
+        "初级运动皮层",
+        "N-乙酰天冬氨酸"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Patel 等在 20 名受试者完成 20 次受控头球前后，用 7 T ¹H MRS 测量初级运动皮层。三次采样中，N-乙酰天冬氨酸（NAA）在第二个事后时点高于基线和第一个事后时点；其余被测代谢物未见显著变化，结果来自预印本。",
+      "meaning_cn": "结果说明取谱时点可能影响能否观察到 NAA 差异。设计复测时，应保持体素放置、扫描时点和定量质控一致，并采用对照条件检验时间或任务效应。小样本的短时浓度变化不足以判断长期损伤，也不能作为临床判定依据。",
+      "publication_date": "2026-11-27",
+      "time_scope": "7d_extension",
+      "source": "medRxiv",
+      "url": "https://doi.org/10.64898/2026.11.25.26368938",
+      "doi": "10.64898/2026.11.25.26368938",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-06",
+      "report_date": "2026-11-29",
+      "item_no": 6,
+      "title_cn": "用已有 NMR 耦合和峰位重建 Aβ₁–₄₀ 单体局部构象",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "sample_systems": [
+        "水中 Aβ₁–₄₀ 单体"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Schweitzer-Stenner 等重分析已有的 Aβ₁–₄₀ 单体 NMR 标量耦合、NOE 和化学位移，将各残基的 Ramachandran 分布表示为多个二维高斯分量。结果显示，多聚脯氨酸 II 型倾向总体仍占优势，部分位置更常采样 β 链或右手螺旋构象。",
+      "meaning_cn": "把不同类型的 NMR 约束联合拟合，有助于判断少量瞬态二级结构是否与数据相容。比较不同序列或溶剂时，可检查多套构象分布是否同样能解释观测值；残基间关联和盐桥比例受模型约束，不能当作直接测得的结构占比。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry B",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c05857",
+      "doi": "10.1021/acs.jpcb.6c05857",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-07",
+      "report_date": "2026-11-29",
+      "item_no": 7,
+      "title_cn": "¹⁹F NMR 用游离探针读出过氧化氢",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "sample_systems": [
+        "游离含氟探针",
+        "过氧化氢",
+        "稀释人血清"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Regan 等在 DNA 四链体上验证过氧化氢触发的荧光响应，并用相应的游离染料测试独立的 ¹⁹F NMR 读出。结合稳态自由进动和时域拟合，研究用 10 μM 探针在缓冲重水和含 5% 人血清的体系中检出 100 μM 过氧化氢。",
+      "meaning_cn": "设计双读出对照时，应分别验证游离探针的氟谱和 DNA 构建体的荧光，二者的灵敏度与基质依赖不能互换。报告检出能力时需注明探针浓度、血清比例和采集处理方法；在稀释血清中检出一个浓度并不等同于获得检出限。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Bioconjugate Chemistry",
+      "url": "https://doi.org/10.1021/acs.bioconjchem.6c00522",
+      "doi": "10.1021/acs.bioconjchem.6c00522",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-08",
+      "report_date": "2026-11-29",
+      "item_no": 8,
+      "title_cn": "二维 HSQC 追踪超临界处理后木质素连接键变化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "sample_systems": [
+        "大麻木质素",
+        "超临界二氧化碳–乙醇–水体系"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等比较超临界二氧化碳–乙醇–水处理下的木质素反应模拟和二维 HSQC 信号。升高实测处理温度后，β-O-4 链接的相对信号减弱，缩合型紫丁香基相关信号增强。作者用谱学变化约束反应路径解释，用模拟分析断键、碎裂和缩合的先后。",
+      "meaning_cn": "比较处理强度时，可用同一采集条件与归一化口径跟踪既有交叉峰，避免把弱峰变化直接当成绝对产率。模拟中的加热条件不能换算成实验温度，交叉峰也不直接给出反应时间；该工作尚处于预印本阶段。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-11779485/v1",
+      "doi": "10.21203/rs.3.rs-11779485/v1",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-09",
+      "report_date": "2026-11-29",
+      "item_no": 9,
+      "title_cn": "天然产物立体化学综述比较 NMR 与手性光谱证据",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "sample_systems": [
+        "手性天然产物"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "review",
+      "summary_cn": "de A Cardoso 等梳理天然产物从相对构型到绝对构型的判定流程，对比 J 耦合、NOE/ROE、残余偶极耦合与残余化学位移各向异性，并结合手性光谱与计算。综述强调，柔性或复杂分子仍可能得到不一致的归属，需要用独立读出排除替代构型。",
+      "meaning_cn": "可先用局部距离和耦合约束筛排相对构型，再用各向异性约束或手性光谱区分剩余候选。报告结论时应说明构象采样、计算和溶液条件；每项方法对应不同的观测量，单一拟合分数不足以完成绝对构型归属。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Natural Product Reports",
+      "url": "https://doi.org/10.1039/d6np00079g",
+      "doi": "10.1039/d6np00079g",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    },
+    {
+      "item_id": "SF-20261129-10",
+      "report_date": "2026-11-29",
+      "item_no": 10,
+      "title_cn": "砾岩岩心用分段标定将 T₂ 谱换算为孔径分布",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "sample_systems": [
+        "佳木河组致密砾岩岩心"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等用高压压汞测量准噶尔盆地佳木河组致密砾岩孔径，并与核磁 T₂ 谱对照。压汞显示孔半径主要在 0.005–4 μm；研究按孔径区段拟合 T₂ 与孔半径的幂律关系，再用标定结果估计岩心中不同尺度孔隙的分布。",
+      "meaning_cn": "同一岩样上先用独立孔径数据校准，再检验各段 T₂ 换算关系，比直接套用单一系数更容易发现偏差。换矿物组成或润湿性时，表面弛豫与孔喉连通性可能改变，原标定关系应在新岩心及饱和条件下复验。",
+      "publication_date": "2026-11-25",
+      "time_scope": "7d_extension",
+      "source": "Applied Sciences",
+      "url": "https://doi.org/10.3390/app162311707",
+      "doi": "10.3390/app162311707",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "report_file": "SpinFront_2026-11-29.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。核查采购意向、需求征集和市场调研、招标和询比、更正、成交、终止及合同，共登记 21 个候选。部分政府采购搜索返回访问提示、合同和意向入口不可读；复查官方列表和东方招标公开接口后，未获取部分线索的原文。已刊公告不重复收录。",
+    "checked_at": "2026-11-29T06:00:00+08:00",
+    "registered_candidates": 21
+  }
+}

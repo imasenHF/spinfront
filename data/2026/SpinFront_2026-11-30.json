@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-11-30",
+  "scope_note": "截至北京时间 2026-11-30 06:00，优先核查近 24 小时，回扫 11 月 23–29 日。可确认在 24 小时内发布的合格资讯不足 5 条，已启动增强搜索，覆盖国内外专业及高影响期刊、预印本与机构、仪器软件、应用、会议和采购。登记候选中排除历史重复 20 个、首发日期无法确定 3 个。最终刊发 10 条（9 条学术资讯、1 条软件更新），日期可核但首发时刻未确认，统一标注近 7 天扩展。增强后超过 8 条，无需进入第二级深度增强。采购与需求动态：本期未检索到新增已核实公告。专项核查意向、需求调查与市场调研、招标与询比、更正、成交、终止及合同，共登记 18 个候选。已核对东方招标公开接口和深圳大学等官方列表；部分政府采购搜索、意向和合同入口受限，未核实原文的线索未收录。",
+  "items": [
+    {
+      "item_id": "SF-20261130-01",
+      "report_date": "2026-11-30",
+      "item_no": 1,
+      "title_cn": "MolDraw 发布浏览器端一维与二维 NMR 处理组件",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spectral_processing",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [],
+      "sample_systems": [
+        "一维和二维 NMR 原始数据"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "product_software",
+      "summary_cn": "MolDraw 发布 NMR Processing 组件。厂商说明称，它可读取 Bruker、Agilent/Varian、JEOL Delta 和 Magritek Spinsolve 原始数据，以及 JCAMP-DX 谱；支持傅里叶变换、相位和基线校正、峰表与积分，并可显示 HSQC、HMBC 等二维等高线图。",
+      "meaning_cn": "可把同一组原始数据分别交给浏览器组件与现有软件，核对化学位移参照、相位、积分边界和二维交叉峰后，再复用自动生成的实验描述。公告中的兼容性和本地处理声明来自厂商，不能替代在本实验室数据上的验证。",
+      "publication_date": "2026-11-27",
+      "time_scope": "7d_extension",
+      "source": "MolDraw 官方更新",
+      "url": "https://www.moldraw.com/updates/november-2026-new-add-on-nmr-processing-from-raw-data-to-the-text-for-your-paper/",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-02",
+      "report_date": "2026-11-30",
+      "item_no": 2,
+      "title_cn": "室温 EPR 从氧化石墨烯背景中分离自旋探针",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_probe",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "sample_systems": [
+        "氧化石墨烯膜",
+        "顺磁探针"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Slivin 等开发室温 EPR 谱分析方法，用加权最小二乘从氧化石墨烯膜较强的本征信号中提取较弱的自旋探针成分。与此前低温方案相比，室温探针谱线更窄、角度依赖更明显，研究据此估算膜内氧化石墨烯片层的取向有序程度。",
+      "meaning_cn": "沿多个取向采集谱图，可检查弱探针的角度变化是否足以约束拟合。母膜本征信号较强时，应先用未加探针的膜核对背景谱形，避免把背景残差当成取向变化。结论基于探针与膜的相互作用，换膜或换探针时需重新验证。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "Structural Chemistry",
+      "url": "https://doi.org/10.1007/s11224-026-02962-8",
+      "doi": "10.1007/s11224-026-02962-8",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-03",
+      "report_date": "2026-11-30",
+      "item_no": 3,
+      "title_cn": "600 MHz ¹H qNMR 同时测定诺丽果的多种成分",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "natural_products",
+        "quality_control"
+      ],
+      "sample_systems": [
+        "诺丽果",
+        "商品植物制剂",
+        "马来酸内标"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "研究团队以马来酸为内标，在 600 MHz 谱仪上对诺丽果粗提物与商品制剂开展 ¹H qNMR 分析。通过目标质子峰与内标峰的积分比，在甲醇提取物中定量东莨菪内酯、熊果酸等成分，并用所选标志物核查定量响应的线性。",
+      "meaning_cn": "多组分同步定量时，可为每种成分指定可分辨的峰和对应质子数，再核实商品制剂的辅料是否干扰积分。原研究在线性验证范围内支持这些标志物；换提取溶剂或产品基质后，应再验证峰归属、回收率与弛豫条件。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70160",
+      "doi": "10.1002/mrc.70160",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-04",
+      "report_date": "2026-11-30",
+      "item_no": 4,
+      "title_cn": "TD-NMR 比较含蜡原油分子运动与低温凝胶化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "td_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "sample_systems": [
+        "含蜡原油",
+        "正构烷烃混合物",
+        "石油蜡"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Pereira 等用 TD-NMR 测量石蜡混合物、石油蜡和原油的 ¹H T₂ 分布，并用强度加权的对数平均 T₂ 描述分子运动。部分原油的高温弛豫读出与低温流变存在表观关联，但扩大样品范围后，凝胶温度和屈服应力的趋势未能保持。",
+      "meaning_cn": "用 T₂ 比较油样时，应同步控制温度、冷却和剪切历史，并记录蜡、极性组分等组成差异。此处 40 °C 的弛豫参数和 4 °C 的屈服测量用途不同；现有数据可提示哪些油样需要复测，尚不足以代替低温流变测试。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.6c11489",
+      "doi": "10.1021/acsomega.6c11489",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-05",
+      "report_date": "2026-11-30",
+      "item_no": 5,
+      "title_cn": "130 GHz 瞬态 EPR 区分光系统 I 的自由基对",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "time_resolved_epr"
+      ],
+      "application_ids": [
+        "photocatalysis"
+      ],
+      "sample_systems": [
+        "光系统 I–铂纳米颗粒",
+        "自旋相关自由基对"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Utschig 等比较电子传递链长度不同的光系统 I–铂纳米颗粒复合体系，用 130 GHz D 波段瞬态 EPR 在氘代样品中分辨不同分支的自由基对。100 K 下，铂颗粒缔合抑制可逆自由基对形成；传递链缩短时，室温催化产氢却仍下降。",
+      "meaning_cn": "瞬态 EPR 可区分特定分支的自由基对及其动力学变化。比较各复合体系时，需保持光激发和铂颗粒条件可比；100 K 的电荷转移证据不能直接外推到室温产氢，仍须与常温光催化结果分别对照。",
+      "publication_date": "2026-11-27",
+      "time_scope": "7d_extension",
+      "source": "Chemical Science",
+      "url": "https://doi.org/10.1039/d6sc06875h",
+      "doi": "10.1039/d6sc06875h",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-06",
+      "report_date": "2026-11-30",
+      "item_no": 6,
+      "title_cn": "EPR 约束开壳层亚乙烯基金属配合物的自旋归属",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "sample_systems": [
+        "铱、钌和锇配合物",
+        "亚乙烯基配体"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Wong 等分离了含末端 N 杂环亚乙烯基配体的铱、钌和锇开壳层配合物，并用电子顺磁共振、计算与反应性证据比较自旋分布。铱和钌配合物获得了晶体结构，几类证据共同表明，未配对电子主要分布在亚乙烯基配体上。",
+      "meaning_cn": "在判定开壳层配合物的自旋位于金属还是配体时，可把 EPR 读出与晶体结构、计算的自旋密度和反应性对照。这里的结论限定在所研究配合物及惰性条件下；EPR 单独不能确定所有样品的结构，也不宜从可分离性推断其空气稳定性。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.2784595",
+      "doi": "10.1002/anie.2784595",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-07",
+      "report_date": "2026-11-30",
+      "item_no": 7,
+      "title_cn": "核磁与温变红外解析二氧化硅–硅橡胶界面",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "sample_systems": [
+        "二氧化硅",
+        "硅橡胶界面层"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Huang 等用高分辨 NMR、二维低场 NMR 和温变红外比较二氧化硅–硅橡胶界面，识别表面羟基与聚合物骨架氧之间的氢键。研究报告，在聚合物苯基含量为 9.5 mol% 时，改变二氧化硅表面羟基密度，界面层厚度由约 4.1 nm 增至约 13.2 nm。",
+      "meaning_cn": "可用高分辨谱跟踪局部化学环境，用低场测量比较链段运动，再与温变红外和显微结果交叉核查。换填料或改变苯基比例时，界面读出会受两者共同影响；不能把界面层厚度归为单一核磁峰的直接测量。",
+      "publication_date": "2026-11-25",
+      "time_scope": "7d_extension",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2619821123",
+      "doi": "10.1073/pnas.2619821123",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-08",
+      "report_date": "2026-11-30",
+      "item_no": 8,
+      "title_cn": "²H 固体 NMR 与衍射解析分子齿轮的 120° 转动",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "sample_systems": [
+        "Au(I) 配合物晶体",
+        "分子转子网络"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Yamamoto 等在晶体中构建基于 Au(I) 配合物的二维分子齿轮网络，用 ²H 固体 NMR、单晶衍射和时间分辨温变衍射考察加热后的运动。多种读出共同支持转子发生 120° 的位点交换，并显示二维网络中相邻转动存在相关性。",
+      "meaning_cn": "²H 固体谱可对局部转子交换给出动力学约束，温变衍射则补充晶体内不同位点的信息。要区分各自跳转与相邻转子协同运动，需将谱线变化与结构及计算对照，不能仅凭一个变窄的谱峰确认二维协同机制。",
+      "publication_date": "2026-11-25",
+      "time_scope": "7d_extension",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2605532123",
+      "doi": "10.1073/pnas.2605532123",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-09",
+      "report_date": "2026-11-30",
+      "item_no": 9,
+      "title_cn": "用组分模型重建稠油储层的全水饱和 T₂ 谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "sample_systems": [
+        "疏松砂岩岩心",
+        "稠油",
+        "地层核磁测井"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Deng 等比较九块疏松砂岩岩心在不同流体状态下的 NMR T₂ 谱，并用分量模型重建等效全水饱和谱。稠油使部分中、长 T₂ 信号移向短 T₂；固定参数后的额外岩心试验能恢复部分信号，但明显低估了自由流体贡献。",
+      "meaning_cn": "解释稠油层测井时，可将谱形恢复用于检验中长 T₂ 信号受压缩的可能，再与孔隙度、电阻率或独立岩心结果对照。模型在中小孔占优的多峰谱上表现较好；遇到宽谱或长 T₂ 占优的样品，应单独核查可动流体量。",
+      "publication_date": "2026-11-29",
+      "time_scope": "7d_extension",
+      "source": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-026-82326-8",
+      "doi": "10.1038/s41598-026-82326-8",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    },
+    {
+      "item_id": "SF-20261130-10",
+      "report_date": "2026-11-30",
+      "item_no": 10,
+      "title_cn": "EPR 定量纳米金刚石 NV⁻ 中心的电荷态变化",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "sample_systems": [
+        "纳米金刚石",
+        "带负电氮空位中心"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Gulka 等比较不同表面终止状态的纳米金刚石，用 EPR 定量带负电的氮空位中心（NV⁻）。研究在氟终止样品中测得约三倍的 NV⁻ 浓度，并经谱成分分解估计其比例约为 94%，高于酸氧化对照的约 57%；光学亮度也随之变化。",
+      "meaning_cn": "比较量子传感颗粒时，可把自旋浓度、荷电比例与单颗粒亮度、T₁ 分开报告。荧光增强可能同时受表面态与光学条件影响，不能直接换算为 NV⁻ 数量。跨批次比较时，应记录粒径分布和谱分解的参照条件。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.78782",
+      "doi": "10.1002/advs.78782",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "report_file": "SpinFront_2026-11-30.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。专项核查意向、需求调查与市场调研、招标与询比、更正、成交、终止及合同，共登记 18 个候选。已核对东方招标公开接口和深圳大学等官方列表；部分政府采购搜索、意向和合同入口受限，未核实原文的线索未收录。",
+    "checked_at": "2026-11-30T06:00:00+08:00",
+    "registered_candidates": 18
+  }
+}

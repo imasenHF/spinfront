@@ -5,7 +5,8 @@
   "repository": {
     "base_head": "752767a15fa77e78008c00fcd2152b9909108b0f",
     "branch": "main",
-    "taxonomy_version": "1.2.0"
+    "taxonomy_version": "1.2.0",
+    "final_content_commit": "c34490f43878770c1e3faad4e52a37e84e37c7be"
   },
   "search_summary": {
     "dedup_periods": [
@@ -1450,15 +1451,23 @@
       "python tests/build.test.py": "pass; 1 case",
       "local_content_parity": "pass; 10 ordered JSON, HTML and screen records; full text, date, source links and titles match; no-update procurement note appears in scope only; archive/search verified."
     },
-    "public_verification": "pending",
+    "public_verification": "pass: public issue, archive homepage, archive index and search index HTTP 200; 10 ordered entries match titles, dates, full texts and primary source URLs; scope-only zero-update procurement note.",
     "template_observation": "当前页脚把 SpinFront 品牌单独显示于日报名与日期上方；版权文字和纯文本邮箱存在。屏幕版按规范合并标题行；日常发布不改模板。"
   },
   "final_review_status": "approved",
   "deployment": {
-    "build": "pending",
-    "pages_deploy": "pending",
+    "build": "success",
+    "pages_deploy": "success",
     "public_issue_url": "https://plastocyanin.org/spinfront/2026-11-30/",
     "public_archive_url": "https://plastocyanin.org/spinfront/",
-    "public_verification": "pending"
+    "public_verification": "pass",
+    "actions_run": 46316478813,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/46316478813",
+    "archive_totals": {
+      "issues": 102,
+      "items": 899
+    },
+    "procurement_display": "no tender; status in scope only",
+    "search_verification": "pass"
   }
 }

@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-01",
+  "scope_note": "截至北京时间 2026-12-01 06:00，优先核查近 24 小时，回扫 11 月 24–30 日。可确认首发时刻在近 24 小时的合格条目不足 5 条，已启动增强搜索，覆盖国内外专业及高影响期刊、预印本、机构、仪器软件、应用、会议和采购。登记候选中排除历史重复 16 个、首发日期未能确定 3 个。最终刊发 10 条（8 条学术资讯、1 条设施动态、1 条应用说明），均标为近 7 天扩展；未触发第二级深度增强。采购与需求动态：本期未检索到新增已核实公告。按意向、需求调查、市场调研、招标和询比、变更、结果、终止及合同核查，共登记 18 个候选。怀柔实验室新疆研究院的核磁测试废标和茂名石化核磁仪询比仍未取得原文；已核到的往期公告不重复收录。",
+  "items": [
+    {
+      "item_id": "SF-20261201-01",
+      "report_date": "2026-12-01",
+      "item_no": 1,
+      "title_cn": "选择性氢极化让台式谱仪读出天然丰度 ¹³C",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [
+        "polarization_transfer"
+      ],
+      "application_ids": [],
+      "sample_systems": [
+        "天然同位素丰度的混合物"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Hehir 等将射频 SABRE 用于台式核磁，选择性增强与 ¹³C 直接成键的 ¹H，再将极化转移到 ¹³C。原位 ¹H 信号最高增强 467 倍，在不到 90 秒内获得信噪比最高 163 的天然丰度 ¹³C 谱。混合物中部分重叠的质子信号可共同激发，再由碳谱区分。",
+      "meaning_cn": "对台式设备上质子峰重叠的混合物，可比较同一样品增敏与未增敏的碳谱，记录采集时间、碳峰归属和噪声窗口。增益取决于极化转移及交换条件；最高信噪比不能作为任意化合物的性能指标，也不能直接用增强峰积分定量。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry Letters",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03142",
+      "doi": "10.1021/acs.jpclett.6c03142",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-02",
+      "report_date": "2026-12-01",
+      "item_no": 2,
+      "title_cn": "NMR 与 EPR 联合解析氮氧自由基氧化后的异构化",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "sample_systems": [
+        "二芳基吡咯烷氮氧自由基",
+        "机械互锁轮烷"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Sardu 等比较二芳基吡咯烷氮氧自由基与其机械互锁衍生物，发现氧化为氧铵离子时伴随立体异构化。NMR、EPR 和对照实验共同支持顺反异构体间存在动态平衡；作者认为，可逆 C–N 键断裂和瞬态碳正离子是最可能的解释。",
+      "meaning_cn": "体系同时改变氧化态和构型时，可分别用 EPR 追踪顺磁物种、用 NMR 比较可分辨的构型，再对照互锁与非互锁分子。顺反平衡是几条证据共同支持的结论；所提碳正离子是机理解释，不能写成通过 EPR 直接观测到。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1021/acs.joc.6c02191",
+      "doi": "10.1021/acs.joc.6c02191",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-03",
+      "report_date": "2026-12-01",
+      "item_no": 3,
+      "title_cn": "双平面微线圈支撑 100 nT 超低场 NMR 测量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "instrumentation"
+      ],
+      "sample_systems": [
+        "SERF 原子磁力计",
+        "双平面补偿线圈",
+        "水与硫酸铜溶液"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Chen 等将三轴磁场补偿线圈布置在两个平面上，集成到紧凑的 SERF 原子磁力计探头中。线圈标定值低于仿真；集成系统在 1 kHz 调制下的噪声底为 38 fT/√Hz，并在 100 nT 下分辨水质子进动，测到低至 50 μM 的硫酸铜弛豫系列。",
+      "meaning_cn": "小型化后，线圈常数应以整机标定值为准，并与场均匀性和磁屏蔽一起核查。38 fT/√Hz 是磁场噪声谱密度，50 μM 是所测弛豫系列的最低浓度；两者分别描述传感器噪声和样品测试范围，不能互相代替。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Micromachines",
+      "url": "https://doi.org/10.3390/mi17121401",
+      "doi": "10.3390/mi17121401",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-04",
+      "report_date": "2026-12-01",
+      "item_no": 4,
+      "title_cn": "20 mK 微波腔谱识别氟化钙中的顺磁杂质",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "sample_systems": [
+        "掺杂氟化钙晶体",
+        "Mn²⁺ 杂质"
+      ],
+      "instrument_component_ids": [
+        "resonator"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Samuels 等在 20 mK 下记录回音壁微波腔模的频率和线宽随磁场的变化，并与质谱结果比较。在掺钍氟化钙中，分辨出的 ⁵⁵Mn 超精细结构支持 Mn²⁺ 归属；对应锰浓度低于所用质谱的 0.15 ppm 检出限。",
+      "meaning_cn": "腔模的频率与线宽可同时约束自旋跃迁的交叉场；若要把微弱响应归为某种杂质，仍应核对 g 值、超精细结构及晶位。极低温布居有助辨别超精细常数符号；检测限依赖腔模耦合和样品条件。这是预印本。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.35626",
+      "doi": "10.48550/arxiv.2611.35626",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-05",
+      "report_date": "2026-12-01",
+      "item_no": 5,
+      "title_cn": "自旋捕获 EPR 与 ¹⁵N NMR 区分两类电合成路径",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "electrosynthesis"
+      ],
+      "sample_systems": [
+        "铜–钨单原子催化体系",
+        "含氮中间体"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Medigodella 等比较铜–钨单原子催化体系在恒定和脉冲电位下的尿素生成。自旋捕获 EPR、原位红外与 ¹⁵N NMR 共同支持两种路径：恒定电位下产物主要在电解后增加，脉冲电位下则主要在电解期间经界面偶联生成。",
+      "meaning_cn": "取样时点本身可改变对反应路径的判断。比较脉冲与恒电位时，可分别记录反应中和断电后的谱与产物，再核对自由基加合物、同位素氮信号和红外变化。文中未直接检出氰酸根，不能用它作为已确定的中间体。",
+      "publication_date": "2026-11-29",
+      "time_scope": "7d_extension",
+      "source": "Small Methods",
+      "url": "https://doi.org/10.1002/smtd.71231",
+      "doi": "10.1002/smtd.71231",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-06",
+      "report_date": "2026-12-01",
+      "item_no": 6,
+      "title_cn": "北京化工大学与国仪量子成立 EPR 联合实验室",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "sample_systems": [
+        "EPR300 连续波谱仪",
+        "联合实验室"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "funding_facility",
+      "summary_cn": "北京化工大学分析测试中心与国仪量子于 11 月 25 日揭牌联合实验室，厂商于 11 月 27 日发布公告。合作依托中心引入的 EPR300 系列连续波谱仪，安排上机培训，并计划在典型科研样品上验证测试流程和开发应用方法。",
+      "meaning_cn": "对公共测试平台，可把上机培训与方法验证分开记录：前者核对样品处理、谱仪操作和数据采集，后者留存代表样品的重复性、背景及条件变化。公开消息确认了平台和培训，也说明了后续安排，并未公布新的性能验收数据。",
+      "publication_date": "2026-11-27",
+      "time_scope": "7d_extension",
+      "source": "国仪量子｜联合实验室公告",
+      "url": "https://www.ciqtek.com/news/news.html?id=e9253819-51e0-4da3-abc3-0197d2463494",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-07",
+      "report_date": "2026-12-01",
+      "item_no": 7,
+      "title_cn": "国仪量子发布食品辐照痕迹的 EPR 应用说明",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "food_agriculture"
+      ],
+      "sample_systems": [
+        "结晶糖",
+        "纤维素",
+        "含骨食品"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "application_note",
+      "summary_cn": "国仪量子发布 EPR 应用说明，比较纤维素、结晶糖与骨矿物中的稳定辐照信号，分别对应干燥植物、富糖样品和含骨食品。文章强调应结合样品基质辨认特征谱形：同一强度或单一谱型无法作为所有样品的判定依据。",
+      "meaning_cn": "设计筛查流程时，可按基质选择代表样品和已知未辐照对照，先核对背景峰和谱形，再比较强度。干燥样品中可保留的自由基信号不适合直接外推到高含水样品；厂商说明给出应用边界，没有为不同样品建立统一检出限。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "国仪量子｜官方应用说明",
+      "url": "https://www.ciqtekglobal.com/epr-spectroscopy-for-detecting-irradiation-signatures-in-food-and-herbal-materials_n392",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-08",
+      "report_date": "2026-12-01",
+      "item_no": 8,
+      "title_cn": "500 MHz ¹H qNMR 与液相色谱交叉核查八角成分",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "natural_products",
+        "quality_control"
+      ],
+      "sample_systems": [
+        "八角果实",
+        "反式茴香脑",
+        "莽草酸"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Lohote 等用 500 MHz ¹H qNMR 和反相液相色谱，测定八角果实中的反式茴香脑与莽草酸。两者分别在正庚烷和甲醇提取物中测定，核磁采用内标定量；研究在验证条件下报告日内和日间相对标准偏差均低于 2%。",
+      "meaning_cn": "对两个性质不同的目标物，可分别核对各提取体系的回收及定量峰干扰，再用色谱结果交叉检查。低于 2% 描述重复测定的离散程度，不能当作与另一方法的偏差，也不能直接用来判断其他产地或加工样品的准确度。",
+      "publication_date": "2026-11-29",
+      "time_scope": "7d_extension",
+      "source": "Separation Science Plus",
+      "url": "https://doi.org/10.1002/sscp.70350",
+      "doi": "10.1002/sscp.70350",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-09",
+      "report_date": "2026-12-01",
+      "item_no": 9,
+      "title_cn": "三共振 NMR 完成 TrkA 胞外片段主链归属",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "sample_systems": [
+        "人",
+        " ",
+        "T",
+        "r",
+        "k",
+        "A",
+        " ",
+        "d",
+        "5",
+        "–",
+        "近",
+        "膜",
+        "区",
+        "重",
+        "组",
+        "结",
+        "构",
+        "域"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Bedanokova 等以异核三共振实验归属人 TrkA 配体结合域和胞外近膜区的 ¹H、¹³C、¹⁵N 主链信号。120 个预期非脯氨酸残基中，116 个得到酰胺归属；近膜区为 26/27。化学位移分析显示，近膜区多呈无规卷曲倾向。",
+      "meaning_cn": "较完整的残基归属便于定位后续滴定或动力学实验中的峰位和强度变化。近膜区仍有少数较弱信号，比较条件时宜检查谱峰重叠与交换；重组胞外片段的构象倾向不等同于膜环境中完整受体的结构。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Biomolecular NMR Assignments",
+      "url": "https://doi.org/10.1007/s12104-026-10291-4",
+      "doi": "10.1007/s12104-026-10291-4",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    },
+    {
+      "item_id": "SF-20261201-10",
+      "report_date": "2026-12-01",
+      "item_no": 10,
+      "title_cn": "真实谱验证显示合成 MRS 训练数据泛化有限",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "sample_systems": [
+        "脑部磁共振波谱",
+        "INTERPRET 数据库"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Mac Cárthaigh 等用凸非负矩阵分解生成合成脑部磁共振谱，比较真实数据、合成数据及两者混合训练。仅用合成谱训练的模型在外部队列平均准确率为 0.47，真实谱训练为 0.84；在真实训练集中加合成谱，外部准确率未显著改善。",
+      "meaning_cn": "评估波谱增强算法时，可以同时比较相同病例的谱形保真度和独立中心的分类结果。合成谱容易被模型正确分类，并不能证明它覆盖真实样品的变异。结果来自特定分解方法、分类器和队列，且目前是预印本。",
+      "publication_date": "2026-11-25",
+      "time_scope": "7d_extension",
+      "source": "medRxiv",
+      "url": "https://doi.org/10.64898/2026.11.24.26368829",
+      "doi": "10.64898/2026.11.24.26368829",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "report_file": "SpinFront_2026-12-01.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。按意向、需求调查、市场调研、招标和询比、变更、结果、终止及合同核查，共登记 18 个候选。怀柔实验室新疆研究院的核磁测试废标和茂名石化核磁仪询比仍未取得原文；已核到的往期公告不重复收录。",
+    "checked_at": "2026-12-01T06:00:00+08:00",
+    "registered_candidates": 18
+  }
+}

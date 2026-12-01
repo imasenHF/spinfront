@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-02",
+  "scope_note": "截至 2026-12-02 06:00（北京时间），优先核查过去 24 小时，回扫 2026-11-25 至 12-01。常规检索可确认落在 24 小时内的资讯不足 5 条，已启动增强搜索，分查 NMR/EPR 专业和高影响期刊、预印本、国内外仪器软件与应用、会议培训和采购。对照最近 7 期及全库归档，排除 18 个已登记重复候选，另有 3 条论文候选因首次公开日期无法核实而排除。采购专项登记 18 份候选，确认 3 份新公告，其余排除；部分政府关键词检索限流、区域和企业采购详情未能读取。本期共 10 条：9 条研究资讯（近7天扩展）和 1 条采购汇总（近24小时，含 3 份公告）。",
+  "items": [
+    {
+      "item_id": "SF-20261202-01",
+      "report_date": "2026-12-02",
+      "item_no": 1,
+      "title_cn": "EPR 与晶体结构共同验证稳定四自由基",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "带电四芳基乙烯衍生物",
+        "稳定四自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tang 等结合 EPR、单晶衍射与计算，追踪质子化四芳基乙烯衍生物受光后形成的稳定四自由基。EPR 为开壳层物种提供证据，晶体结构显示中心碳碳键伸长至约 1.50 Å，氯离子和硝酸根体系的骨架扭转角分别约为 59° 和 90°。计算支持正电荷参与稳定这种状态。",
+      "meaning_cn": "在比较不同反离子时，可把 EPR 的未成对电子信号与同一盐的晶体键长、扭转角分别记录，再判断构象和开壳层特征是否同时改变。约 1.50 Å 及扭转角是晶体结构量，不是 EPR 测得的距离；谱线强度也不能单独确定四个自旋的耦合方式。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79015-5",
+      "doi": "10.1038/s41467-026-79015-5",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-02",
+      "report_date": "2026-12-02",
+      "item_no": 2,
+      "title_cn": "顺磁弛豫编辑分离细胞外基质的固体 NMR 信号",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "paramagnetic_nmr",
+        "cross_polarization"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "同位素标记细胞外基质",
+        "膜定位钆配合物",
+        "胶原"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Dillon 等将钆顺磁剂定位到磷脂膜，用弛豫增强和交叉极化编辑抑制细胞内信号。¹H、³¹P 的纵向弛豫加快，¹³C 的旋转坐标系弛豫也增强；体外同位素标记基质中的细胞外胶原峰得以保留。去细胞对照用于区分膜附近的猝灭和基质本身的变化。",
+      "meaning_cn": "对含细胞和基质的样品，建议将未加顺磁剂、膜定位处理和去细胞对照同时用于判读交叉极化谱。质子自旋扩散能把猝灭传到钆配合物周边，因此衰减信号可用于区分谱峰来源，不能直接作为分子到膜表面的距离。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108214",
+      "doi": "10.1016/j.jmr.2026.108214",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-03",
+      "report_date": "2026-12-02",
+      "item_no": 3,
+      "title_cn": "200 K 的 EPR 谱显示非诺贝特类似物在模型膜中的聚集迹象",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_labeling"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "自旋标记非诺贝特类似物",
+        "DOPC/DPPC/胆固醇模型双层"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Atnyukova 等将自旋标记的非诺贝特类似物加入由 DOPC、DPPC 和胆固醇组成的模型膜。室温下谱形随胆固醇含量的变化较小，冻结至 200 K 后则明显依赖胆固醇含量。作者据低温谱形提出，标记分子密集聚集时会产生偶极与自旋交换相互作用。",
+      "meaning_cn": "测模型膜中的分子聚集时，可对同一配方配对采集室温和 200 K 谱，并用胆固醇含量系列判断谱形变化是否只在冻结后出现。低温谱提供聚集线索，不能将冻结样品中的相互作用直接当作生理温度下未标记药物的分配结果。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Applied Magnetic Resonance",
+      "url": "https://link.springer.com/article/10.1007/s00723-026-01897-x",
+      "doi": "10.1007/s00723-026-01897-x",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-04",
+      "report_date": "2026-12-02",
+      "item_no": 4,
+      "title_cn": "两种固体材料与 L-丙氨酸比较低剂量 ESR 响应",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "2-甲基丙氨酸",
+        "一水合甲酸锂",
+        "L-丙氨酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Azariasl 等在相同 X 射线照射和 ESR 读谱条件下，比较 2-甲基丙氨酸、一水合甲酸锂和 L-丙氨酸。0–10 Gy 内，三者的峰峰信号均随剂量增加；2-甲基丙氨酸最耐微波饱和，在高于 2 Gy 时响应更强、更接近线性。三种材料在一周储存期间的信号均保持稳定。",
+      "meaning_cn": "比较固体剂量计时，先为各材料分别测功率饱和曲线，再用同一照射系列标定峰峰幅度随剂量的变化。提高微波功率可能让 L-丙氨酸先进入饱和，影响灵敏度比较。论文中的优势在 2 Gy 以上更清楚，不能由此推定更低剂量的检出限。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Discover Applied Sciences",
+      "url": "https://link.springer.com/article/10.1007/s42452-026-10015-2",
+      "doi": "10.1007/s42452-026-10015-2",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-05",
+      "report_date": "2026-12-02",
+      "item_no": 5,
+      "title_cn": "⁷Li 弛豫区分石墨中低迁移率与高迁移率锂",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "battery"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "分级嵌锂石墨",
+        "LiC₆",
+        "LiC₁₂",
+        "LiC₁₈"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Okabe 等用 ⁷Li NMR 弛豫比较石墨分级嵌锂状态。LiC₆ 与 LiC₁₂ 的层间锂较密集、迁移率较低，而 LiC₁₈ 的层间锂稀疏且更易运动。结合共焦拉曼，结果指向微米尺度的 LiC₁₂ 与 LiC₁₈ 区域可以共存，低温条件更有利于 LiC₁₈。",
+      "meaning_cn": "比较石墨样品时，可在不同温度下联合观察 ⁷Li 弛豫与拉曼图，分别识别锂运动状态和相区共存。单一温度的弛豫变化可能同时反映相比例变化和相内运动变化。若要计算扩散系数，仍需能区分两者的测量或模型，不能把弛豫差异直接换算为扩散。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Physical Chemistry Chemical Physics",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2026/cp/d6cp03681c",
+      "doi": "10.1039/d6cp03681c",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-06",
+      "report_date": "2026-12-02",
+      "item_no": 6,
+      "title_cn": "煤样 NMR 定量区分束缚水与毛细水",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "沁水盆地中高煤阶煤样",
+        "束缚水",
+        "毛细水"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Yang 等以沁水盆地中高煤阶煤样为对象，用 NMR 结合孔隙结构指标定量比较强束缚水、弱束缚水与毛细水。所测样品中，镜质体最大反射率越高，强束缚水占比越高，另两类水占比下降；强束缚水占比还与核磁孔隙率及渗流孔表面复杂度呈正相关。",
+      "meaning_cn": "比较不同煤阶时，应记录在相同样品状态和判别条件下得到的各水分量，再与镜质体反射率及孔隙参数对照。样本来自单一盆地且数量有限，所得相关关系不能直接外推成其他煤层的水分界线，也不能替代独立的甲烷吸附测量。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Energies",
+      "url": "https://www.mdpi.com/1996-1073/19/23/5822",
+      "doi": "10.3390/en19235822",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-07",
+      "report_date": "2026-12-02",
+      "item_no": 7,
+      "title_cn": "取代基更换让两类杂环的 ¹H 位移向不同方向变化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氮杂芳基取代杂环",
+        "吡唑并喹啉酮",
+        "喹唑啉酮"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Gümüş 等比较 12 种氮杂芳基取代杂环的次甲基 ¹H 位移。在 DMSO-d₆ 中，把吡啶基换成喹啉基后，含氧两组信号分别向低场移 0.63 和 0.61 ppm，另外两组则轻微向高场移动。对十个同溶剂且可分辨的信号，GIAO 计算与实测位移的平均绝对差约为 0.21 ppm。",
+      "meaning_cn": "对候选骨架做位移对照时，先匹配取代位置和溶剂，再将可分辨的次甲基峰与计算配对；溶剂残峰重叠的位点应单列。约 0.21 ppm 是这十个位点的平均偏差，不能作为异构体归属阈值；具体氮连接位点仍需要独立证据。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Molecules",
+      "url": "https://www.mdpi.com/1420-3049/31/23/4392",
+      "doi": "10.3390/molecules31234392",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-08",
+      "report_date": "2026-12-02",
+      "item_no": 8,
+      "title_cn": "NMR 反应监测拆解萘钠化的位点选择",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "萘",
+        "有机钠中间体",
+        "区域选择性碳氢官能化"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sánchez-Roa 等以 NMR 反应监测、关键中间体分离和计算解释萘钠化为何得到不同位点的产物。一套条件下，亲电试剂快速截获 β 位钠化中间体；换用另一种有机钠试剂及配体后，早期中间体先发生分子间异构化，再以 α 位官能化为主。",
+      "meaning_cn": "判断反应的位点选择在哪一步形成时，可比较加亲电试剂前的中间体与后续产物分布，并把配体和截获剂作为独立变量。终点 α/β 比无法单独区分初始金属化偏好和后续异构化；峰归属仍需与分离出的中间体或独立结构证据交叉验证。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.2523020",
+      "doi": "10.1002/anie.2523020",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-09",
+      "report_date": "2026-12-02",
+      "item_no": 9,
+      "title_cn": "¹H NMR 比较铂配合物和顺铂处理后的细胞代谢",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "metabolomics"
+      ],
+      "application_ids": [
+        "pharma"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "MIA PaCa-2 细胞",
+        "培养液",
+        "铂配合物 Ptac2S",
+        "顺铂"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Stefàno 等用 ¹H NMR 比较两种铂化合物处理 24 小时后的胰腺癌细胞和培养液。与顺铂相比，Ptac2S 处理的 MIA PaCa-2 细胞呈现更明显的代谢谱改变，涉及丙酮酸—乳酸、谷胱甘肽及胆碱相关代谢物。胆碱相关组分的降低提示膜磷脂周转可能受到影响。",
+      "meaning_cn": "同一时间点同步采集细胞和培养液，可区分细胞内外的代谢物变化；比较药物时，应控制活细胞量和培养基背景。峰积分提供的是代谢物丰度，不能直接判定通路通量，也不能将该细胞系的结果推到临床疗效。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Journal of Biological Inorganic Chemistry",
+      "url": "https://link.springer.com/article/10.1007/s00775-026-02186-5",
+      "doi": "10.1007/s00775-026-02186-5",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    },
+    {
+      "item_id": "SF-20261202-10",
+      "report_date": "2026-12-02",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "probe"
+      ],
+      "sample_systems": [
+        "600 MHz 超导核磁波谱仪",
+        "BBO 液体宽带探头",
+        "液氦超低温平台",
+        "Bruker Prodigy 低温探头",
+        "塔里木盆地储层样品"
+      ],
+      "information_type": "tender",
+      "summary_cn": "深圳大学于 2026 年 12 月 1 日发布 600 MHz 超导核磁共振波谱仪（配置 BBO 液体宽带探头）维保网上竞价结果，项目预算 18.29 万元，由布鲁克（北京）科技有限公司以 18.27 万元成交。本轮竞价已于同日 12:00 截止；云南大学同日发布现代分析测试中心 600 MHz 核磁共振波谱仪低温探头中标结果，预算及最高限价均为 200 万元，广东省科控仪器设备有限公司以 199.60 万元中标，标的为 1 套 Bruker Prodigy 低温探头，原投标于同日 09:30 截止；怀柔实验室新疆研究院同日发布塔里木盆地超深层储层样品核磁共振测试废标公告，原预算 69.2 万元，废标原因为有效供应商不足三家。",
+      "meaning_cn": "深圳大学维保对象为液氦超低温平台，合同签订后 10 个自然日内完成。维保包括更换冷头、氦气检漏和真空复验，并复测降温速率、平台温度与磁场稳定性；维保后的性能应达到原厂指标。云南大学采购用于为现有 600 MHz 谱仪增配低温探头；怀柔实验室新疆研究院本次公告为测试服务的废标结果。",
+      "publication_date": "2026-12-01",
+      "time_scope": "24h",
+      "source": "深圳大学｜600 MHz 核磁维保竞价结果",
+      "url": "https://www.easyjcx.com/#/auction/detail/67373812848849e58c1c3c9a1cb217ea",
+      "doi": "",
+      "alternative_sources": [
+        {
+          "name": "云南大学｜600 MHz 低温探头中标结果",
+          "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261201_27795382.htm"
+        },
+        {
+          "name": "怀柔实验室新疆研究院｜储层核磁测试废标",
+          "url": "https://www.ccgp.gov.cn/cggg/dfgg/qtgg/202612/t20261201_27794304.htm"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "report_file": "SpinFront_2026-12-02.html"
+    }
+  ]
+}

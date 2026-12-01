@@ -14,7 +14,8 @@
       "templates/issue.html",
       "assets/style.css",
       "scripts/build.py"
-    ]
+    ],
+    "final_content_commit": "a8687b66c27dc88b201d1eddc648c2db6323d16e"
   },
   "search_summary": {
     "dedup_periods": [
@@ -1508,14 +1509,23 @@
       "python tests/procurement.test.py": "pass; 7 cases",
       "python tests/build.test.py": "pass; 1 case",
       "local_content_parity": "pass; homepage, issue HTML, archive and search index, canonical JSON and screen; 10 items and three distinct procurement links in the final item"
-    }
+    },
+    "public_verification": "pass; 5 public HTTP 200 responses: issue, homepage, canonical JSON, archive and search. Issue and screen match 10 ordered items with canonical text, dates and source links, final procurement contains three independently linked announcements."
   },
   "final_review_status": "approved",
   "deployment": {
-    "build": "pending",
-    "pages_deploy": "pending",
-    "public_verification": "pending",
+    "build": "success",
+    "pages_deploy": "success",
+    "public_verification": "pass",
     "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-02/",
-    "public_archive_url": "https://plastocyanin.org/spinfront/"
+    "public_archive_url": "https://plastocyanin.org/spinfront/",
+    "actions_run": 46758795905,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/46758795905",
+    "archive_totals": {
+      "issues": 104,
+      "items": 919
+    },
+    "procurement_display": "3 announcements in final tender article",
+    "search_verification": "pass"
   }
 }

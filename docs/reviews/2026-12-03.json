@@ -6,7 +6,8 @@
     "base_head": "aa937d4550b50a05bffd9099932d0e8ff66f638d",
     "branch": "main",
     "taxonomy_version": "1.2.0",
-    "rules": "规范、模板、样式、构建和词表同 305f13c；HEAD 差异仅 12-02 两文件。"
+    "rules": "规范、模板、样式、构建和词表同 305f13c；HEAD 差异仅 12-02 两文件。",
+    "final_content_commit": "175c9a5cdd195789b6ee9329409baba5a0bced5f"
   },
   "search_summary": {
     "dedup_periods": [
@@ -924,7 +925,7 @@
         "archive_match": "SF-20261030-10（进口采购意向阶段）",
         "reason": "新点福建专区官方列表、getInfolist JSON、静态正文与预公告招标文件相互校验。12月4日17:30为意见截止；预公告附件内开标/投标时间保留占位，不作为日期发布。12月2日刊期仅为线索、未纳入。",
         "evidence_source": "https://fujian.etrading.cn/json/getInfolist_b353ab99-e94f-4124-bcbf-d5071b736b56.json",
-        "evidence_detail": "公式列表接口和正文 HTTP 200；下载的预公告附件只用于核对配置与最高限价，未写入仓库。"
+        "evidence_detail": "官方列表接口和正文 HTTP 200；下载的预公告附件只用于核对配置与最高限价，未写入仓库。"
       },
       {
         "title": "深圳大学600M超导核磁共振波谱仪（配置BBO液体宽带探头）维保",
@@ -1453,12 +1454,22 @@
       "python tests/procurement.test.py": "pass: 7 cases",
       "python tests/build.test.py": "pass: 1 case",
       "screen_html_json_parity": "pass: 10 ordered entries; text, dates and source links; procurement last"
-    }
+    },
+    "public_verification": "pass: 5 HTTP 200 responses; issue, homepage, canonical JSON, archive and search indexes. All 10 ordered items, text, dates and source links match; procurement is last."
   },
   "final_review_status": "approved",
   "deployment": {
-    "build": "pending",
-    "pages_deploy": "pending",
-    "public_verification": "pending"
+    "build": "success",
+    "pages_deploy": "success",
+    "public_verification": "pass",
+    "actions_run": 46981958925,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/46981958925",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-03/",
+    "public_archive_url": "https://plastocyanin.org/spinfront/",
+    "archive_totals": {
+      "issues": 105,
+      "items": 929
+    },
+    "procurement_display": "1 notice in final tender article"
   }
 }

@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-03",
+  "scope_note": "截至 2026-12-03 06:00（北京时间），优先查过去 24 小时并回扫 11 月 26 日至 12 月 2 日。常规检索能核实在 24 小时内首发的条目不足 5 条，已启动增强搜索，分查专业及高影响期刊、预印本与机构、国内外仪器与应用、会议培训和采购。对照最近 7 期与全库，排除 13 个已登记重复候选，另有 2 条论文候选的首次上线日期无法核实。采购登记 19 份候选，确认 1 份，余者排除。部分出版页和采购站点访问受限；已补查公开接口、官方分页列表及结构化题录。本期共 10 条，均为近7天扩展，其中末条含 1 份采购公告。",
+  "items": [
+    {
+      "item_id": "SF-20261203-01",
+      "report_date": "2026-12-03",
+      "item_no": 1,
+      "title_cn": "溶液 NMR 区分钼析氢配合物的异构化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "钼氧硫配合物",
+        "吡啶甲酸配体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Gallahan 等比较五种吡啶甲酸配体取代的钼析氢配合物。单晶衍射与溶液 NMR 分别显示，配体取代会影响固态和溶液中的异构化。非水循环伏安测得首个还原电位跨越约 340 mV；混合水相电解中形成催化沉积物，限制了配体设计对实际析氢表现的影响。",
+      "meaning_cn": "评价分子电催化剂时，溶液谱有助于确认进电解池前的异构体，电解后的沉积物则应单独表征。即使还原电位随取代基明显变化，析氢电流也不能直接归给原分子；需结合电极沉积表征和适当对照。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04063",
+      "doi": "10.1021/acs.inorgchem.6c04063",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-02",
+      "report_date": "2026-12-03",
+      "item_no": 2,
+      "title_cn": "原位光照 NMR 跟踪巯基的释放与再加成",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [
+        "illumination"
+      ],
+      "sample_systems": [
+        "香豆素 Michael 受体",
+        "硫醇加合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kuttiyil 等把香豆素光解单元引入可发生巯基交换的 Michael 受体。原位光照 NMR 与紫外可见光谱显示，照射加合物时会释放巯基并再生受体，反应可经历多个循环。核磁用于核对反应物种的往返变化，光谱吸收则提供另一种读出。",
+      "meaning_cn": "搭建光照反应监测时，可把能区分受体与加合物的峰作为循环读出，并以暗态和重复开关光作对照。吸收信号改变本身不能证明原始受体重新生成；如要比较多轮转化率，还需检查峰重叠和照射过程中样品的一致性。",
+      "publication_date": "2026-11-26",
+      "time_scope": "7d_extension",
+      "source": "Chemical Science",
+      "url": "https://doi.org/10.1039/d6sc07466a",
+      "doi": "10.1039/d6sc07466a",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-03",
+      "report_date": "2026-12-03",
+      "item_no": 3,
+      "title_cn": "NMR 与模拟检验液流电池电解质的氢键溶剂化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "battery"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "四羧酸取代紫精",
+        "水系电解液",
+        "铵盐"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Song 等比较四羧酸取代紫精的不同对离子形式。核磁测量与分子动力学结果共同支持铵盐的有利溶剂化与氢键网络有关。该盐在研究条件下的溶解度为 2.40 M；在 0.1 M 电池测试中，500 次循环后仍保留 98.3% 的容量。",
+      "meaning_cn": "在筛选电解质时，可先用水相 NMR 比较候选盐的溶剂化，再分别测跨膜渗透与循环。氢键证据可解释溶解性，但不能替代跨膜或电化学实验。2.40 M 是所测溶解度；98.3% 对应 0.1 M 循环条件，不能将两者合并为一个工作点。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.79052",
+      "doi": "10.1002/advs.79052",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-04",
+      "report_date": "2026-12-03",
+      "item_no": 4,
+      "title_cn": "低场 NMR 对照黄原胶配方中的水分运动",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "food_agriculture"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "香菇分离蛋白",
+        "魔芋葡甘聚糖",
+        "黄原胶复合凝胶"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhao 等用低场 NMR、流变和质构测量比较不同黄原胶用量的香菇蛋白与魔芋葡甘聚糖凝胶。加入黄原胶后，凝胶的持水性提高，水分运动减弱。综合挤出性、自支撑性和打印轮廓，研究在所测配方中选出 6 g/L 作为较均衡的用量。",
+      "meaning_cn": "比较凝胶配方时，宜固定样品温度和制备时间，将低场 NMR 的水分运动读出与持水率、流变曲线配对。水分运动减弱可支持网络限制增强，但单凭该现象不能确定打印性能或吞咽适用性，后两项仍需各自的验证。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Journal of the Science of Food and Agriculture",
+      "url": "https://doi.org/10.1002/jsfa.71286",
+      "doi": "10.1002/jsfa.71286",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-05",
+      "report_date": "2026-12-03",
+      "item_no": 5,
+      "title_cn": "质子 MRS 将运动后的脑乳酸变化与相对 FDG 摄取分开",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "人体后扣带皮层",
+        "辅助运动区",
+        "乳酸",
+        "急性运动"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sohrabi 等以 ¹H MRS 测量急性运动前后两个脑区的乳酸，同时用 PET 比较相对 FDG 摄取。后扣带皮层与辅助运动区的水参考表观乳酸均上升，分别约 1.28 和 1.01 mM。个体的脑乳酸变化与相应脑区的相对 FDG 摄取变化未见关联。",
+      "meaning_cn": "联合波谱与 PET 比较时，应把采谱时刻同采血时刻对齐，分别报告水参考代谢物浓度和参考区域归一化后的摄取指标。MRS 所测是乳酸池大小，不能单凭乳酸变化判断其来自血液还是在脑内生成，也不能将相对 FDG 摄取直接写为葡萄糖通量。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Journal of Applied Physiology",
+      "url": "https://doi.org/10.1152/japplphysiol.90256.2026",
+      "doi": "10.1152/japplphysiol.90256.2026",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-06",
+      "report_date": "2026-12-03",
+      "item_no": 6,
+      "title_cn": "¹H NMR 体液指纹在干斑样品中出现部分重叠",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "metabolomics"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "干燥体液斑",
+        "外周血、唾液、精液、经血及部分混合体液"
+      ],
+      "information_type": "paper",
+      "summary_cn": "研究团队用 ¹H NMR 比较外周血、唾液、精液、经血及部分混合体液的干斑代谢指纹，并对照液态和干燥经血。主成分分析出现分群但仍有重叠，前两个主成分分别解释 52.6% 和 17.7% 的变异。作者另探索了有监督判别，研究仍处于可行性阶段。",
+      "meaning_cn": "建立法医体液谱库时，可把体液种类、干燥状态和混合比例分别记录，用独立样本检验组间重叠。PCA 的解释方差不是鉴定准确率；少量干斑的分群不能替代对不同载体、存放时间及未知混合样品的盲法验证。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "Forensic Science, Medicine and Pathology",
+      "url": "https://link.springer.com/article/10.1007/s12024-026-01402-7",
+      "doi": "10.1007/s12024-026-01402-7",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-07",
+      "report_date": "2026-12-03",
+      "item_no": 7,
+      "title_cn": "蛋白质构象涨落模型用 NMR 与氢氘交换约束",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "PDZ 结构域",
+        "雌激素受体配体结合域"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Trenfield 等从原子模拟提取残基的离散构象，用树状网络描述位点间共享的构象熵。研究在 PDZ 结构域和雌激素受体配体结合域验证模型，并报告局部熵与 NMR 及氢氘交换证据相关，整体熵还与量热结果相符。",
+      "meaning_cn": "检验变构模型时，可将计算的残基级变化与溶液实验的位点级读出配对，再以整体热力学或功能数据交叉验证。相关性支持模型对局部涨落的描述，但网络中的连线并非直接测得的物理接触，也不能单凭局部 NMR 数据确定完整传递路径。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "PLOS Computational Biology",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014876",
+      "doi": "10.1371/journal.pcbi.1014876",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-08",
+      "report_date": "2026-12-03",
+      "item_no": 8,
+      "title_cn": "综述比较脑肿瘤 ¹H MRS 与离体高分辨 MAS 的读出",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [
+        "mas"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "脑肿瘤活体波谱",
+        "离体肿瘤组织",
+        "2-羟基戊二酸"
+      ],
+      "information_type": "review",
+      "summary_cn": "Qadri 等综述脑肿瘤 ¹H MRS 的采集和代谢物判读，比较多体素波谱与离体高分辨魔角旋转波谱的用途。文章讨论胆碱、N-乙酰天冬氨酸、乳酸和脂质等信号，也单独讨论了 2-羟基戊二酸与 IDH 突变型胶质瘤的关联。",
+      "meaning_cn": "在比较不同研究时，需将体素位置、活体与离体测量条件分别记录，避免直接合并两类谱的浓度或比值。若以 2-羟基戊二酸为目标，应核查峰重叠和定量依据；这是一篇综述，未新建立一套适用于各平台的诊断阈值。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Oncology Reports",
+      "url": "https://www.spandidos-publications.com/10.3892/or.2026.9230",
+      "doi": "10.3892/or.2026.9230",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-09",
+      "report_date": "2026-12-03",
+      "item_no": 9,
+      "title_cn": "NMR 与结构测量追踪葡萄糖激酶变构调节的演化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "葡萄糖激酶",
+        "葡萄糖激酶调节蛋白",
+        "不同演化节点的重建蛋白"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kamalaldinezabadi 等比较不同演化节点的葡萄糖激酶及其调节蛋白。高分辨 NMR 与动力学、氢氘交换及晶体结构共同支持，激酶在出现新调节方式之前扩展了可采样构象，并暴露出疏水区域；调节蛋白后来形成的环可利用该区域结合。",
+      "meaning_cn": "比较祖先型与现生型蛋白时，可将溶液中的构象读出与结合或酶动力学分开，再看哪些变化在演化节点上先出现。核磁给出溶液中构象的证据，但不能独自确定祖先序列，也不能用结合态的单一静态结构替代对构象分布的比较。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2632495123",
+      "doi": "10.1073/pnas.2632495123",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    },
+    {
+      "item_id": "SF-20261203-10",
+      "report_date": "2026-12-03",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "magnet",
+        "probe",
+        "autosampler"
+      ],
+      "sample_systems": [
+        "600 MHz超导核磁共振波谱仪",
+        "5 mm液体宽频探头",
+        "24位自动进样器"
+      ],
+      "information_type": "tender",
+      "summary_cn": "莆田学院委托代理机构于 2026 年 12 月 1 日发布核磁共振波谱仪招标文件预公告，拟采购 1 套 600 MHz 超导核磁共振波谱仪，采购包预算和最高限价均为 930 万元。招标文件意见征集截至 2026 年 12 月 4 日 17:30。",
+      "meaning_cn": "预公告草案列明 5 mm 液体宽频探头及 24 位自动进样器。当前处于招标文件征求意见阶段，12 月 4 日 17:30 是意见征集截止时间；正式投标时间以随后发布的招标公告为准。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "莆田学院｜600 MHz 核磁共振波谱仪预公告",
+      "url": "https://fujian.etrading.cn/jyxx/002003/002003006/20261201/b353ab99-e94f-4124-bcbf-d5071b736b56.html",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "report_file": "SpinFront_2026-12-03.html"
+    }
+  ]
+}

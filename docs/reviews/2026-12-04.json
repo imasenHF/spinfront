@@ -6,7 +6,8 @@
     "base_head": "747557856f030f5433a3c10ce99f8fb17a18d483",
     "branch": "main",
     "taxonomy_version": "1.2.0",
-    "rules": "HEAD 对比上期选题基线，仅新增 12-03 正式 JSON 和 Review；规则、词表、模板、样式和实际构建代码已核对。"
+    "rules": "HEAD 对比上期选题基线，仅新增 12-03 正式 JSON 和 Review；规则、词表、模板、样式和实际构建代码已核对。",
+    "final_content_commit": "c80c7759ebb7f0e531950f72f21bc52a4e673bed"
   },
   "search_summary": {
     "dedup_periods": [
@@ -1404,12 +1405,22 @@
       "python tests/procurement.test.py": "pass: 7 cases",
       "python tests/build.test.py": "pass: 1 case",
       "screen_html_json_parity": "pass: 10 ordered entries; 2 independent procurement sources at end; titles, body, sources, dates and indexes aligned"
-    }
+    },
+    "public_verification": "Pass: issue, homepage, canonical JSON, archive and search index HTTP 200; all 10 ordered items, text and sources verified. Procurement last with 2 official source links."
   },
   "final_review_status": "approved",
   "deployment": {
-    "build": "pending",
-    "pages_deploy": "pending",
-    "public_verification": "pending"
+    "build": "success",
+    "pages_deploy": "success",
+    "public_verification": "pass",
+    "actions_run": 47213970955,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/47213970955",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-04/",
+    "public_archive_url": "https://plastocyanin.org/spinfront/",
+    "archive_totals": {
+      "issues": 106,
+      "items": 939
+    },
+    "procurement_display": "2 individually sourced announcements in final article"
   }
 }

@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-04",
+  "scope_note": "截至 2026-12-04 06:00（北京时间），优先查过去 24 小时，扩展回扫 11 月 27 日至 12 月 3 日。可核实首发时刻落在 24 小时内的条目不足 5 条，已启动增强搜索，分查专业期刊、预印本与机构、国内外仪器应用、会议培训和采购。对照最近 7 期及全库，排除 15 个已登记重复候选；另有 3 条论文线索首发日期无法核实。采购登记 16 份候选，确认 2 份；部分网站或出版页面受限，已用公开接口、官方分页和结构化题录补查。本期实际 10 条，9 条研究资讯为近7天扩展，末条采购汇总为近24小时。",
+  "items": [
+    {
+      "item_id": "SF-20261204-01",
+      "report_date": "2026-12-04",
+      "item_no": 1,
+      "title_cn": "片上 EPR 在运行中区分新沉积锂与对电极体相锂",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "ec_epr"
+      ],
+      "application_ids": [
+        "battery"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "铜集流体",
+        "新沉积锂",
+        "锂金属枝晶"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Perez 等将片上 EPR 的敏感体积限制在负极沉积区域，减少锂对电极体相信号对谱图的干扰。在铜上沉积锂的实验中，系统捕捉到早期沉积信号。研究结合导电电子顺磁共振与生长模型，区分了与枝晶生长相关的充电阶段。",
+      "meaning_cn": "对比不同电流或电解液条件时，可先标定片上传感区域和铜基底背景，再观察初始沉积信号。谱线与枝晶形貌之间的对应依赖电池条件及模型假设，宜用独立形貌数据核实；不能将单一谱线直接换算为通用的枝晶尺寸。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "ACS Nano",
+      "url": "https://doi.org/10.1021/acsnano.6c14773",
+      "doi": "10.1021/acsnano.6c14773",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-02",
+      "report_date": "2026-12-04",
+      "item_no": 2,
+      "title_cn": "一维 NMR 线形模型同时处理化学交换和 J 耦合",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr",
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "自旋 1/2 体系",
+        "手性客体与前手性主体复合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Březina 等推导自旋 1/2 体系的一维 NMR 线形，将化学交换与 J 耦合同时纳入，覆盖多种两位点、三位点和四位点交换。作者用文献实测谱验证拟合，并在手性客体复合物中展示了模型对快交换以外谱形的描述能力。",
+      "meaning_cn": "当交换与裂分尺度相近时，可同时拟合多组温度下的峰形和裂分，并用已知耦合或化学位移约束参数。原文提供 Mathematica 和 Excel 示例；若多个模型都能重现实测谱，仍要借助独立实验区分交换机理。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c02620",
+      "doi": "10.1021/acs.analchem.6c02620",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-03",
+      "report_date": "2026-12-04",
+      "item_no": 3,
+      "title_cn": "双再耦合脉冲减少 TRAPDOR 的假强度损失",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "multinuclear_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "N-乙酰缬氨酸",
+        "组氨酸盐酸盐水合物",
+        "镁铝硼酸盐玻璃"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kolyagin 等将传统 TRAPDOR 的单个长射频脉冲改为带相对相位的两个长脉冲，以降低非目标相位分散引起的表观失信号。研究在氨基酸固体和镁铝硼酸盐玻璃中验证异核接近性，包括 ¹³C–¹⁴N 和 ²⁷Al–¹¹B。",
+      "meaning_cn": "用去相位强度判断近邻时，可先对照无再耦合的参考谱，再检查相对相位、两脉冲间隔和射频均匀性。分布较宽的去相位可能部分来自实验条件；未经校准的衰减不能直接作为唯一的核间距离。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "Solid State Nuclear Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.ssnmr.2026.102143",
+      "doi": "10.1016/j.ssnmr.2026.102143",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-04",
+      "report_date": "2026-12-04",
+      "item_no": 4,
+      "title_cn": "原位 ¹H MAS NMR 观察 UiO-66 节点内质子交换",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "近乎无缺陷 UiO-66",
+        "金属节点羟基",
+        "羧酸配体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Hu 等用原位 ¹H MAS NMR 研究近乎无缺陷的 UiO-66。节点 μ₃-OH 在最高 250 ℃ 的实验中仍可观察到；可逆重排产生约 6.4 ppm 的信号及交换谱交叉峰。核磁结果和位移计算支持节点内局域质子交换。",
+      "meaning_cn": "验证节点内交换时，可联用变温一维谱与交换谱，并比较含水状态及缺陷水平。约 6.4 ppm 的信号是此体系中的线索，需与交叉峰和温度可逆性一起判读；局部交换不能直接等同于材料具备长程质子传导。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c13778",
+      "doi": "10.1021/jacs.6c13778",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-05",
+      "report_date": "2026-12-04",
+      "item_no": 5,
+      "title_cn": "多核 NMR 识别水中的硅—多元醇—金属共配合物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "水相硅酸盐",
+        "葡萄糖二酸",
+        "葡萄糖酸",
+        "钙、锶、钡"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Vis 等用多核 NMR 和计算验证水相中的硅—多元醇—金属共配合。研究在硅—葡萄糖二酸—钙体系中区分 16 种配合物，不计异构体和非对映体，涉及四、五及六配位硅。葡萄糖酸体系也有类似证据，山梨醇未表现出相当的助溶效应。",
+      "meaning_cn": "研究硅酸盐溶液的金属形态时，可将溶解度测量与多核信号归属配对，并设置不同多元醇对照。溶解度升高无法单独给出硅的配位数；多种配合物并存时，峰归属还应考虑重叠，并用计算或独立实验相互核对。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c16627",
+      "doi": "10.1021/jacs.6c16627",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-06",
+      "report_date": "2026-12-04",
+      "item_no": 6,
+      "title_cn": "氯离子增大手性胺衍生物的 ¹⁹F 谱峰间隔",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "伯胺",
+        "非环状仲胺",
+        "¹⁹F 标记衍生物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等设计带含氟报告基团的手性衍生试剂，用 ¹⁹F NMR 区分伯胺和非环状仲胺。加入四丁基氯化铵后，非对映衍生物的峰间隔增大。一个不对称反应所得仲胺用该法测出的对映体过量，与手性色谱结果相符。",
+      "meaning_cn": "将此法用于新底物时，可用外消旋对照核对两峰归属，并检查衍生化完全程度、氯盐加入量和积分条件。峰间距增大有助于分辨，但并不证明两组分的响应完全一致；推广到不同结构的胺前应与独立手性方法交叉验证。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1021/acs.joc.6c01940",
+      "doi": "10.1021/acs.joc.6c01940",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-07",
+      "report_date": "2026-12-04",
+      "item_no": 7,
+      "title_cn": "光化学 CIDNP 读出完整抗体的 Fc 局部环境",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "photo_cidnp"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "治疗性 IgG",
+        "利妥昔单抗",
+        "莫格利珠单抗",
+        "Fc Tyr296",
+        "核心岩藻糖基化"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Im 等使用光化学诱导动态核极化，在无需同位素标记的完整治疗性 IgG 中识别芳香残基信号。抗体片段和 Y296F 对照支持将主要发射型信号归给 Fc Tyr296；对照均一糖型后，信号差异与核心岩藻糖基化有关。",
+      "meaning_cn": "比较抗体糖型时，可把完整抗体与片段、位点对照放在同一判读框架下，明确观察的是 Tyr296 附近的环境。峰变化可以补充甲基谱证据；能否用于糖型比例反推或其他抗体的质量控制，还要单独验证。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c02867",
+      "doi": "10.1021/acs.analchem.6c02867",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-08",
+      "report_date": "2026-12-04",
+      "item_no": 8,
+      "title_cn": "台式超极化 ¹³C NMR 跟踪活细胞乳酸生成",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [
+        "phip",
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "[1-¹³C]丙酮酸",
+        "U-937 细胞",
+        "原代胶质细胞"
+      ],
+      "information_type": "paper",
+      "summary_cn": "TomHon 等在无需低温制冷的台式 ¹³C 谱仪上用 SABRE 超极化丙酮酸，跟踪哺乳动物活细胞向乳酸的转化。该平台在所测条件下检测到 180 μM 的丙酮酸和乳酸，并区分了 U-937 亲本细胞与耐药细胞的代谢响应。",
+      "meaning_cn": "做台式细胞代谢时间序列时，可把极化完成到混样、采集的延迟纳入重复性记录，并控制细胞量和底物浓度。180 μM 是所报道工作流下的可检测水平，不能直接当作其他基质或平台的通用检出限。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.5820033",
+      "doi": "10.1002/anie.5820033",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-09",
+      "report_date": "2026-12-04",
+      "item_no": 9,
+      "title_cn": "EPR 与质谱验证醇光催化偶联中的碳中心自由基",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "photocatalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "铱磷位点氧化铟光催化剂",
+        "醇底物",
+        "α-羟基碳中心自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Liu 等用 EPR 和质谱验证醇在光催化条件下形成碳中心自由基，说明这些中间体可参与碳碳偶联生成邻二醇。原位红外和近环境压 X 射线光电子谱用于区分催化表面两个位点的吸附，EPR 则为自由基路径提供证据。",
+      "meaning_cn": "判读光催化机理时，可将自由基证据与底物、暗态和催化剂对照配对，再用产物及质谱验证偶联路径。EPR 说明存在可检测自由基；两个表面位点的分工还依赖吸附和电子态证据，不能单由自由基信号确定。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2615620123",
+      "doi": "10.1073/pnas.2615620123",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    },
+    {
+      "item_id": "SF-20261204-10",
+      "report_date": "2026-12-04",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "600 MHz 液体核磁共振波谱仪",
+        "Ascend Evo 400"
+      ],
+      "information_type": "tender",
+      "summary_cn": "上海交通大学桐乡高等研究院于 2026 年 12 月 3 日发布国际公开招标公告，拟采购 1 套 600 MHz 液体核磁共振波谱仪，投标截至 12 月 24 日 10:30；郑州大学同日发布化学学院、平原实验室超导核磁共振仪相关设备采购项目履约验收报告，列有 1 台 Ascend Evo 400，合同单价 356.97 万元，报告载验收日期为 2026 年 5 月 28 日，整改完成后予以通过。",
+      "meaning_cn": "桐乡项目原公告载招标文件领购至 12 月 10 日，不接受联合体；郑州大学公示的是已采购设备的履约验收结果，合同单价与新项目的招标预算口径不同。",
+      "publication_date": "2026-12-03",
+      "time_scope": "24h",
+      "source": "上海交通大学桐乡高等研究院｜600 MHz 液体 NMR 国际招标",
+      "url": "https://chinabidding.mofcom.gov.cn/bidDetail/bidding/bulletin/202612/ff8080819e42905601a23a0089f93432.html",
+      "doi": "",
+      "alternative_sources": [
+        {
+          "name": "郑州大学｜超导核磁设备履约验收公示",
+          "url": "https://luoshan.zfcg.henan.gov.cn/henan/content?bz=1&channelCode=H601402&infoId=2054738"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "report_file": "SpinFront_2026-12-04.html"
+    }
+  ]
+}

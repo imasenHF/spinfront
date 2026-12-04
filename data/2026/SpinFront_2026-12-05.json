@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-05",
+  "scope_note": "截至 2026-12-05 06:00（北京时间），优先查过去 24 小时，扩展回扫 11 月 28 日至 12 月 4 日。可确认首发时刻在 24 小时内的合格条目不足 5 条，已启动增强搜索，覆盖专业期刊与高影响研究、预印本与机构、仪器软件与应用、会议培训及国内外采购。对照最近 7 期及全库，排除 13 个已登记重复候选。采购登记 25 份候选，核实 4 份；部分合同、探头和整机线索未取到原公告，未纳入。部分出版页受限，已核对权威题录与出版商摘要。本期实际 10 条：9 条研究资讯和 1 条采购汇总。条目为近7天扩展；采购段逐份区分发布日期和截止时间。",
+  "items": [
+    {
+      "item_id": "SF-20261205-01",
+      "report_date": "2026-12-05",
+      "item_no": 1,
+      "title_cn": "蛋白质环区的 Cu(II) 标记可用于 EPR 距离测量",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr",
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "spin_labeling",
+        "pds"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "T4 溶菌酶",
+        "Cu(II)–NTA",
+        "双组氨酸环区"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Barbat 等在 T4 溶菌酶的环区测试了七种双组氨酸构型，让 Cu(II)–NTA 在不同间隔下配位。连续波 EPR 与晶体结构用于比较配位几何；以 α 螺旋上的标记作另一端，六个环位点给出较窄的单峰距离分布，宽度可与两个螺旋位点之间的结果相比。",
+      "meaning_cn": "若目标环区没有合适的半胱氨酸标记位点，可先改变两个组氨酸的间隔，用连续波谱筛查金属配位，再测脉冲偶极距离。环区的标记几何和活动性都会影响分布宽度；T4 溶菌酶中的结果仍需在其他蛋白上验证。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "Protein Science",
+      "url": "https://doi.org/10.1002/pro.70891",
+      "doi": "10.1002/pro.70891",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-02",
+      "report_date": "2026-12-05",
+      "item_no": 2,
+      "title_cn": "顺磁 NMR 揭示平分型 GlcNAc 改变糖链构象",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "paramagnetic_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "四分支 N-糖链",
+        "平分型 GlcNAc",
+        "核心岩藻糖"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Martínez‐Orts 等比较带核心岩藻糖、平分型 GlcNAc 或同时带两种修饰的四分支 N-糖链。顺磁条件下，研究观察到 α1,6 分支与糖链核心 GlcNAc2 之间的长程 NOE。该信号在常规条件下未检出，支持平分型 GlcNAc 改变该分支的空间呈现，使糖链可采取折叠构象。",
+      "meaning_cn": "比较两种修饰时，可以用同一核心和分支的组合检验远程峰，把检测到的接近关系用作构象约束。该 NOE 来自特定顺磁条件；在常规谱中缺峰不足以排除折叠，也不能凭一个交叉峰确定整个构象群体的比例。",
+      "publication_date": "2026-12-04",
+      "time_scope": "7d_extension",
+      "source": "ChemBioChem",
+      "url": "https://doi.org/10.1002/cbic.70627",
+      "doi": "10.1002/cbic.70627",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-03",
+      "report_date": "2026-12-05",
+      "item_no": 3,
+      "title_cn": "空间分辨 NMR 原位追踪注射型油凝胶释药",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "pharma"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "组织模拟凝胶",
+        "12-羟基硬脂酸油凝胶",
+        "对乙酰氨基酚",
+        "酮洛芬"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Koev 等用化学位移成像波谱，在组织模拟凝胶中同步追踪注射后溶剂、水、油相和模型药物的空间分布。油凝胶先快速失去溶剂，随后水逐步进入并在界面成胶；对乙酰氨基酚与酮洛芬的释放表现有所不同，且不完全符合常规透析结果。",
+      "meaning_cn": "保留界面并分位置采集，可把溶剂交换、水进入和药物迁移与总体释放曲线分开分析。空间分辨扩散谱与固体谱为分子运动受限提供补充证据；组织模拟凝胶缺少人体内的复杂环境，实验结果不能直接外推为临床释药曲线。",
+      "publication_date": "2026-12-04",
+      "time_scope": "7d_extension",
+      "source": "Molecular Pharmaceutics",
+      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c00929",
+      "doi": "10.1021/acs.molpharmaceut.6c00929",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-04",
+      "report_date": "2026-12-05",
+      "item_no": 4,
+      "title_cn": "活体 MRS 去噪：比较谱形误差与定量偏差",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "模拟 MRS 谱",
+        "健康受试者与胶质瘤活体谱"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chaturvedi 等在模拟谱和两种回波时间的活体 MRS 实测谱上，比较 Perona–Malik 各向异性扩散与 UNet 去噪。各向异性扩散使表观信噪比提高超过 35%；在短回波肿瘤谱中，两种方法的代谢物估计偏差分别约为 1% 和 18%。研究为预印本。",
+      "meaning_cn": "评估去噪流程时，可在相同回波时间下并列检查表观信噪比、逐点谱形误差和定量偏差。该比较使用未编辑波谱；重叠峰更重的序列或编辑波谱仍需独立验证，不能由本组短回波结果推断通用收益。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.01.770539",
+      "doi": "10.64898/2026.12.01.770539",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-05",
+      "report_date": "2026-12-05",
+      "item_no": 5,
+      "title_cn": "二维 J 分辨 MRS 区分前扣带皮层葡萄糖与乳酸",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "膝前前扣带皮层",
+        "前中扣带皮层",
+        "葡萄糖与乳酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Fadel 等用二维 J 分辨质子 MRS 测量膝前前扣带与前中扣带皮层的葡萄糖、乳酸。早期逆境与膝前前扣带葡萄糖的关联，在抑郁组与健康对照组中方向相反；乳酸和另一脑区没有同样结果。随访中症状减轻，但变化与两种代谢物的变化均无显著关联。",
+      "meaning_cn": "对葡萄糖和乳酸等谱峰可能重叠的代谢物，J 维度有助于区分其信号；区域间比较还需保持体素定位和组织校正一致。该研究的随访仅包含部分受试者，且未观察到代谢物变化与症状变化相关，不宜将横断面关联用作疗效指标。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "Molecular Psychiatry",
+      "url": "https://doi.org/10.1038/s41380-026-03960-2",
+      "doi": "10.1038/s41380-026-03960-2",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-06",
+      "report_date": "2026-12-05",
+      "item_no": 6,
+      "title_cn": "室温浸润富集 CHA 沸石中的 ¹⁷O",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "CHA 型沸石",
+        "Si–O–Al",
+        "Si–O–Si",
+        "¹⁷O 富集水"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Keys 等在室温下用富集水浸润 CHA 型沸石，使 ¹⁷O 富集水平接近先前的浆液法。波谱提示 Si–O–Al 比 Si–O–Si 更易富集；在 80 °C 干燥时，前者也更易与空气中的水发生反交换。额外浸泡可进一步提高富集程度，但需要更多富集水和更久的处理时间。",
+      "meaning_cn": "比较氧位点丰度前，应固定富集水用量、干燥温度与空气暴露时间，必要时加一组反交换对照。对 CHA 沸石，较强的峰也可能来自位点优先交换；因此不能直接把各峰面积当作原样中氧位点的比例。",
+      "publication_date": "2026-11-28",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.6c06884",
+      "doi": "10.1021/acs.jpcc.6c06884",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-07",
+      "report_date": "2026-12-05",
+      "item_no": 7,
+      "title_cn": "¹⁹F 谱移读出氟代腙的质子化响应",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟代腙",
+        "F、CF₃ 和 SF₅ 取代物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Aslam 等用 DFT 筛选 21 种氟代腙，并对选中化合物做 ¹⁹F NMR 和 pH 滴定。实测质子化引起的位移变化最高为 5.4 ppm。在部分质子化条件下，Z 构型和其质子化态的动态平均可解释连续谱移；单独的 E/Z 异构化不足以解释主要响应。",
+      "meaning_cn": "校准 ¹⁹F pH 探针时，可同步检查峰距、弛豫和不同酸碱条件下的谱线变化。部分质子化时的交换平均会移动观测峰；模拟体成像还表明可检性随采集方式变化，不能只按探针含氟数推断信号强弱。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03923",
+      "doi": "10.1021/acs.analchem.6c03923",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-08",
+      "report_date": "2026-12-05",
+      "item_no": 8,
+      "title_cn": "¹⁹⁵Pt NMR 约束双层铂配合物的价态分配",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "双层铂配合物",
+        "Pt(II)/Pt(IV) 与 Pt(III)/Pt(III)"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Melendo 等研究不饱和双层结构的双铂配合物，并将 ¹⁹⁵Pt{¹H} NMR 与亲核反应和电子态计算对照。三类证据共同支持部分产物采用 Pt(II)→Pt(IV) 给受体键的解释；另一个由碘甲烷反应得到的产物被归为 Pt(III)–Pt(III) 配合物。",
+      "meaning_cn": "遇到形式总氧化态相同但局部分配不同的双核体系，可用 ¹⁹⁵Pt{¹H} 谱区分局部化学环境，并与反应性或计算结果对照。位移还受配位和几何影响，不能凭单个峰位给任意铂化合物指派价态。",
+      "publication_date": "2026-11-30",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04749",
+      "doi": "10.1021/acs.inorgchem.6c04749",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-09",
+      "report_date": "2026-12-05",
+      "item_no": 9,
+      "title_cn": "质子 NMR 与量热联证黑米淀粉结合花青素",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "food_agriculture"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "黑米淀粉",
+        "矢车菊素-3-O-葡萄糖苷"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Shen 等研究蒸制条件下黑米淀粉与矢车菊素-3-O-葡萄糖苷的相互作用。¹H NMR 与等温滴定量热共同支持两者形成 1:1 复合物；浓度改变时，主导作用由疏水相互作用转向氢键网络。作者另用蒸制样品比较花青素可提取性和淀粉消化表现。",
+      "meaning_cn": "比较蒸制前后结合强弱时，宜用相同浓度和提取条件做对照，并保留量热数据，避免把可提取量下降直接归因于化合物降解。1:1 是所用模型和条件下的计量关系，不能直接代表所有实际食品样品。",
+      "publication_date": "2026-12-02",
+      "time_scope": "7d_extension",
+      "source": "International Journal of Biological Macromolecules",
+      "url": "https://doi.org/10.1016/j.ijbiomac.2026.155498",
+      "doi": "10.1016/j.ijbiomac.2026.155498",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43126342/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    },
+    {
+      "item_id": "SF-20261205-10",
+      "report_date": "2026-12-05",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [],
+      "information_type": "tender",
+      "summary_cn": "2026-12-03，中国科学院过程工程研究所更正多频率 EPR 波谱仪二次招标（OITC-G260571726），文件获取延至 12 月 10 日，投标截止延至 12 月 21 日 09:30（北京时间）；2026-12-04，采购单位 zycgr21071301 公告核磁共振仪项目（BMCC-ZC26-1685）因投标人不足三家废标；同日，该单位发布二次公开招标（BMCC-ZC26-1685/1），拟采购核磁共振仪 1 套，预算及最高限价均为 500 万元，投标截止为 12 月 25 日 09:00（北京时间）；2026-12-04（美国东部时间），橡树岭国家实验室运营方 UT-Battelle 发布台式 NMR 波谱系统询价（PR513752），接受符合规格的同等设备，报价截止为 12 月 11 日 17:00（美国东部时间）。",
+      "meaning_cn": "过程工程所更正了投标时间和地点，应按更正公告准备；北京核磁项目首轮已废标，二次招标接受进口，要求合同签订后 300 天内交货。ORNL 将配置要求列在询价附件，报价截止采用美国东部时间。",
+      "publication_date": "2026-12-04",
+      "time_scope": "7d_extension",
+      "source": "中国科学院过程工程研究所｜多频 EPR 招标更正",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gzgg/202612/t20261203_27810079.htm",
+      "doi": "",
+      "alternative_sources": [
+        {
+          "name": "zycgr21071301｜核磁共振仪首轮废标",
+          "url": "https://www.ccgp.gov.cn/cggg/zygg/qtgg/202612/t20261204_27818090.htm"
+        },
+        {
+          "name": "zycgr21071301｜核磁共振仪二次招标",
+          "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202612/t20261204_27822000.htm"
+        },
+        {
+          "name": "美国 ORNL｜台式 NMR 询价",
+          "url": "https://sam.gov/opp/00eed76f11b446108cab6f6aac311c8f/view"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "report_file": "SpinFront_2026-12-05.html"
+    }
+  ]
+}

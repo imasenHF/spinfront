@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-06",
+  "scope_note": "截至 2026-12-06 05:56（北京时间），优先查过去 24 小时，并回扫 11 月 29 日至 12 月 5 日。因可确认首发时刻在 24 小时内的合格条目不足 5 条，已启动增强搜索，覆盖专业与高影响期刊、预印本与机构、仪器软件与应用、会议培训及国内外采购。对照最近 7 期与全库，排除 32 个已登记重复候选。采购登记 16 份候选，核实 2 份；原文或首发日未能核实的线索留在审阅日志。部分出版商页面受限，使用权威题录与出版商摘要补查。本期 10 条，均为近7天扩展；末条为采购汇总。",
+  "items": [
+    {
+      "item_id": "SF-20261206-01",
+      "report_date": "2026-12-06",
+      "item_no": 1,
+      "title_cn": "交换作用会改变 X 波段反转恢复测得的表观 T₁",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr",
+        "cw_epr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "tempol 甲苯溶液",
+        "三芳甲基自由基水溶液"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Eaton 等在 293 K 用 X 波段反转恢复 EPR 测量甲苯中的 tempol 和水中的三芳甲基自由基。恢复曲线区分了与浓度无关的自旋晶格弛豫，以及随浓度变化的海森堡交换贡献。三芳甲基自由基的表观恢复时间还随脉冲带宽而变。",
+      "meaning_cn": "做浓度系列时，宜同时记录反转脉冲带宽，并检查被反转的自旋比例。三芳甲基自由基在覆盖更多 ¹³C 同位素体后，表观 T₁ 的浓度依赖减弱；连续波功率饱和给出的单一时间常数含两种贡献，不能直接当作本征 T₁。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108217",
+      "doi": "10.1016/j.jmr.2026.108217",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-02",
+      "report_date": "2026-12-06",
+      "item_no": 2,
+      "title_cn": "金属蛋白 EPR 综述梳理谐振器、脉冲与电化学测量",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "ec_epr"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [
+        "resonator"
+      ],
+      "sample_systems": [
+        "金属蛋白",
+        "氧化还原中间体"
+      ],
+      "information_type": "review",
+      "summary_cn": "Isaac 等综述金属蛋白 EPR 的近期方法，涵盖谐振器设计、脉冲实验、电化学 EPR 和采集自动化，讨论这些方法如何拓展对金属中心氧化态、配位环境及反应中间体的观测。文章也梳理机器学习和结构预测在谱图分析中的用法。",
+      "meaning_cn": "若问题是价态随反应条件如何变化，应先判断是否需要在受控电位下直接观察；若问题是自旋与邻近核的耦合，则应看脉冲实验能否在样品的弛豫条件下取得足够回波。这篇综述未给出统一的最小样品量或灵敏度指标。",
+      "publication_date": "2026-12-04",
+      "time_scope": "7d_extension",
+      "source": "Current Opinion in Chemical Biology",
+      "url": "https://doi.org/10.1016/j.cbpa.2026.102833",
+      "doi": "10.1016/j.cbpa.2026.102833",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-03",
+      "report_date": "2026-12-06",
+      "item_no": 3,
+      "title_cn": "蛋白 NMR 将非均匀采样与谱图重建联合训练",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multidimensional_nmr",
+        "nus",
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "蛋白质多维 NMR 谱"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chen 等提出 JOSR-Net，把多维 NMR 的非均匀采样子网络和谱图重建子网络放在同一框架内训练。在所评估的蛋白谱上，让采样位置与重建方法共同适配，比先确定采样表、再独立重建的对照更好地恢复谱图。",
+      "meaning_cn": "评估加速效果时，宜在相同采样比例下对照峰位、弱峰检出和假峰，并保留一组充分采样的参考谱。已验证的是论文所用蛋白谱和实验条件；换到其他脉冲序列、噪声水平或采样预算时，仍需另外验证。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.7935318",
+      "doi": "10.1002/anie.7935318",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-04",
+      "report_date": "2026-12-06",
+      "item_no": 4,
+      "title_cn": "DOSY 区分 PVA–硼砂体系的链簇扩散与凝胶区",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "dosy"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "聚乙烯醇",
+        "硼砂",
+        "透明凝胶"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chmara 等结合 ¹H DOSY、动态光散射及小振幅振荡剪切，研究聚乙烯醇与硼砂混合后的可逆交联。随硼砂浓度提高，透明液相和相分离区的链簇平均尺寸及分布宽度增加；透明凝胶区形成贯通网络，网络在所用 DOSY 条件下不可见。",
+      "meaning_cn": "判读凝胶样品的扩散谱时，可将仍可观测的移动组分与流变所见的整体网络分开讨论。DOSY 未检出贯通网络，不代表样品没有凝胶；跨浓度或温度比较宜配合光散射和流变，以区分缓慢的链簇扩散与网络松弛。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "Soft Matter",
+      "url": "https://doi.org/10.1039/d6sm00803h",
+      "doi": "10.1039/d6sm00803h",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-05",
+      "report_date": "2026-12-06",
+      "item_no": 5,
+      "title_cn": "双量子固体 NMR 区分多连接体 COF 的空间分布",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr",
+        "dqc"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "NUS-123",
+        "多连接体 COF"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ren 等改变三维共价有机框架 NUS-123 中两类连接体的比例。利用饱和碳骨架连接体在质子谱中的可辨特征，团队在天然同位素丰度下用二维 ¹H 双量子／单量子固体 NMR 区分连接体，并获得支持它们在框架中均匀分布的局部相关证据。",
+      "meaning_cn": "对于粉末多组分框架，先确认不同连接体能否在质子谱中分辨，再用双量子相关检查局部空间邻近。若不同连接体的峰高度重叠，或相对强度受相干建立效率影响，宜用组成对照和衍射约束辅助判断，不能直接用单个峰强算分布。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.4117901",
+      "doi": "10.1002/anie.4117901",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-06",
+      "report_date": "2026-12-06",
+      "item_no": 6,
+      "title_cn": "低场 NMR 用 T₂ 分布识别掺混橄榄油",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "td_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "food_agriculture",
+        "quality_control"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "橄榄油和其他食用油",
+        "二元混合油",
+        "β-胡萝卜素与橄榄油香精"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chen 等从低场 NMR 的 T₂ 分布提取弛豫与峰面积特征，识别纯油、二元混合油以及加入 β-胡萝卜素或香精的样品。集成模型在研究数据中优于单模型；堆叠回归多项任务平均 R² 为 0.96，另用未参与建模的外部样品检验。",
+      "meaning_cn": "用弛豫谱做来料筛查时，可保存批次和样温信息，并用独立批次检验模型对混合比例的估计。T₂ 分布也会随油种或样品条件改变；论文模型的结果适用于所评估的油种和掺混范围，未知掺杂物仍需用其他方法确认。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Food Chemistry",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152513",
+      "doi": "10.1016/j.foodchem.2026.152513",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-07",
+      "report_date": "2026-12-06",
+      "item_no": 7,
+      "title_cn": "EPR 联合磁测量判定四铜三自由基配合物的基态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "四核 Cu(I) 配合物",
+        "二硫烯配体自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Livia Mascarenhas 等用单晶衍射解析四铜三自由基配合物，并把 EPR、变温磁化率和电子结构计算结合起来，支持配体上的三个未配对电子形成总自旋 S = 1/2 的双重态。四个铜中心的 Cu(I) 价态另由 X 射线光电子能谱核查。",
+      "meaning_cn": "对含多个自由基的配合物，可先用 EPR 和变温磁化率约束总自旋，再用计算检验不同耦合排列。EPR 与磁化率提供的是联合证据，不能单凭一条谱线把各未配对电子归属到铜中心或某一配体。",
+      "publication_date": "2026-12-04",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04373",
+      "doi": "10.1021/acs.inorgchem.6c04373",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-08",
+      "report_date": "2026-12-06",
+      "item_no": 8,
+      "title_cn": "14.1 T 局域 ¹³C MRS 估算骨骼肌乙酰肉碱通量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [
+        "polarization_transfer"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "大鼠骨骼肌",
+        "¹³C 乙酸",
+        "乙酰肉碱",
+        "谷氨酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Bastiaansen 等向大鼠输入 ¹³C 标记乙酸，用 14.1 T 局域 ¹³C MRS 和 ¹H→¹³C 极化转移观测骨骼肌乙酰肉碱的动态标记。将乙酰肉碱和谷氨酸的时间曲线纳入模型后，估得肉碱 O-乙酰转移酶通量为 0.031 ± 0.012 μmol·g⁻¹·min⁻¹。",
+      "meaning_cn": "该方案把信号随时间的变化转成通量估计。比较组间结果时，要保持体素选择、示踪条件与模型一致，并区分谱峰强度与拟合通量；目前展示的是 14.1 T 大鼠实验，低场或人体条件下的灵敏度仍需另行验证。",
+      "publication_date": "2026-12-03",
+      "time_scope": "7d_extension",
+      "source": "NMR in Biomedicine",
+      "url": "https://doi.org/10.1002/nbm.70463",
+      "doi": "10.1002/nbm.70463",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-09",
+      "report_date": "2026-12-06",
+      "item_no": 9,
+      "title_cn": "脉冲 EPR 退相干模拟：水–甘油与邻三联苯玻璃表现不同",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "水–甘油玻璃",
+        "邻三联苯玻璃",
+        "核自旋浴"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Jeschke 用局域团簇关联展开模拟脉冲 EPR 中的动力学解耦。计算推进到八阶，在所测条件下七阶已足够收敛；对水–甘油玻璃，模拟与实验吻合较好，对邻三联苯玻璃，收敛后仍有差异。研究为预印本。",
+      "meaning_cn": "给玻璃态样品拟合回波衰减时，可分别检查数值阶数是否收敛，以及收敛曲线是否符合实测谱。若换溶剂后仍有差异，继续提高展开阶数未必有效；应保留相同样品、温度及脉冲条件下的实测时间曲线作比较基准。",
+      "publication_date": "2026-12-04",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-11846201/v1",
+      "doi": "10.21203/rs.3.rs-11846201/v1",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    },
+    {
+      "item_id": "SF-20261206-10",
+      "report_date": "2026-12-06",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "probe"
+      ],
+      "sample_systems": [],
+      "information_type": "tender",
+      "summary_cn": "2026-12-04，深圳信息职业技术大学发布拟单一来源采购公示，拟购置 8 mm 固体核磁共振探头 1 套，预算 63.5 万元，征求意见至 12 月 11 日；2026-12-05，中国政府采购网刊登温州医科大学 400 MHz 核磁共振波谱仪公开招标（330000263030070000750-WMU-2026ZB986），采购 1 台，预算 230 万元、最高限价 200 万元，投标截止为 12 月 25 日 09:30（北京时间）。",
+      "meaning_cn": "深圳的 8 mm 探头用于现有波谱仪升级，面向低灵敏度和低频核素；12 月 11 日是公示意见截止。温州项目专门面向中小企业，公告允许联合体投标，报价上限按 200 万元执行。",
+      "publication_date": "2026-12-05",
+      "time_scope": "7d_extension",
+      "source": "深圳信息职业技术大学｜8 mm 固体核磁探头公示",
+      "url": "https://www.szyd11.com/ask/price/detail?id=1342",
+      "doi": "",
+      "alternative_sources": [
+        {
+          "name": "温州医科大学｜400 MHz 波谱仪招标",
+          "url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261205_27824743.htm"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "report_file": "SpinFront_2026-12-06.html"
+    }
+  ]
+}

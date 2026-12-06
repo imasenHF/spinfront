@@ -1088,6 +1088,12 @@
         "solution_nmr": "溶液内测量",
         "structural_biology": "组蛋白尾部构象系综",
         "paper": "原创结构研究"
+      },
+      "preprint_duplicate_check": {
+        "doi": "10.64898/2026.10.25.761679",
+        "title_and_author_match": true,
+        "published_arm": "retain peer-reviewed article",
+        "result": "Preprint DOI, first author/title and Chinese key terms were checked against the full archive; no previous daily item located."
       }
     },
     {
@@ -2426,10 +2432,31 @@
       "python tests/procurement.test.py": "pass: 7 cases",
       "python tests/build.test.py": "pass: 1 case",
       "screen_html_json_parity": "pass: 10 ordered entries; no separate procurement card; wording, dates, labels and links aligned; indices and homepage checked"
-    }
+    },
+    "public_verification": "Pass; five HTTP 200 endpoints; 10 entries and all corresponding fields match; procurement in scope only."
   },
   "deployment": {
-    "status": "pending_commit_and_verification"
+    "content_commit": "2d259a7dbc03d967909b041b430b9da3ce4385ea",
+    "build": "success",
+    "pages_deploy": "success",
+    "pages_completed_at": "2026-12-06T22:08:45Z",
+    "public_verification": "pass",
+    "actions_run": 47708211469,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/47708211469",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-07/",
+    "public_archive_url": "https://plastocyanin.org/spinfront/",
+    "validated_urls": [
+      "https://plastocyanin.org/spinfront/",
+      "https://plastocyanin.org/spinfront/2026-12-07/",
+      "https://plastocyanin.org/spinfront/data/2026/SpinFront_2026-12-07.json",
+      "https://plastocyanin.org/spinfront/index.json",
+      "https://plastocyanin.org/spinfront/search-index.json"
+    ],
+    "archive_totals": {
+      "issues": 109,
+      "items": 969
+    },
+    "procurement_display": "0 notices; scope paragraph only; preserved top-level procurement_status in canonical JSON."
   },
   "final_review_status": "approved"
 }

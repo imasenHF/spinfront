@@ -1,0 +1,440 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-08",
+  "scope_note": "检索截至2026-12-08 06:03（北京时间），优先核查过去24小时，并回扫12月1日至7日。可确认首发时刻的合格日报条目不足5条，已启动增强搜索，覆盖专业及综合期刊、预印本与题录、仪器软件、会议培训和国内外采购。对照最近7期及全库，排除已登记重复候选41项。部分出版社和采购平台受限，采用权威题录、官方列表及公开接口复查。共10条：9条学术资讯属近7天扩展，末条汇总近24小时的4份采购公告（登记21份候选，排除17份）。",
+  "items": [
+    {
+      "item_id": "SF-20261208-01",
+      "report_date": "2026-12-08",
+      "item_no": 1,
+      "title_cn": "用响应校正改善低温探头的碳谱定量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "probe"
+      ],
+      "sample_systems": [
+        "¹³C 定量测定",
+        "大口径低温探头"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Vasquez 等在评估 10 mm 低温探头时发现，两支探头采集的 ¹³C 谱在宽化学位移范围内出现积分响应不对称：低频端的峰相对偏弱，且偏差随仪器而异。团队测绘多台仪器的响应，提出补偿办法，并在经验证的频宽内获得可用于定量的 ¹³C 数据。",
+      "meaning_cn": "做跨官能团定量前，可用覆盖目标谱宽的已知组成样品测定每支探头的积分响应。换探头、控制台或采集条件后应复测；探头带来的灵敏度增益不能代替对积分偏差的检查。",
+      "publication_date": "2026-12-06",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70164",
+      "doi": "10.1002/mrc.70164",
+      "alternative_sources": [
+        {
+          "name": "权威题录",
+          "url": "https://api.crossref.org/works/10.1002/mrc.70164"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-02",
+      "report_date": "2026-12-08",
+      "item_no": 2,
+      "title_cn": "用核磁线圈中的铜测量样品区温度",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "instrumentation"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "NMR 线圈铜线",
+        "⁶³Cu"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sannikov 等把 NMR 线圈铜线本身用作温度传感器，在 9.1 MHz 测量 ⁶³Cu 的自旋晶格弛豫时间 T₁，覆盖 77–300 K。他们用氙饱和蒸气压和液氮沸点作独立温标，测得所用铜线的 Korringa 常数 T₁T 为 1.29 ± 0.01 s·K。",
+      "meaning_cn": "线圈读数靠近样品，可用来检查仪器设定温度与样品区温度是否偏离。迁移到其他线圈时宜重新标定，并量化线圈和样品的温差；该数值来自所测铜线，不能当成所有探头的标定常数。",
+      "publication_date": "2026-12-05",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Solids",
+      "url": "https://doi.org/10.26907/mrsej-26305",
+      "doi": "10.26907/mrsej-26305",
+      "alternative_sources": [
+        {
+          "name": "期刊第 26305 条及首发日期",
+          "url": "https://mrsej.kpfu.ru/contents.html#26305"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-03",
+      "report_date": "2026-12-08",
+      "item_no": 3,
+      "title_cn": "脉冲 EPR 区分三核铜配合物的弛豫与相干",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "三核铜配合物",
+        "冻结二氯甲烷溶液"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kubo 等用脉冲 EPR 比较轴向配体为氯或硫氰酸根的三核铜配合物。稀冻结二氯甲烷溶液中，两者在 10–40 K 的自旋晶格弛豫时间 T₁ 接近，但氯配合物在五个比较温度的相位记忆时间 Tₘ 均更长；10 K 时两者为 9.82 和 8.28 μs。",
+      "meaning_cn": "筛选分子自旋量子位时，可在相同基质和温度下分别测 T₁、Tₘ，并把冻结溶液的回波结果与固态磁化率分开解释。相近的静态自旋态或 T₁ 不足以预测哪种配体保留相干更久。",
+      "publication_date": "2026-12-06",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.71986",
+      "doi": "10.1002/chem.71986",
+      "alternative_sources": [
+        {
+          "name": "权威题录",
+          "url": "https://api.crossref.org/works/10.1002/chem.71986"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-04",
+      "report_date": "2026-12-08",
+      "item_no": 4,
+      "title_cn": "双核固体 NMR 量化胆固醇对膜纳米盘取向的影响",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "DMPC–甘草酸膜模型",
+        "胆固醇",
+        "脂质纳米盘"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Rokonujjaman 等联合温变 ³¹P 与 ¹⁴N 固体 NMR，研究 DMPC 和甘草酸膜模型中胆固醇对磁取向的影响。³¹P 识别囊泡向取向纳米盘的转变，¹⁴N 四极分裂和线形拟合进一步分辨不同脂质群体。在所测条件下，10 mol% 胆固醇使大型取向纳米盘的占比约为 70–80%。",
+      "meaning_cn": "做膜模拟体系时，可先用 ³¹P 筛查取向温区，再用 ¹⁴N 线形检查小纳米盘和非取向成分。70–80% 来自文中的特定配方和谱图模型；改变脂质、温度或加入蛋白后需要重新验证。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Langmuir",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c05290",
+      "doi": "10.1021/acs.langmuir.6c05290",
+      "alternative_sources": [
+        {
+          "name": "权威题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.langmuir.6c05290"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-05",
+      "report_date": "2026-12-08",
+      "item_no": 5,
+      "title_cn": "原位锂谱跟踪碳限域纳米硅的合金化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "battery"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "碳限域纳米硅",
+        "硅负极",
+        "硅锂合金"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Lin 等用工况 ⁷Li NMR 比较碳限域纳米硅和未限域的微米、纳米硅，区分限域样品的界面和体相嵌锂过程。线宽与弛豫分析支持限域样品的反应较均匀。研究将难逆晶态硅锂相受到抑制与压应力联系起来，并观察到电压低于 80 mV 后出现开路弛豫和效率下降。",
+      "meaning_cn": "比较不同硅碳电极的嵌锂行为时，可在相同电位窗口同步记录 ⁷Li 谱与电化学数据，并加上开路阶段。谱线与弛豫是局部锂环境的证据；压力数值依赖机理分析，80 mV 也不能当作其他配方的通用截止电压。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c19998",
+      "doi": "10.1021/jacs.6c19998",
+      "alternative_sources": [
+        {
+          "name": "权威题录",
+          "url": "https://api.crossref.org/works/10.1021/jacs.6c19998"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-06",
+      "report_date": "2026-12-08",
+      "item_no": 6,
+      "title_cn": "双区域永磁体缩短多相流 NMR 流量计",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "mr_velocimetry"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "process_analysis"
+      ],
+      "instrument_component_ids": [
+        "magnet"
+      ],
+      "sample_systems": [
+        "油–气–水混合流",
+        "双区域永磁体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Liu 等把流量计的上游增强极化区与下游均匀检测区分开。相对论文比较的 1.5 m Halbach 方案，双区域磁体缩至 460 mm。团队用轴向实测磁场核对模拟，并在 10–50 m³/h 的九种油气水标定工况中测得油、水和气体积分数的平均绝对差分别为 0.53、1.14 和 1.70 个百分点。",
+      "meaning_cn": "管线集成时，应同时关注上游极化停留时间与下游检测区均匀性。缩短的是磁体长度，分相指标也仅适用于文中标定工况；到现场测试前，可按实际流量和含气率复测响应。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Processes",
+      "url": "https://www.mdpi.com/2227-9717/14/23/3982",
+      "doi": "10.3390/pr14233982",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-07",
+      "report_date": "2026-12-08",
+      "item_no": 7,
+      "title_cn": "用 PRE 信号强度比判定单链 DNA 的结合方向",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "paramagnetic_nmr",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "人源 hSSB1/hSSB2",
+        "单链 DNA",
+        "蛋白–DNA 复合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Heggen 等用顺磁弛豫增强（PRE）比较 HSQC 谱峰强度比，把单链 DNA 在蛋白表面的方向判定简化为半定量实验。他们先用两个已有结构参照的体系验证，再测试人源 hSSB1 和 hSSB2，实验支持两种蛋白均采取先前结构模型提出的结合方向。",
+      "meaning_cn": "若任务只是分辨两种相反取向，可优先考虑峰强度比并配合已知构型的对照。遇到谱峰重叠、信号损失或多种构象共存时，宜增加独立验证；强度比不能直接当作精确距离。",
+      "publication_date": "2026-12-06",
+      "time_scope": "7d_extension",
+      "source": "Proteins: Structure, Function, and Bioinformatics",
+      "url": "https://doi.org/10.1002/prot.70200",
+      "doi": "10.1002/prot.70200",
+      "alternative_sources": [
+        {
+          "name": "权威题录",
+          "url": "https://api.crossref.org/works/10.1002/prot.70200"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-08",
+      "report_date": "2026-12-08",
+      "item_no": 8,
+      "title_cn": "EPR 辅助鉴定双钴卟啉笼的含氧中间体",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "双核钴卟啉笼",
+        "钴–超氧物种"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Li 等比较钴中心距离不同的双核卟啉笼，以 EPR 和高分辨质谱共同支持对 Co(III)–超氧中间体的归属。电化学结果显示，所测系列中钴中心较近的体系更有利于四电子氧还原。光谱给出含氧物种的证据，电子转移途径则由电化学比较评估。",
+      "meaning_cn": "比较双金属催化位点时，可按同一套条件采集 EPR、质谱和电化学数据，核查位点变化是否同时改变含氧信号与反应选择性。中间体的谱学归属不能单独证明完整反应路径。",
+      "publication_date": "2026-12-01",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.71975",
+      "doi": "10.1002/chem.71975",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43116496&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-09",
+      "report_date": "2026-12-08",
+      "item_no": 9,
+      "title_cn": "用 NMR 动力学数据检验蛋白构象系综预测",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "溶液蛋白",
+        "低布居激发态",
+        "构象系综"
+      ],
+      "information_type": "review",
+      "summary_cn": "El Nesr 等综述了如何把溶液 NMR 弛豫实验用于蛋白构象系综的机器学习基准。文章区分了实验可推断的状态布居、交换速率和化学位移指纹，并讨论这些量如何约束低布居激发态的模型。作者指出，现有系综预测评估较少用到这类数据。",
+      "meaning_cn": "建立评测时，可保留未参与训练或拟合的 NMR 数据，分别比较模型对布居、交换和谱学观测量的预测。单个预测结构与参考结构相似，不能说明构象群体及其交换过程也准确。",
+      "publication_date": "2026-12-06",
+      "time_scope": "7d_extension",
+      "source": "Current Opinion in Structural Biology",
+      "url": "https://doi.org/10.1016/j.sbi.2026.103446",
+      "doi": "10.1016/j.sbi.2026.103446",
+      "alternative_sources": [
+        {
+          "name": "权威题录",
+          "url": "https://api.crossref.org/works/10.1016/j.sbi.2026.103446"
+        },
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43144664&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    },
+    {
+      "item_id": "SF-20261208-10",
+      "report_date": "2026-12-08",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [],
+      "information_type": "tender",
+      "summary_cn": "2026-12-07，莆田学院发布 600 MHz 核磁共振波谱仪 1 套的公开招标，预算及最高限价均为 930 万元，投标截止为 2026-12-29 08:30；同日，中国石油化工股份有限公司茂名分公司公示 CHH26050 核磁共振仪询比采购预成交结果，北京泓泰天诚科技有限公司为预成交供应商，公示至 2026-12-10 17:30；中国科学院上海有机化学研究所公告高灵敏度高温核磁共振谱仪及配套系统中标，原招标预算及最高限价均为 1062 万元，Bruker Ascend Evo 600 一套中标价 1061.10 万元；湖南师范大学公告未来技术研究院电子顺磁共振波谱仪中标结果，预算 300 万元，广州市诚屹进出口有限公司中标，金额 298.80 万元。上述时刻均为北京时间。",
+      "meaning_cn": "莆田项目允许进口，招标文件获取期至 12 月 14 日；茂名预成交公示列明交货日为 2027 年 5 月 31 日。上海和湖南两份结果公告均已明确中标金额。",
+      "publication_date": "2026-12-07",
+      "time_scope": "24h",
+      "source": "莆田学院｜600 MHz 核磁招标",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261207_27831402.htm",
+      "doi": null,
+      "alternative_sources": [
+        {
+          "name": "中石化茂名分公司｜CHH26050 预成交公示",
+          "url": "https://ec.sinopec.com/f/supp/notice/bidNotice.do?id=F5DFC9496EBF0FD9F4456DDF7445F071"
+        },
+        {
+          "name": "中国科学院上海有机化学研究所｜高温核磁中标",
+          "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261207_27830010.htm"
+        },
+        {
+          "name": "湖南师范大学｜第106批 EPR 中标结果",
+          "url": "https://zfcg.rednet.cn/content/646056/99/16543209.html"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "report_file": "SpinFront_2026-12-08.html"
+    }
+  ]
+}

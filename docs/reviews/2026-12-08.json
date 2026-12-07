@@ -4220,10 +4220,30 @@
       "python tests/build.test.py": "pass: 1 case",
       "screen_html_json_parity": "pass: 10 ordered entries; exact summaries, dates, tags, all links; final article contains four independently linked procurement notices; site indices agree"
     },
-    "public_verification": "pending"
+    "public_verification": "Pass: five HTTP 200 endpoints; compare canonical JSON, issue order, all text, dates, tags and source links, home and both indices; 4 notices in the final item."
   },
   "deployment": {
-    "status": "pending GitHub submission and exact-sha Actions/Pages verification"
+    "content_commit": "7a090ced9d9893fca584af39098459d92c5d86b9",
+    "build": "success",
+    "pages_deploy": "success",
+    "pages_completed_at": "2026-12-07T22:16:30Z",
+    "public_verification": "pass",
+    "actions_run": 47932157996,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/47932157996",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-08/",
+    "public_archive_url": "https://plastocyanin.org/spinfront/",
+    "validated_urls": [
+      "https://plastocyanin.org/spinfront/",
+      "https://plastocyanin.org/spinfront/2026-12-08/",
+      "https://plastocyanin.org/spinfront/data/2026/SpinFront_2026-12-08.json",
+      "https://plastocyanin.org/spinfront/index.json",
+      "https://plastocyanin.org/spinfront/search-index.json"
+    ],
+    "archive_totals": {
+      "issues": 110,
+      "items": 979
+    },
+    "procurement_display": "4 original announcements, 4 independent links, 1 tender article at the end."
   },
   "final_review_status": "approved"
 }

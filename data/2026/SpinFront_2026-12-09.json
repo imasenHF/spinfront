@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-09",
+  "scope_note": "检索截至2026-12-09 06:02（北京时间），优先查过去24小时，并回扫12月2日至8日。可确认首发时刻的合格条目不足5条，已启动增强搜索，覆盖专业及综合期刊、预印本与机构、仪器软件与应用、会议培训及国内外采购。对照最近7期及全库，排除已登记重复候选27项。部分出版或公告原文受限，以题录、官方列表及公开接口补查。本期10条，均列近7天扩展；末条为2份新增已核实采购公告（登记18份，排除16份）。",
+  "items": [
+    {
+      "item_id": "SF-20261209-01",
+      "report_date": "2026-12-09",
+      "item_no": 1,
+      "title_cn": "抑制极化剂弛豫损失，提高固体光 CIDNP 增强",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "photo_cidnp",
+        "mas"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "illumination"
+      ],
+      "sample_systems": [
+        "PhotoPol-Scy",
+        "PhotoPol-S",
+        "固体基体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Visegrádi 等设计了新型光极化剂 PhotoPol-Scy，在保留光化学活性核心的同时去除了候选弛豫损失位点。在 9.4 T、约 100 K、450 nm 照射及魔角旋转条件下，基体 ¹H 信号增强比对照提高约一个数量级，最高增强因子为 −1240 ± 170；计算所得稳态增强因子为 −505。",
+      "meaning_cn": "评估面向固体探头的光增强方案时，应分别比较峰值增强、稳态增强和单位时间灵敏度，并控制光耦合和温度。负号表示极化信号相位反转；最高增强不能直接当成连续采集的增益。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c19718",
+      "doi": "10.1021/jacs.6c19718",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43149536&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-02",
+      "report_date": "2026-12-09",
+      "item_no": 2,
+      "title_cn": "DOSY 测摩尔质量时，低聚物标定不宜外推到高聚物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "dosy"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "聚丙烯酸甲酯",
+        "聚甲基丙烯酸甲酯"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Silva 等用扩散有序谱和体积排阻色谱比较聚丙烯酸甲酯及聚甲基丙烯酸甲酯的低聚物与高聚物。以高聚物曲线估算低聚物，两个体系的平均误差分别为 10.5% 和 9.5%；反向用低聚物曲线估算高聚物，误差升至 35.0% 和 58.4%。",
+      "meaning_cn": "测量跨分子量区间的样品时，可用对应聚合物和溶剂制备标定系列，并以色谱验证扩散系数到摩尔质量的转换。这里的误差来自两类模型聚合物，不能直接用于支化或溶剂化行为不同的样品。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70165",
+      "doi": "10.1002/mrc.70165",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.1002/mrc.70165"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-03",
+      "report_date": "2026-12-09",
+      "item_no": 3,
+      "title_cn": "电化学 EPR 发现镁电解液中的醌停留在半醌阶段",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "ec_epr"
+      ],
+      "application_ids": [
+        "battery"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "菲醌",
+        "半醌自由基阴离子",
+        "镁电解液"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Dorrani 等用循环伏安联用 EPR 识别菲醌还原中的中间体，发现镁离子存在时半醌自由基阴离子明显稳定。带位阻的菲醌衍生物给出相近信号，支持镁离子配位而非芳环堆积是主要因素。结果解释了实验中每个醌单元仅能利用约一个电子的容量。",
+      "meaning_cn": "把 EPR 信号出现的电位与伏安曲线对应，可检查第二步还原前中间体是否持续存在。EPR 对有未配对电子的中间体敏感，判断未形成二阴离子仍需结合电化学；不同醌结构与电解液应分别验证。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.75954",
+      "doi": "10.1002/adma.75954",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43150747&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-04",
+      "report_date": "2026-12-09",
+      "item_no": 4,
+      "title_cn": "用一维交换谱测 1,1′-联芘轴旋转势垒",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "1,1′-联芘",
+        "邻位甲基",
+        "变温一维 EXSY"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Yamashita 等在 1,1′-联芘上引入均三甲苯基，利用受限旋转使邻位甲基产生可区分的 ¹H 信号。变温一维交换谱给出各温度的交换速率，由此求得 408 K 下的对映异构化活化吉布斯自由能为 26.6 ± 0.1 kcal/mol。",
+      "meaning_cn": "当对映体本身难以用普通溶液谱分开时，可利用同一分子中可分辨的报告峰读出交换。比较势垒时要注明温度和速率定义；若更换报告基团，也需评估该基团对待测旋转的扰动。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.71983",
+      "doi": "10.1002/chem.71983",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43149978&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-05",
+      "report_date": "2026-12-09",
+      "item_no": 5,
+      "title_cn": "发光双自由基在室温脉冲 EPR 中保持可测相干",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氮碳双自由基",
+        "三重态分子"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wang 等研究由氮中心和碳中心自由基组成的三重态分子。室温脉冲 EPR 测得相位记忆时间为 493.7 ns；另一组光学测量在 90 K、约 10 mT 下得到约 −2.71% 的发光响应。团队提出，激发态的超精细相互作用可能参与低场响应。",
+      "meaning_cn": "可用室温回波筛查候选发光分子的相干时间，再单独复核磁场和温度对光学信号的影响。两个数值来自不同条件，不能据此推断低温光学响应与室温相干来自同一过程。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie-26-23203",
+      "doi": "10.1002/anie-26-23203",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43146612&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-06",
+      "report_date": "2026-12-09",
+      "item_no": 6,
+      "title_cn": "纳米多孔碳的计算位移主要反映骨架整体磁响应",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "无序纳米多孔碳",
+        "孔内吸附分子",
+        "核独立化学位移"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kress 等对模拟的无序纳米多孔碳计算孔内平均核独立化学位移，重现了商用多孔碳实验所见负位移。将屏蔽作用拆分后，计算显示整体磁化率贡献占主导，而 sp² 域面积与位移仅中等相关，杂原子含量和六元环比例的相关性较弱。",
+      "meaning_cn": "用吸附分子的 NMR 位移比较碳材料时，单一峰位不宜直接换算成芳香域尺寸。可在统一吸附条件下结合孔结构和体磁化率对照；文中的核独立位移是计算量，与实际分子谱峰需要分别说明。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c20738",
+      "doi": "10.1021/jacs.6c20738",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43148167&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-07",
+      "report_date": "2026-12-09",
+      "item_no": 7,
+      "title_cn": "人源 Sin3A 的 PAH2 结构域获得近完整主链归属",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "人源 Sin3A PAH2",
+        "295–395 位残基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Shu 等对人源 Sin3A 的 PAH2 结构域 295–395 位残基开展溶液 NMR，完成 ¹H、¹³C 和 ¹⁵N 的主链与侧链共振归属。¹H–¹⁵N HSQC 的谱峰分散良好，主链归属完整度为 98.6%。由化学位移得到的模型以 α 螺旋为主，与已报道的 PAH2 折叠总体相符。",
+      "meaning_cn": "这套归属可作为同一结构域开展相互作用和动力学测量的峰表起点。构建体边界、溶液条件或结合状态变化时，应重新匹配关键峰；化学位移建模无法单独确定局部环区的精细构象。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Biomolecular NMR Assignments",
+      "url": "https://doi.org/10.1007/s12104-026-10292-3",
+      "doi": "10.1007/s12104-026-10292-3",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43147375&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-08",
+      "report_date": "2026-12-09",
+      "item_no": 8,
+      "title_cn": "用 ¹⁹F NMR 区分三核和十一核铁羧酸簇",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "含氟羧酸配体",
+        "三核与十一核铁簇"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sahni 等给铁羧酸簇引入含氟配体，用 ¹⁹F NMR 跟踪三核铁簇向更高核数物种转化。反应产物的特征氟谱和电喷雾质谱互证，支持十一核铁簇的组成。改变反应配比和碱的用量，两个簇的相对分布会变化。",
+      "meaning_cn": "对于含氟配体的金属簇，可先取得参照谱，再用 ¹⁹F 信号追踪溶液中的不同簇。受到铁中心顺磁弛豫影响时，峰宽与积分响应可能随物种改变，定量前需单独验证；核数归属宜继续与质谱交叉核对。",
+      "publication_date": "2026-12-05",
+      "time_scope": "7d_extension",
+      "source": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.6c11902",
+      "doi": "10.1021/acsomega.6c11902",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acsomega.6c11902"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-09",
+      "report_date": "2026-12-09",
+      "item_no": 9,
+      "title_cn": "EPR 与光谱联合追踪蛋白结合的双亚硝酰铁配合物",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "牛血清白蛋白",
+        "酵母硫氧还蛋白",
+        "双亚硝酰铁配合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Medeiros 等结合 EPR、紫外可见吸收和巯基氧化态分析，比较牛血清白蛋白与酵母硫氧还蛋白在 pH 7.4 下形成蛋白结合双亚硝酰铁配合物的过程。两种模型蛋白均比小分子对照谷胱甘肽形成得快，并伴随巯基氧化；结果与巯基自由基参与的解释一致。",
+      "meaning_cn": "要区分配合物形成与其后续稳定，可把 EPR 信号的时间变化和独立的巯基读数对照。研究比较了两个模型蛋白，不能据此推定所有蛋白都有相同速率，也不能仅凭 EPR 确定每一步中间反应。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04675",
+      "doi": "10.1021/acs.inorgchem.6c04675",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43150224&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    },
+    {
+      "item_id": "SF-20261209-10",
+      "report_date": "2026-12-09",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [],
+      "information_type": "tender",
+      "summary_cn": "2026-12-08，郑州大学公布化学学院、平原实验室金属有机化学研究项目设备采购合同（豫财招标采购-2026-1366）：包含台式宽带核磁共振波谱仪 X-Pulse 1 台，合同单价 83.67 万元；项目合同总额 259.80 万元，原招标项目预算及最高限价均为 272.30 万元；2026-12-04，中国地质大学（北京）公开生态环境学院雄安校区设备购置第一批“两新”项目采购意向，清单含电子顺磁共振波谱仪 1 台，整包预算 6058.24 万元，预计 2027 年 1 月采购。",
+      "meaning_cn": "合同于 2026-12-07 签订。272.30 万元是原招标整包预算及最高限价；83.67 万元对应合同中的台式核磁单项，并非整包金额。地大公告是采购意向，6058.24 万元适用于整批设备；公告未单列 EPR 预算。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "郑州大学｜台式宽带核磁采购合同",
+      "url": "https://www7.zzu.edu.cn/ztb/info/1133/21304.htm",
+      "doi": null,
+      "alternative_sources": [
+        {
+          "name": "中国地质大学（北京）｜雄安校区 EPR 采购意向",
+          "url": "https://zbcg.cugb.edu.cn/provider/#/publish/20MX8X250XUUE1LP"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "report_file": "SpinFront_2026-12-09.html"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-10",
+  "scope_note": "检索截至2026-12-10 06:03（北京时间），优先核查过去24小时，并回扫12月3日至9日。可确认首发时刻在24小时内的合格条目不足5条，已启动增强搜索，覆盖专业与综合期刊、预印本与机构、仪器软件与应用、会议培训及国内外采购。对照最近7期与全库，排除已登记重复候选35项。部分出版方和平台访问受限，采用权威题录、官方分类列表与公开接口复查。共10条：9条学术资讯列近7天扩展，末条为近24小时内1份采购公告（登记16份，排除15份）。",
+  "items": [
+    {
+      "item_id": "SF-20261210-01",
+      "report_date": "2026-12-10",
+      "item_no": 1,
+      "title_cn": "氮化硼表面并五苯实现室温光学探测磁共振",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "odmr"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "并五苯自旋系综",
+        "六方氮化硼",
+        "氘代并五苯"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhou 等在六方氮化硼表面构建并五苯分子自旋系综。室温 ODMR 在 917 和 1433 MHz 读出三重态跃迁，Hahn 回波 T₂ 为 2.4 μs；4 K 时为 3.4 μs。4 K 下氘代将 Hahn 回波 T₂ 延长至 39.8 μs，进一步施加动态解耦后测得超过 300 μs 的相干时间。",
+      "meaning_cn": "比较表面自旋传感方案时，需分别核对工作温度、核同位素和回波序列。文中在室温演示了邻近质子与下方磁层漏场的探测，超过 300 μs 的数据对应低温氘代和动态解耦条件。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Nature Nanotechnology",
+      "url": "https://www.nature.com/articles/s41565-026-02321-y",
+      "doi": "10.1038/s41565-026-02321-y",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-02",
+      "report_date": "2026-12-10",
+      "item_no": 2,
+      "title_cn": "合并演化时间，缩短固体 NMR 位点弛豫测量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "nus",
+        "multidimensional_nmr",
+        "relaxometry"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "模型蛋白",
+        "MthK 钾通道",
+        "位点弛豫"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Öster 等在预印本中用 accordion 方法把两个独立的时间演化段合并到一个间接维度，并结合非均匀采样。模型体系评估显示，位点弛豫速率测量较传统做法至少节省一个数量级的时间；在 MthK 钾通道上，数天内取得了适合提取速率的三维谱。",
+      "meaning_cn": "评估膜蛋白方案时，可先在峰可分辨的样品上与常规采样对照，检查采样表和重建是否使弱峰的弛豫曲线失真。获得三维谱的时间还取决于样品灵敏度、谱峰重叠和目标速率的不确定度。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.04.771331",
+      "doi": "10.64898/2026.12.04.771331",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 版本与摘要",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.04.771331"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-03",
+      "report_date": "2026-12-10",
+      "item_no": 3,
+      "title_cn": "²⁷Al 固体 NMR 揭示超小孔分子筛水合配位变化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "ZJM-9 铝磷酸盐分子筛",
+        "限域水"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Xiong 等用低剂量电镜与电子叠层重建定位微孔铝磷酸盐 ZJM-9 中的水，发现水更倾向于保留在最大笼相连的直通道。²⁷Al 魔角旋转核磁进一步显示，水合后五配位和六配位铝信号贡献增加，与水参与骨架铝配位的解释一致。",
+      "meaning_cn": "可把干燥与水合样品的 ²⁷Al 谱进行配对，区分吸水前后配位环境变化。谱图约束铝位点的配位状态；水在不同笼中的空间分布依赖独立成像，不能直接从五配位和六配位峰面积换算。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.7044765",
+      "doi": "10.1002/anie.7044765",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43155878&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-04",
+      "report_date": "2026-12-10",
+      "item_no": 4,
+      "title_cn": "动态 T₂ 谱区分致密砂岩气驱水后的残余水",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "td_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "致密砂岩岩心",
+        "油气孔喉",
+        "气驱水"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sun 等用性质相近的致密砂岩岩心对照稳态和瞬态充气，连续记录核磁 T₂ 谱，按谱段比较不同孔喉区间的动用与残水。在两种条件下大孔均先动用；瞬态充气更易沿优势通道推进，小孔启动压力在该组岩心中由稳态下的 5 MPa 升至 25 MPa。",
+      "meaning_cn": "对于致密岩心，可同步记录压力、产液量和 T₂ 谱，辨别水从哪个谱段移出、哪个谱段持续残留。T₂ 到孔径的换算受表面弛豫及岩性影响，文中的压力阈值不能直接当成其他岩心的通用参数。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Geosciences",
+      "url": "https://doi.org/10.3390/geosciences16120523",
+      "doi": "10.3390/geosciences16120523",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.3390/geosciences16120523"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-05",
+      "report_date": "2026-12-10",
+      "item_no": 5,
+      "title_cn": "变温 NMR 结合计算辨析环九碳配体的动态离域",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "环九碳配体",
+        "镧系配合物",
+        "12π 电子中间体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Mahieu 等研究环九碳配体的氧化还原和偶联，分离到含罕见 12π 电子配体骨架的镧系中间体。变温 NMR 显示该体系具有明显动态性；结合密度泛函计算，电子离域特征与 Möbius 型芳香性的解释一致。研究还观察到两类还原片段之间的转化。",
+      "meaning_cn": "遇到平均化共振时，可先用变温谱区分交换与静态对称性的可能影响，再用结构和计算数据核查离域模型。谱峰平均本身不能确定芳香性拓扑，解释时应保留独立证据。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c17967",
+      "doi": "10.1021/jacs.6c17967",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43156148&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-06",
+      "report_date": "2026-12-10",
+      "item_no": 6,
+      "title_cn": "利用扩散差异，从同一样品读出蛋白凝聚相的位点信号",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "H1.0",
+        "前胸腺素 α",
+        "蛋白液液相分离"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Buus 等在预印本中分析组蛋白 H1.0 与前胸腺素 α 形成的凝聚体。研究利用稀相与浓相平移扩散速率的差异，从同一双相样品选择性读出浓相 NMR 信号。位点结果显示，浓相中的相互作用覆盖更广的序列区域，蛋白主链运动也相对减慢。",
+      "meaning_cn": "测双相样品时，可用两相扩散差异选择读出条件，并检查稀相峰是否仍有残留。选择性读出依赖扩散对比和谱峰分辨率；若两相交换过快或扩散差异不足，信号归相需要独立验证。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.07.771924",
+      "doi": "10.64898/2026.12.07.771924",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 版本与摘要",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.07.771924"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-07",
+      "report_date": "2026-12-10",
+      "item_no": 7,
+      "title_cn": "核磁与质谱互证氟化位置改变纳米笼的客体选择",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟化钯配位纳米笼",
+        "富勒烯",
+        "环状客体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pèlachs 等用 NMR、高分辨质谱及分子动力学比较不同位置氟化的钯配位纳米笼。金属夹位置的氟化使腔体扩大，改变了 C₆₀ 与较大组合客体的结合；在卟啉面板氟化时，富勒烯仍能结合，但另一环状客体受抑。研究同时观察到由配位协同形成的三元包合体。",
+      "meaning_cn": "比较客体选择性时，可对不同氟化位置及各客体分别做结合对照，用溶液峰变化和质谱计量关系互证。仅看到峰位变化不足以区分结合计量、交换和笼体重排。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c21739",
+      "doi": "10.1021/jacs.6c21739",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43153537&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-08",
+      "report_date": "2026-12-10",
+      "item_no": 8,
+      "title_cn": "工况 EPR 为硝酸盐电还原中的氢自由基提供证据",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "operando_epr",
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "electrosynthesis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "铜掺杂氧化锡",
+        "硝酸盐电还原",
+        "氢自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Gautam 等研究稀量铜掺杂氧化锡催化硝酸盐电还原。工况 EPR 结合自旋捕获得到支持氢自由基形成的信号；溶剂同位素与不同酸度下的电化学结果支持质子耦合电子转移。氮同位素标记则用于区分产物氮的来源。",
+      "meaning_cn": "复核工况 EPR 证据时，可比较有无偏压、底物及捕获剂的对照，并与电化学信号对应。捕获信号支持存在自由基，不能单独确定它来自哪一个表面位点、在主反应路径上占多大比例。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "ACS Catalysis",
+      "url": "https://doi.org/10.1021/acscatal.6c07064",
+      "doi": "10.1021/acscatal.6c07064",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acscatal.6c07064"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-09",
+      "report_date": "2026-12-10",
+      "item_no": 9,
+      "title_cn": "用 ¹H 和 ¹¹B 谱训练四极核耦合判读",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "四极 ¹¹B",
+        "硼簇教学样品",
+        "实验报告"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Midson 等以硼簇的 ¹H、¹¹B 核磁谱与红外结果设计高年级无机实验，并回顾三学年的 223 份报告。学生能掌握部分四极核谱的判读，但对 ¹H 峰与四极核耦合的解释、以及分子对称性与动态平均的区别仍容易混淆。",
+      "meaning_cn": "设计四极核谱学课程时，可要求学生用同一试样的两种核谱相互验证，分别说明耦合、多重峰和动态平均。研究基于学习报告，未证明这些误差在所有课程或其他类型四极核体系中同样出现。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Journal of Chemical Education",
+      "url": "https://doi.org/10.1021/acs.jchemed.6c01467",
+      "doi": "10.1021/acs.jchemed.6c01467",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acs.jchemed.6c01467"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    },
+    {
+      "item_id": "SF-20261210-10",
+      "report_date": "2026-12-10",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [],
+      "information_type": "tender",
+      "summary_cn": "2026-12-09，中国科学院南京土壤研究所发布高性能低场核磁共振分析系统采购项目公开招标（OITC-G260364079），拟采购 1 套，预算及最高限价均为 100 万元，不允许采购进口产品。投标截止及开标时间均为 2026-12-30 09:30（北京时间）。",
+      "meaning_cn": "招标文件获取期为 12 月 9 日至 16 日，工作日 09:00–11:00、13:00–17:00（北京时间）。按整包投标，不接受联合体。",
+      "publication_date": "2026-12-09",
+      "time_scope": "24h",
+      "source": "中国科学院南京土壤研究所｜低场 NMR 公开招标",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202612/t20261209_27850253.htm",
+      "doi": null,
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "report_file": "SpinFront_2026-12-10.html"
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-11",
+  "scope_note": "检索截至2026-12-11 06:02（北京时间），优先核查过去24小时，并回扫12月4日至10日。可确认首发时刻在24小时以内的合格条目不足5条，已启动增强搜索，覆盖专业与综合期刊、预印本与机构、仪器软件与应用、会议培训及国内外采购。对照最近7期和全库，排除已登记重复候选22项。部分出版或采购入口受限，使用权威题录、官方分类列表与公开接口复查。本期10条：9条学术资讯列近7天扩展，末条为近24小时内1份采购公告（登记16份，排除15份）。",
+  "items": [
+    {
+      "item_id": "SF-20261211-01",
+      "report_date": "2026-12-11",
+      "item_no": 1,
+      "title_cn": "台式 NMR 把超极化的信噪比用于分辨重叠峰",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [
+        "dnp",
+        "spectral_processing",
+        "multinuclear_nmr",
+        "reaction_monitoring"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "超极化样品",
+        "磷酸钙成核",
+        "氢碳磷谱"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pötzl 等将溶解动态核极化与矩阵束重建相结合，在 42–60 MHz 台式仪器上采集 ¹H、¹³C 和 ³¹P 谱。单次采集的信号增强最高达 3 万倍，重建可分开常规低场谱中重叠的峰。团队还用 ³¹P 实时监测磷酸钙成核。",
+      "meaning_cn": "做低场方法对照时，可分别报告原始 FID 的信噪比、重建后的分峰能力和重复性，并用高场参考谱检查弱峰。这里改善的是从信号中辨认谱峰的能力，化学位移色散本身没有改变。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aek9992",
+      "doi": "10.1126/sciadv.aek9992",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43159511&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-02",
+      "report_date": "2026-12-11",
+      "item_no": 2,
+      "title_cn": "最高 34 T 的高场 EPR 跟踪三价锰的自旋态切换",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Mn(III) 螯合物",
+        "单晶与粉末",
+        "零场分裂"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kelly 等用远红外磁谱和最高 34 T 的单晶高场 EPR，研究三价锰配合物在约 51 K 的三重态与五重态切换。EPR 显示五重态的零场分裂主轴偏离 O–Mn–O 方向，轴向参数 D 约为 +5.66 cm⁻¹；两个三重态位点的 D 均约为 +21 cm⁻¹。研磨后粉末中三重态特征消失。",
+      "meaning_cn": "拟合具有大零场分裂的配合物时，可把变温、晶体取向和高场跃迁放在同一组分析中。该研究的粉末与单晶结果有别；若要比较两者，应先核查粒度或晶格约束是否改变了待测自旋态。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c19472",
+      "doi": "10.1021/jacs.6c19472",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43158605&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-03",
+      "report_date": "2026-12-11",
+      "item_no": 3,
+      "title_cn": "NMR 弛豫与散射对照揭示无序蛋白力场的不同偏差",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "无序蛋白",
+        "α-突触核蛋白",
+        "p53 N 端结构域"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Rios 等将两种分子动力学力场产生的无序蛋白系综与 NMR 化学位移、弛豫和散射数据比较。对 α-突触核蛋白和 p53 的 N 端结构域，一种力场给出的尺寸偏小，但弛豫率仍接近实验；另一种得到较伸展的系综，却未准确再现较慢的动力学。",
+      "meaning_cn": "检验无序蛋白的模拟结果时，宜分别比较整体尺寸和位点动力学。弛豫率或散射曲线单独吻合都不足以证明整个系综准确；从多个构象出发的独立轨迹可用于检查初始结构偏差。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Journal of Chemical Information and Modeling",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02842",
+      "doi": "10.1021/acs.jcim.6c02842",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43161947&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-04",
+      "report_date": "2026-12-11",
+      "item_no": 4,
+      "title_cn": "3 T 编辑 MRS 与组织质谱对照验证胶质瘤代谢读数",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "2-羟基戊二酸",
+        "胱硫醚",
+        "胶质瘤术前波谱"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Brun‐Vergara 等在 84 名受试者中用 3 T MEGA-PRESS 测量 2-羟基戊二酸和胱硫醚，并与切除组织的液相色谱质谱对照。在拟合不确定度阈值 CRLB ≤10% 时，2-羟基戊二酸识别 IDH 突变胶质瘤的灵敏度为 67%、特异度为 98%；胱硫醚区分少突胶质细胞瘤的表现较弱。",
+      "meaning_cn": "比较编辑波谱的验证结果时，应同时记录序列、拟合质控阈值和样本定义。该队列的高特异度没有消除漏检，波谱的分类表现也不能直接替代病理与分子分型。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance Imaging",
+      "url": "https://doi.org/10.1002/jmri.70638",
+      "doi": "10.1002/jmri.70638",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.1002/jmri.70638"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-05",
+      "report_date": "2026-12-11",
+      "item_no": 5,
+      "title_cn": "EPR 与冷冻电镜共同辨认固氮酶反应中的金属中心状态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "钼固氮酶",
+        "铁钼辅因子",
+        "模型底物周转"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Warmack 等结合 EPR 与冷冻电镜研究钼固氮酶在模型底物周转时的金属辅因子。冷冻电镜显示反应产物桥联于 Fe2 和 Fe6，取代一处带硫位点；另一带硫位点附近也出现密度差异。EPR 为对应周转样品提供了独立的电子态证据。",
+      "meaning_cn": "比较金属酶的反应快照时，可用光谱判断所观测的电子态是否与结构样品一致，再由成像确定配位位置。模型底物的桥联结构不能直接等同于天然氮气还原中间体。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.ael2117",
+      "doi": "10.1126/sciadv.ael2117",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43159498&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-06",
+      "report_date": "2026-12-11",
+      "item_no": 6,
+      "title_cn": "1.5 T 氢波谱跟踪离体胶质瘤细胞团的信号变化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [
+        "probe"
+      ],
+      "sample_systems": [
+        "T98G 细胞团",
+        "离体 ¹H MRS",
+        "小体积接收线圈"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Dynarowicz 等用 1.5 T 系统和小体积接收线圈采集胶质瘤细胞团的 ¹H 波谱，观察到脂质信号随时间增加、乳酸先升后降。另用 300 MHz 核磁仪与 1.5 T 系统比较所用化合物的谱峰，11 个对应峰的位移平均绝对差为 0.02 ppm；一处烯烃峰在 1.5 T 未分开。",
+      "meaning_cn": "小体积线圈让临床系统可以测离体样品，但位移接近不等于代谢物浓度一致。该工作未对细胞团做高场验证或绝对定量，也未按活细胞数归一；谱峰变化只能作为后续研究的线索。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Molecules",
+      "url": "https://www.mdpi.com/1420-3049/31/24/4560",
+      "doi": "10.3390/molecules31244560",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-07",
+      "report_date": "2026-12-11",
+      "item_no": 7,
+      "title_cn": "自旋捕获 EPR 辨析风化土壤氧化反应的活性物种",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "environment"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "高度风化热带土壤",
+        "菲",
+        "过硫酸盐氧化体系"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Qutob 等研究风化热带土壤中菲的氧化去除，用 EPR 自旋捕获和清除实验交叉判断活性物种。研究将羟基自由基判为主要物种，认为它主要来自过硫酸盐活化产生的硫酸根自由基；超氧自由基贡献较小，在所测条件下未检出单线态氧。",
+      "meaning_cn": "测土壤悬浮体系时，可结合矿物空白、氧化剂空白及清除剂对照，核查捕获信号和去除行为是否同步。未检出只适用于该捕获方法及检测条件；不同有机质含量和盐度会改变结果。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Journal of Hazardous Materials",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144476",
+      "doi": "10.1016/j.jhazmat.2026.144476",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43159943&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-08",
+      "report_date": "2026-12-11",
+      "item_no": 8,
+      "title_cn": "EPR 参与辨析硝酸盐和二氧化碳共还原中的活性氢",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "electrosynthesis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "共价有机框架",
+        "硝酸盐和二氧化碳共还原",
+        "活性氢"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Guan 等用电化学吸附、EPR 与工况光谱分析有机框架负载金属催化体系，认为界面环境使活性氢供给更接近中间体消耗需求。该体系的尿素法拉第效率为 75.2%。水解离与后续碳氮偶联的自由能变化来自计算，不能当作 EPR 的直接测量。",
+      "meaning_cn": "比较不同界面材料时，可把活性氢证据与产物分布和电流效率同列。EPR 参与判断活性物种，但碳氮键从何处形成仍需工况谱、产物和计算交叉验证。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.3269467",
+      "doi": "10.1002/anie.3269467",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43158020&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-09",
+      "report_date": "2026-12-11",
+      "item_no": 9,
+      "title_cn": "计算 NMR 与晶体重精修修订大环天然产物结构",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Gunnilactam A–C",
+        "大环四内酯候选结构"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Huang 等重新评估 Gunnilactam A–C 的结构，用计算化学位移和已有实验 NMR 比对 16 种氮、氧替换组合。对应的四内酯结构评分最高。对 B 的既有晶体数据重精修后，R₁ 由 5.47% 降为 3.92%；A 和 C 的修订则主要有计算与比较证据支持。",
+      "meaning_cn": "面对杂原子骨架指认冲突，可用同一套位移数据对候选结构排序，再找独立晶体证据复核。B 的精修结果不能直接当成 A 和 C 的独立结构验证，应保留三者不同的证据等级。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "ChemistrySelect",
+      "url": "https://doi.org/10.1002/slct.75410",
+      "doi": "10.1002/slct.75410",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录与摘要",
+          "url": "https://api.crossref.org/works/10.1002/slct.75410"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    },
+    {
+      "item_id": "SF-20261211-10",
+      "report_date": "2026-12-11",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [],
+      "information_type": "tender",
+      "summary_cn": "2026-12-10，国家纳米科学中心发布低场核磁共振成像分析仪采购竞争性磋商公告（OITC-G260360425），拟采购 1 套，预算及最高限价均为 150 万元，不允许采购进口产品。响应文件提交截止与开启时间均为 2026-12-21 09:30（北京时间）。",
+      "meaning_cn": "采购文件获取期为 12 月 10 日至 17 日，工作日 09:00–11:00、13:00–17:00（北京时间）。需按整包响应，不接受联合体。",
+      "publication_date": "2026-12-10",
+      "time_scope": "24h",
+      "source": "国家纳米科学中心｜低场核磁成像分析仪磋商",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/jzxcs/202612/t20261210_27857716.htm",
+      "doi": null,
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "report_file": "SpinFront_2026-12-11.html"
+    }
+  ]
+}

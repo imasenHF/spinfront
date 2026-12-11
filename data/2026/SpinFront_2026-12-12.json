@@ -1,0 +1,437 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-12",
+  "scope_note": "检索截至2026-12-12 05:57（北京时间），优先核查过去24小时及12月5日至11日。可确认首发时刻位于24小时内的合格条目不足5条，已启动增强搜索，覆盖专业与综合期刊、预印本及机构、仪器软件与应用、会议培训及国内外采购。对照最近7期与全库，排除已登记重复候选23项。部分期刊和采购入口访问受限，使用权威题录、官方列表与公开只读接口复查。本期10条：9条学术资讯列为近7天扩展，末条含近24小时内1份采购澄清公告；登记采购候选8份、排除7份。",
+  "items": [
+    {
+      "item_id": "SF-20261212-01",
+      "report_date": "2026-12-12",
+      "item_no": 1,
+      "title_cn": "优化 TEMPOL 超极化转移，实现千倍 ¹H NMR 增强",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "dnp"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "TEMPOL",
+        "未标记氨基酸",
+        "快速弛豫质子"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zasukhin 等通过优化 TEMPOL 溶解动态核极化（D-DNP）中固态超极化物质的转移，在 9.4 T 下实现超过 1000 倍的质子信号增强，稀释倍数仅为 21。即使部分分子及质子位点具有较快的弛豫，仍获得显著增强；团队还以未标记氨基酸完成单次扫描结合实验。",
+      "meaning_cn": "质子超极化不只取决于初始极化率，固态运输期间的极化损失及溶解后的弛豫同样限制实际信号。比较方案时应同时考察场强、稀释倍数和转移时间，并核对快速弛豫位点的增强是否能保留至采集时。单次结合实验不等同于已证明所有配体都适用。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.3875027",
+      "doi": "10.1002/anie.3875027",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43168502&format=json&resultType=core"
+        },
+        {
+          "name": "KIT 关联研究数据（12/07，非论文首发）",
+          "url": "https://publikationen.bibliothek.kit.edu/en/1000199295"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-02",
+      "report_date": "2026-12-12",
+      "item_no": 2,
+      "title_cn": "¹⁹F qNMR：宽频激发与定量选择性分开验证",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "quality_control"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "二氟二苯甲酮",
+        "氟他胺",
+        "¹⁹F",
+        "CHORUS_SLP"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Robertson 等在 400 MHz（¹H）仪器上比较 ¹⁹F 定量的载频、脉冲、接收滤波和积分设置。CHORUS_SLP 在 ±40 ppm 偏置内的归一化积分变化不超过 0.32%。对于与内标相距 43.7 ppm 的二氟二苯甲酮，三种激发方案均在扩展不确定度内与 ¹H qNMR 一致；氟他胺则仍有正偏差。",
+      "meaning_cn": "扩展不确定度为 0.13%–0.19%（k=2）的对照说明载频居中或宽带激发可控制频率响应误差。氟他胺在三种方案下均高出 3.5–5.7 mg/g，研究将偏差归因于未分辨信号。这提示还须核验积分区域、¹³C 卫星峰及杂质重叠；更换仪器后应重新验证频率响应。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "Quantitative NMR Journal",
+      "url": "https://doi.org/10.64225/4kksdg19",
+      "doi": "10.64225/4kksdg19",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.64225/4kksdg19"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-03",
+      "report_date": "2026-12-12",
+      "item_no": 3,
+      "title_cn": "¹⁹F 标记蛋白的配体结合结构保真度",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "BsCspB",
+        "单链DNA dT6",
+        "氟标记蛋白"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Werle 等结合高分辨 NMR 与 X 射线晶体学，研究两种氟标记方式对枯草芽孢杆菌冷休克蛋白 B（BsCspB）与单链 DNA dT6 结合的影响。相较已研究的野生型蛋白核酸复合物，标记体系保留相近的构象分布和晶体晶格接触，结果与此前结合热力学观察一致。",
+      "meaning_cn": "氟标记可为复杂背景下的蛋白结合实验提供独立谱学窗口，但其前提是标记不显著改变构象和配体识别。该体系把溶液谱与晶体结构、既有亲和力结果交叉对照；其他蛋白、标记位点和配体仍需独立验证，不能从 BsCspB 直接推定所有氟标记都无扰动。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "Protein Science",
+      "url": "https://doi.org/10.1002/pro.70897",
+      "doi": "10.1002/pro.70897",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1002/pro.70897"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-04",
+      "report_date": "2026-12-12",
+      "item_no": 4,
+      "title_cn": "变温 NMR 区分金属中心控制的长程 σ 键重排",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Al/Ga/In 大环配合物",
+        "长程σ键重排",
+        "变温NMR"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kohl 等以变温 NMR 对比铝、镓和铟的氧化态大环配合物。铟体系呈现完全分子内平均化，符合四种对称相关构型间快速交换，而铝和镓体系仍为局域构型。量子化学计算支持经开壳层单重态双自由基中间体重新成键的路径，额外配位 InCl₃ 可抑制交换。",
+      "meaning_cn": "变温谱的等效化与非等效化为判断金属中心控制的交换行为提供直接信息。此处谱学支持构型快速互换，计算进一步解释可能的断键与重成键途径。若拟比较交换动力学，需获取温度依赖的线形及可分辨峰位差；不能仅由平均化直接认定某个自由基中间体的结构。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.2154972",
+      "doi": "10.1002/anie.2154972",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43164851&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-05",
+      "report_date": "2026-12-12",
+      "item_no": 5,
+      "title_cn": "用 NOE 约束低维参数空间，改进 RNA 力场",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "RNA",
+        "NOE",
+        "AMBER-OL3",
+        "集体响应变量"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kim 等利用 17 个 RNA 体系的 1365 项核 Overhauser 效应（NOE）观测量，构建由实验灵敏度决定的集体响应变量（CRV）。将力场参数变动投影至较低维度后，配合系综重加权优化，可减少参数冗余、改善模型与实验的一致性，并对未参与拟合的体系表现出迁移能力。",
+      "meaning_cn": "对于由 NOE 约束的构象模拟，多个相互关联的参数可能产生相似谱学响应。CRV 方法先识别实验可区分的参数组合，再进行拟合，有助于降低过度拟合风险。其验证针对 AMBER-OL3 RNA 力场中的成对尺寸参数；其他类型的核磁约束或参数仍需检验。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Journal of Chemical Information and Modeling",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02290",
+      "doi": "10.1021/acs.jcim.6c02290",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43165752&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-06",
+      "report_date": "2026-12-12",
+      "item_no": 6,
+      "title_cn": "定量 ¹H NMR 区分微塑料颗粒回收与残余聚合物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "environment",
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "蚯蚓粪",
+        "PBAT",
+        "PLA",
+        "LDPE"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Meng 等结合密度分离称重与索氏提取后的定量 ¹H NMR，追踪不同微塑料在蚯蚓粪老化中的变化。180 天后，PBAT 颗粒回收量仅为初始的 21%，而提取聚合物浓度未显著降低。PLA 的两种测量分别下降 63% 与 30%；低密度聚乙烯基本稳定。",
+      "meaning_cn": "颗粒分离的回收率与 qNMR 所测可提取聚合物含量是不同指标。若两者明显偏离，不能直接把颗粒减少归为聚合物分解。对复杂土壤或生物基质，需核查提取效率、原始聚合物校准和颗粒粒径变化；研究也无法排除 PLA 老化引起的提取效率变化。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Environmental Pollution",
+      "url": "https://doi.org/10.1016/j.envpol.2026.129716",
+      "doi": "10.1016/j.envpol.2026.129716",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43166700&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-07",
+      "report_date": "2026-12-12",
+      "item_no": 7,
+      "title_cn": "流变 NMR 追踪不同剪切条件下的 tau 聚集",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "tau dGAE",
+        "Thioflavin-S",
+        "流变NMR"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Shimizu 等利用流变 NMR 同步观察硫黄素 S（ThS）和 tau dGAE 片段的纤维形成过程。低剪切时 ThS 质子峰逐步向低场移动，高剪切时则迅速向高场移动并部分恢复；高剪切下早期响应快 31 倍，并先于可观测 tau 信号显著损失。研究提示两类条件可能经历不同中间状态。",
+      "meaning_cn": "同步跟踪染料峰位和蛋白信号强度，可区分染料局部环境变化与可观测蛋白组分减少的时间顺序。比较不同剪切实验时须控制样品初始状态及流变条件；ThS 峰位反映其局部环境，不能单独解析纤维原子结构。该研究为预印本，尚未经同行评议。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv（预印本）",
+      "url": "https://doi.org/10.64898/2026.12.03.771261",
+      "doi": "10.64898/2026.12.03.771261",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 版本记录",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.03.771261"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-08",
+      "report_date": "2026-12-12",
+      "item_no": 8,
+      "title_cn": "EPR 识别混合价钒簇与铁配合物催化氧化的自由基",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "混合价V₁₅簇",
+        "铁配合物",
+        "叔丁氧/叔丁过氧自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sun 等构建混合价 V₁₅ 簇与铁配合物组成的杂化催化剂，用于选择性氧化苄醇。自由基捕获对照和 EPR 分析共同支持涉及叔丁氧自由基及叔丁过氧自由基的氧化路径。催化对照显示铁中心与混合价钒簇共同促进性能改善，研究据此讨论各中心的氧化还原作用。",
+      "meaning_cn": "该工作中 EPR 的贡献是帮助识别参与反应的自由基种类，催化协同则需结合独立的组分对照判断。若进一步区分两种自由基的作用，应比较各对照体系的谱学响应与产物分析；摘要没有给出自旋捕获剂、微波频率或超精细参数，不能据此推定具体测量配置。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04752",
+      "doi": "10.1021/acs.inorgchem.6c04752",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43148277&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-09",
+      "report_date": "2026-12-12",
+      "item_no": 9,
+      "title_cn": "EPR 与猝灭对照比较两类过硫酸盐水处理机制",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "environment"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "卡马西平",
+        "PDS",
+        "PMS",
+        "羟基/硫酸根自由基",
+        "单线态氧"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wang 等比较真空紫外光活化过二硫酸盐（PDS）与过一硫酸盐（PMS）降解水中卡马西平。EPR 与自由基猝灭测试共同确认羟基自由基、硫酸根自由基和单线态氧共存，并显示两体系的协同机制不同。180 分钟后，PDS 与 PMS 体系的总有机碳去除率分别为 91.6% 和 87.4%。",
+      "meaning_cn": "对复杂水体系，仅观察 EPR 信号有无不足以确定活性物种的实际贡献。结合猝灭测试和总有机碳指标，可将活性物种证据与矿化效果分别检验。这里的去除率来自特定卡马西平体系；不同水质、传质条件及探针响应可能改变比较结果，不能直接外推处理效率。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Journal of Hazardous Materials",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144468",
+      "doi": "10.1016/j.jhazmat.2026.144468",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43165934&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    },
+    {
+      "item_id": "SF-20261212-10",
+      "report_date": "2026-12-12",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "实验室电子顺磁共振谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "2026-12-11，吉林大学中日联谊医院发布实验室电子顺磁共振谱仪采购澄清公告（ZZ62208HW04310129）。原招标为 1 套，预算 180 万元；本次统一最大磁场强度为 0.65 T、扫描宽度为 0–0.65 T、频率调制为 10–100 kHz，采购技术要求及其他内容不变。前次更正后的投标截止及开标时间为 2026-12-16 09:00（北京时间）。",
+      "meaning_cn": "本次为同一项目采购文件表述的澄清。公告明确技术要求不变，预算见 10 月 30 日原招标，截止时间见 11 月 24 日更正公告；应结合更正后的项目需求附件核对技术响应。",
+      "publication_date": "2026-12-11",
+      "time_scope": "24h",
+      "source": "吉林大学中日联谊医院｜实验室 EPR 采购澄清",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gzgg/202612/t20261211_27864638.htm",
+      "doi": null,
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "report_file": "SpinFront_2026-12-12.html"
+    }
+  ]
+}

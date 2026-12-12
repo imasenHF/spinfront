@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-13",
+  "scope_note": "检索截至2026-12-13 05:58（北京时间），优先核查过去24小时并回扫12月6日至12日。可确认首发时刻位于24小时内的合格条目不足5条，已启动增强搜索，覆盖专业与综合期刊、预印本与机构、仪器软件与应用、会议培训及国内外采购；对照最近7期与全库，排除已登记重复候选37项。部分出版与采购入口受限，已用权威题录、官方分类列表、公开只读接口及公告原件补查。本期10条均为近7天扩展：9条学术资讯，末条为1份采购合同公告；登记采购候选10份、排除9份。",
+  "items": [
+    {
+      "item_id": "SF-20261213-01",
+      "report_date": "2026-12-13",
+      "item_no": 1,
+      "title_cn": "机器学习预测聚合物固体 ¹³C NMR 化学位移分布",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "含C/H/O聚合物",
+        "¹³C",
+        "PNGWNN"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等提出 PNGWNN 框架，将分子动力学模拟与神经网络结合，预测聚合物固体 ¹³C NMR 的非均匀化学位移分布。模型以三类含 C/H/O 的聚合物训练，对 DFT 参考位移的平均绝对误差约 1 ppm，并在另六类聚合物中保持相关性；可分解构象、氢键及相组成对预测谱峰的贡献。",
+      "meaning_cn": "非晶、晶态及多相聚合物的谱峰常由大量局部构型共同贡献。该方法有助于将模拟系综中的化学位移与不同构象对应，并减少逐构型 DFT 计算的成本。约 1 ppm 是对计算参考值的误差，不代表实验谱的绝对准确度；新化学元素或结构空间仍需独立训练与验证。",
+      "publication_date": "2026-12-12",
+      "time_scope": "7d_extension",
+      "source": "Journal of Chemical Theory and Computation",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01856",
+      "doi": "10.1021/acs.jctc.6c01856",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43173156&format=json&resultType=core"
+        },
+        {
+          "name": "Crossref 出版商在线题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.jctc.6c01856"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-02",
+      "report_date": "2026-12-13",
+      "item_no": 2,
+      "title_cn": "Cu(II)-NTA 自旋标记在 β 折叠中的距离可靠性",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr",
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "pds",
+        "spin_labeling"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "mScarlet3",
+        "Cu(II)-NTA",
+        "β折叠",
+        "双组氨酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Porat 等在 β 桶状红色荧光蛋白 mScarlet3 上考察七个双组氨酸标记位点，利用晶体学确定 Cu(II)-NTA 配位的八面体几何，并与连续波 EPR 所见溶液配位环境比较。双标记体系的脉冲 EPR 得到较窄的 Cu(II)–Cu(II) 距离分布，与晶体结构距离接近；三边定位还识别出两个天然低亲和力铜结合位点。",
+      "meaning_cn": "窄距离分布依赖金属标记与蛋白配位的几何约束。晶体学、连续波 EPR 和脉冲偶极谱的互证有助于区分标记构象差异与蛋白本身的距离变化。天然铜结合位点可能产生附加谱学信号，因此在新的蛋白体系中仍需比较结合特异性及未标记样品的背景。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "Structure",
+      "url": "https://doi.org/10.1016/j.str.2026.11.008",
+      "doi": "10.1016/j.str.2026.11.008",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43172217&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-03",
+      "report_date": "2026-12-13",
+      "item_no": 3,
+      "title_cn": "多模态谱学与扩散模型重建三维分子结构",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "SpecDiffMol",
+        "红外/拉曼/紫外可见/NMR",
+        "分子构象"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Du 等提出 SpecDiffMol，将分子式与红外、拉曼、紫外可见及 NMR 数据联合输入，通过 Transformer 推断拓扑，再利用等变条件扩散模型生成三维构象。框架同时处理原子连接、整体结构与局部几何，自动光谱测量实验展示了追踪异构化及关键二面角变化的能力。",
+      "meaning_cn": "联合谱学约束可缩小三维构象的候选空间，尤其适用于不同光谱分别敏感于连接方式和局部几何的体系。此处 NMR 是联合输入的一部分，不能把多模态模型的整体表现视为单独 NMR 的重建能力；应用时需考虑实验谱质量、异构体覆盖及候选结构的不确定性。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "Nature Computational Science",
+      "url": "https://doi.org/10.1038/s43588-026-01087-6",
+      "doi": "10.1038/s43588-026-01087-6",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43173266&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-04",
+      "report_date": "2026-12-13",
+      "item_no": 4,
+      "title_cn": "¹⁵N 弛豫揭示游离 arrestin2 的广泛构象交换",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "arrestin2",
+        "¹⁵N R₁/R₂",
+        "Taylor扩散"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Petrovic 等用溶液 NMR 研究人源游离 arrestin2。因显著的谱线展宽，360 个非脯氨酸残基中仅 108 个主链酰胺峰完成归属；¹⁵N R₁ 对应约 24 ns 的整体转动相关时间，而横向弛豫明显超出该转动模型的预期。研究据此支持蛋白多处存在微秒至毫秒构象交换。",
+      "meaning_cn": "将纵向与横向弛豫联合分析，可区分整体转动和可能的交换展宽；Taylor 扩散独立支持在所测浓度范围内无明显聚集。大量峰不可见也限制逐残基动力学解释。若需量化交换速率，仍应结合进一步弛豫实验及模型。该研究为讨论预印本，尚非正式同行评议结论。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance Discussions（预印本）",
+      "url": "https://doi.org/10.5194/mr-2026-15",
+      "doi": "10.5194/mr-2026-15",
+      "alternative_sources": [
+        {
+          "name": "Copernicus 预印本原页",
+          "url": "https://mr.copernicus.org/preprints/mr-2026-15/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-05",
+      "report_date": "2026-12-13",
+      "item_no": 5,
+      "title_cn": "化学位移扰动与 STD NMR 联合定位糖配体识别",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "std_nmr",
+        "ligand_observed_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Sso7d来源糖结合蛋白",
+        "TF糖抗原",
+        "STD/DEEP-STD"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Martinez 等以溶液 NMR 研究 Sso7d 来源糖结合蛋白对 Thomsen–Friedenreich 糖抗原的识别。化学位移扰动确定的结合界面与先前对接预测存在差异；STD 与 DEEP-STD NMR 则显示二糖的不同质子接触方式有别。实验结果支持疏水堆积、范德华作用及水介导氢键共同参与识别。",
+      "meaning_cn": "蛋白观察的化学位移扰动与配体观察的 STD 数据可提供互补约束：前者提示蛋白受结合影响的位置，后者报告配体各质子接触环境。对接模型应接受两侧谱学信息及独立结合证据检验。STD 强度受饱和转移、交换与自旋扩散影响，不能直接换算为唯一空间距离。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Journal of Biological Chemistry",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113839",
+      "doi": "10.1016/j.jbc.2026.113839",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43166744&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-06",
+      "report_date": "2026-12-13",
+      "item_no": 6,
+      "title_cn": "高频 ESR 观察 CrSiTe₃ 中竞争性层间交换",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "CrSiTe₃",
+        "层间交换",
+        "高频ESR"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Mandal 等以最高 300 GHz 的高分辨 ESR 研究层状铁磁体 CrSiTe₃。约 50 K 时出现额外共振分支；在 100 GHz 下，其共振场约 3.65 T，主铁磁共振约 3.18 T。耦合层共振模型将新分支关联于反相集体响应，计算结果支持层间铁磁与反铁磁交换相互竞争。",
+      "meaning_cn": "高频、变温和多频场扫描有助于区分主铁磁共振和交换耦合产生的附加模式。两条共振分支的频率—磁场关系能检验层间耦合模型，较单频异常峰更有判别力。有效反铁磁交换场来自模型分析，不能仅凭单个峰位推定各微观交换通道的数值。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Physical Review B",
+      "url": "https://doi.org/10.1103/wdr9-8pfy",
+      "doi": "10.1103/wdr9-8pfy",
+      "alternative_sources": [
+        {
+          "name": "APS 正式论文题录与摘要",
+          "url": "https://journals.aps.org/prb/abstract/10.1103/wdr9-8pfy"
+        },
+        {
+          "name": "Crossref 在线日期",
+          "url": "https://api.crossref.org/works/10.1103/wdr9-8pfy"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-07",
+      "report_date": "2026-12-13",
+      "item_no": 7,
+      "title_cn": "多核四极 NMR 分辨明胶水凝胶中的离子与水动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multinuclear_nmr",
+        "relaxometry",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "明胶水凝胶",
+        "²³Na",
+        "¹⁷O",
+        "²H",
+        "残余四极耦合"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Eykyn 等以 9.4 T 的 ²³Na、¹⁷O 和 ²H NMR 结合分子动力学研究拉伸的明胶水凝胶。模型区分接近蛋白表面的较慢各向异性运动与远离表面的快速运动；两位点快交换模型可拟合 ²³Na、¹⁷O 实验线形，而 ²H 还受到胶原可交换质子的影响。",
+      "meaning_cn": "四极核线形及弛豫对离子、水与凝胶网络的相互作用敏感。比较残余四极耦合与纵横向弛豫，可检验运动各向异性和快速环境互换模型。研究提示少量强结合慢运动组分可能不直接出现在谱线中，却影响横向弛豫，需谨慎解释谱峰面积与组分占比。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aej5063",
+      "doi": "10.1126/sciadv.aej5063",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43159474&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-08",
+      "report_date": "2026-12-13",
+      "item_no": 8,
+      "title_cn": "Transformer 识别严重重叠的一维 ¹H NMR 混合物谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氨基酸混合物",
+        "¹H",
+        "NMR-AAiT"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chen 等构建基于 Transformer 的 NMR-AAiT 框架，测试 7 及 18 组分氨基酸混合物在不同信噪比和谱峰重叠情况下的自动识别。七组分测试的真阳性率和真阴性率均为 100%；十八组分模型在信噪比 30 dB 时 ROC-AUC 为 0.978，并考察了浓度比例变化带来的遮蔽影响。",
+      "meaning_cn": "一维谱峰重叠、基质位移和强度波动会降低自动组分识别可靠性。可分别使用不同浓度和信噪比的外部混合物验证分类，并对低丰度成分保留不确定性判断。此处结果是氨基酸测试集的识别性能，不能等同于浓度定量精度，也不保证可直接迁移至陌生化合物。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108228",
+      "doi": "10.1016/j.jmr.2026.108228",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43171860&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-09",
+      "report_date": "2026-12-13",
+      "item_no": 9,
+      "title_cn": "X 波段 ESR 量化考古动物骨样累积辐射剂量",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "cultural_heritage"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Pheung Cave动物骨",
+        "羟基磷灰石",
+        "碳酸根相关信号",
+        "附加剂量"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Vichaidid 等以泰国 Pheung Cave 遗址三件动物骨样为研究对象，使用 ESR 测量自然累积辐射剂量。X 射线衍射显示主要晶相为羟基磷灰石，X 波段谱中可见 g 值约 2.002 的碳酸根相关信号；代表性附加剂量响应近似线性，得到 9.647 ± 1.190 Gy 的累积剂量。",
+      "meaning_cn": "附加剂量与 ESR 信号响应的拟合可估计样品已有的辐射剂量，适用于含稳定辐射诱导顺磁中心的矿物或骨样。剂量结果并不直接等于年代：还必须核实埋藏环境剂量率、水分、宇宙射线及铀迁移等因素。本研究未给出考古埋藏年龄。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "ASEAN Journal of Scientific and Technological Reports",
+      "url": "https://doi.org/10.55164/ajstr.v30i1.264933",
+      "doi": "10.55164/ajstr.v30i1.264933",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.55164/ajstr.v30i1.264933"
+        },
+        {
+          "name": "期刊原始页面",
+          "url": "https://ph02.tci-thaijo.org/index.php/tsujournal/article/view/264933"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    },
+    {
+      "item_id": "SF-20261213-10",
+      "report_date": "2026-12-13",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "电子顺磁共振波谱仪",
+        "EPR200M"
+      ],
+      "information_type": "tender",
+      "summary_cn": "2026-12-08，湖北科技学院发布电子顺磁共振波谱仪合同公告（HK2026-14-3N，采购计划备案号420000-2026-10214），采购1台，原招标预算及最高限价均为50万元；合同供应商为武汉亨泰瑞盛科技有限公司，合同金额49.465万元，签订日期为2026-11-26。前期中标公告列明国仪量子 EPR200M，合同公告未重列具体型号。",
+      "meaning_cn": "本次为合同公告阶段，非新增招标或中标结果。公告列明履约期为2026-11-26至12-07、履约地点为学校核化生楼Z220；合同正文网页未公开详细配置参数，不据型号推定交付性能。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "湖北科技学院｜电子顺磁共振波谱仪合同",
+      "url": "http://www.ccgp-hubei.gov.cn/contract/202612/contract_8a848109a1cf593001a25533fc896836.html",
+      "doi": null,
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "report_file": "SpinFront_2026-12-13.html"
+    }
+  ]
+}

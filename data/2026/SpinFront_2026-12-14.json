@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-14",
+  "scope_note": "检索截至2026-12-14 06:01（北京时间），优先核查过去24小时并回扫12月7日至13日。可确认首发时刻位于24小时内的合格条目不足5条，已启动增强搜索，覆盖专业与综合期刊、预印本与机构、仪器软件与应用、会议培训及国内外采购；对照最近7期与全库，排除已登记重复候选29项。部分出版入口受限，以权威题录与可访问原文核实。本期10条学术资讯均为近7天扩展，新增采购公告0份。采购专项核查：本期未检索到新增已核实公告。核对中国政府采购网、全国公共资源交易平台、高校官网、东方招标只读接口、合同线索及海外采购平台，登记11份候选、全部排除；部分意向、交易列表、合同页面与海外入口受限，结论限于已核实的公开数据。",
+  "items": [
+    {
+      "item_id": "SF-20261214-01",
+      "report_date": "2026-12-14",
+      "item_no": 1,
+      "title_cn": "NMRPeak 联合预测、检索与从头结构解析",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "NMRPeak",
+        "一维¹H/¹³C谱",
+        "分子数据库"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Xu 等提出 NMRPeak，将一维 NMR 谱预测、分子数据库检索与从头结构生成整合。基于约180万条实验和模拟谱，框架学习自适应谱峰表示，不要求逐峰原子归属。在实验条件测试中，分子检索首选准确率超过95%，结合氢谱、碳谱及分子式的立体化学感知结构生成首选准确率约75%。",
+      "meaning_cn": "一维谱自动解析的误差既来自谱图差异，也来自候选结构空间。联合实验谱与模拟谱训练可改善模型对实测数据的适用性；首选准确率属于论文基准，不能替代实际样品的异构体核验。对混合物和训练范围外结构，仍应结合二维谱、质谱或人工归属验证。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79806-w",
+      "doi": "10.1038/s41467-026-79806-w",
+      "alternative_sources": [
+        {
+          "name": "出版商原页",
+          "url": "https://www.nature.com/articles/s41467-026-79806-w"
+        },
+        {
+          "name": "Crossref 在线题录",
+          "url": "https://api.crossref.org/works/10.1038/s41467-026-79806-w"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-02",
+      "report_date": "2026-12-14",
+      "item_no": 2,
+      "title_cn": "TEMPO 修饰碳量子点用于自由基定量",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_probe"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "TEMPO",
+        "碳量子点",
+        "DPPH",
+        "荧光"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Menzel 等设计 TEMPO 功能化碳量子点传感体系，联合荧光与 EPR 评估自由基检测能力。特征氮氧自由基信号确认表面 TEMPO 修饰；以0–1000 μM的 DPPH 自由基为测试对象，两类读出随浓度变化，EPR 响应线性拟合 R²为0.9913，荧光 Stern–Volmer 拟合 R²为0.983。",
+      "meaning_cn": "对自由基传感体系，可同时建立 EPR 响应与光学响应的浓度校准，检验两种读出的动态范围和偏差。该工作使用 DPPH 模型体系，相关系数反映所测范围内的线性程度，尚不能说明复杂生物样品中的选择性、检出限或抗干扰能力。",
+      "publication_date": "2026-12-11",
+      "time_scope": "7d_extension",
+      "source": "RSC Advances",
+      "url": "https://doi.org/10.1039/d6ra10919e",
+      "doi": "10.1039/d6ra10919e",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43178606&format=json&resultType=core"
+        },
+        {
+          "name": "Crossref 题录",
+          "url": "https://api.crossref.org/works/10.1039/d6ra10919e"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-03",
+      "report_date": "2026-12-14",
+      "item_no": 3,
+      "title_cn": "500 MHz 在线多核 FlowNMR 跟踪生物催化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "process_analysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "FlowNMR",
+        "水相生物催化",
+        "500 MHz"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Roberts 等在500 MHz 高场 NMR 上建立在线多核 FlowNMR 分析，比较批式及连续流生物转化。四个案例覆盖不同的水相酶催化体系，采用高分辨谱直接观察中间体与过程变化，部分亚毫摩尔浓度物种可进行结构解析，研究展示了在线谱学用于反应进展与条件分析的能力。",
+      "meaning_cn": "在线流动 NMR 可连续观察反应过程中底物、中间体与产物的变化，避免离线取样造成时间信息损失。水相低浓度样品需关注水峰抑制、流速对停留时间的影响及能否维持谱线分辨率；摘要未列各核种的采集时间与流路规格，不能直接推定其它系统的灵敏度。",
+      "publication_date": "2026-12-08",
+      "time_scope": "7d_extension",
+      "source": "Reaction Chemistry & Engineering",
+      "url": "https://doi.org/10.1039/d6re00509h",
+      "doi": "10.1039/d6re00509h",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43178998&format=json&resultType=core"
+        },
+        {
+          "name": "Crossref 题录",
+          "url": "https://api.crossref.org/works/10.1039/d6re00509h"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-04",
+      "report_date": "2026-12-14",
+      "item_no": 4,
+      "title_cn": "扩散 MRS 与 MRI 互证小脑细胞微结构差异",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "in_vivo_mrs"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "大鼠小脑",
+        "神经元/胶质代谢物",
+        "dMRS/dMRI"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Mosso 等在早发型肝性脑病大鼠模型中联合扩散磁共振波谱（dMRS）和扩散 MRI，纵向观察小脑微结构。主要位于细胞内的神经元与胶质细胞代谢物扩散系数升高、峰度降低，提示细胞内结构复杂性下降；水扩散模型和同一动物的组织学结果提供互补证据。",
+      "meaning_cn": "水扩散信号混合了细胞内外贡献，代谢物扩散可提供不同的微环境约束，帮助细化对细胞结构的解释。dMRS 需要足够的代谢物信噪比、多扩散权重采集，并控制运动和拟合误差；研究为动物模型，不可将其观测直接视为人体诊断指标。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Imaging Neuroscience",
+      "url": "https://doi.org/10.1162/imag.a.1473",
+      "doi": "10.1162/imag.a.1473",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43178750&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-05",
+      "report_date": "2026-12-14",
+      "item_no": 5,
+      "title_cn": "²⁹Si CP/MAS NMR 解析光固化杂化树脂网络",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "cross_polarization"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "DLP打印树脂",
+        "有机硅前驱体",
+        "²⁹Si",
+        "CP/MAS"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Halbardier 等研究 DLP 打印参数及有机硅前驱体对有机—无机杂化网络的影响。结合红外、固体 ²⁹Si NMR 与热机械分析，研究发现连续打印促进有机网络形成而限制无机缩合；可聚合有机硅前驱体有助于连接两类网络，即便缩合程度较低亦可改善材料性能。",
+      "meaning_cn": "原文2.8节采用7.1 T、7 mm 转子、5 kHz MAS及8 ms接触时间的¹H–²⁹Si CP/MAS，利用谱峰分解分析硅氧亚结构；作者用直接激发谱对照选择接触时间，因而只主张半定量。其它样品仍需验证交叉极化效率，不能直接套用积分比例。本文为预印本。",
+      "publication_date": "2026-12-10",
+      "time_scope": "7d_extension",
+      "source": "Research Square（预印本）",
+      "url": "https://doi.org/10.21203/rs.3.rs-11885130/v1",
+      "doi": "10.21203/rs.3.rs-11885130/v1",
+      "alternative_sources": [
+        {
+          "name": "预印本原文",
+          "url": "https://www.researchsquare.com/article/rs-11885130/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-06",
+      "report_date": "2026-12-14",
+      "item_no": 6,
+      "title_cn": "NMR 与多种生物物理方法跟踪 apoE–脂肪酸结合",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "apoE3/apoE4",
+        "亚油酸",
+        "蛋白寡聚体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Marques 等结合分子动力学、NMR、荧光及光散射等方法，研究亚油酸与未脂化 apoE 的相互作用。NMR 观测到 N 端区域、肝素结合区及蛋白内部的扰动，红外显示整体螺旋结构保留；散射实验支持蛋白构象趋于紧凑，并伴随原有高阶寡聚体数量变化。",
+      "meaning_cn": "化学位移等核磁扰动可定位脂肪酸加入后受影响的蛋白区域，与粒径和二级结构信息结合可区别局部环境变化与整体聚集状态。弱而非特异的结合及多种寡聚态可能导致谱线复杂化；仅用局部谱变化不能确认唯一结合位姿。该研究为预印本。",
+      "publication_date": "2026-12-09",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv（预印本）",
+      "url": "https://doi.org/10.64898/2026.12.07.771826",
+      "doi": "10.64898/2026.12.07.771826",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 版本与摘要",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.07.771826"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-07",
+      "report_date": "2026-12-14",
+      "item_no": 7,
+      "title_cn": "扩散 NMR 区分两性离子聚合物溶液构象",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "poly(NB-p-SB)",
+        "poly(NB-n-SB)",
+        "两性离子聚合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Speck 等研究侧链两性离子偶极相对聚降冰片烯主链取向对溶液状态的影响。扩散 NMR 与小角 X 射线散射共同表明，平行取向的 poly(NB-p-SB) 在纯水中呈高斯链构象，法向取向的 poly(NB-n-SB) 则形成小聚集体；前者在无盐水中的溶解度超过250 mg/mL。",
+      "meaning_cn": "扩散 NMR 可比较相近分子组成但不同聚集状态的水动力行为，与散射尺度互证可降低仅根据扩散系数指认构象的歧义。应控制浓度、盐含量、温度和样品黏度；高浓度下链间相互作用也可能改变扩散，不能简单按单分子球形模型解释。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.6077219",
+      "doi": "10.1002/anie.6077219",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43146004&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-08",
+      "report_date": "2026-12-14",
+      "item_no": 8,
+      "title_cn": "低场 NMR 弛豫表征 COF 膜限域水环境",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "COF膜",
+        "限域水",
+        "低场NMR"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chen 等研究取向调控的共价有机框架（COF）膜，其中层间通道沿膜厚方向更易接近。分子动力学及低场 NMR 弛豫共同揭示有序但可动态重构的限域水环境，研究据此解释质子传输与对水合离子进入的抑制。特定膜的表观 H⁺/Li⁺ 渗透率比为52.6。",
+      "meaning_cn": "低场弛豫可作为膜中水环境变化的敏感指标，结合分子模拟和独立渗透实验分析通道取向作用。弛豫时间受水含量、界面相互作用和运动时间尺度共同影响；观测到不同弛豫分量并不直接给出离子选择性或通道几何尺寸，仍需结构与传输对照。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie-26-24498",
+      "doi": "10.1002/anie-26-24498",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43146568&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-09",
+      "report_date": "2026-12-14",
+      "item_no": 9,
+      "title_cn": "计算 EPR 参数与磁场对 h-BN 缺陷自旋相干的影响",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "defect_epr"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "单层h-BN",
+        "点缺陷",
+        "自旋量子位"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Diao 等用第一性原理研究单层六方氮化硼18种缺陷，比较电子自旋态、EPR 自旋哈密顿量参数与相干衰减。计算区分不同缺陷中心；在选定磁场范围内，一个三重态缺陷的1/e衰减时间由11.43 μs升至46.36 μs，另一个则随场增大而缩短。",
+      "meaning_cn": "缺陷识别可联合零场分裂、超精细耦合及相干衰减对磁场的依赖，检验候选中心的计算模型。这里时间值由模型预测，作者也指出部分 D、Azz 参数与实验存在偏差；需在同样磁场、同位素及材料环境下用独立脉冲实验验证，不能视作实测相干时间。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry Letters",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03570",
+      "doi": "10.1021/acs.jpclett.6c03570",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acs.jpclett.6c03570"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    },
+    {
+      "item_id": "SF-20261214-10",
+      "report_date": "2026-12-14",
+      "item_no": 10,
+      "title_cn": "¹H NMR 与 EPR 联合辨识铜酞菁体系氧化过程",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "PEG修饰铜酞菁",
+        "有机硫醇",
+        "羟基自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ketkar 等研究短链 PEG 修饰铜酞菁的氧化还原及光响应行为。体外 ¹H NMR 监测支持该体系可氧化有机硫醇；EPR 则确认在过氧化氢存在时产生羟基自由基。两种谱学结果分别提供底物转化和活性物种证据，研究进一步结合细胞实验讨论氧化作用。",
+      "meaning_cn": "同一反应体系可用 NMR 跟踪可观测有机物的转化，再用 EPR 评估自由基证据，两者不可直接互换。羟基自由基鉴定及产率需依赖适当对照和校准；摘要未列自旋捕获剂或微波频率，不能推定测量模式，体外谱学也不等于已证实体内治疗效果。",
+      "publication_date": "2026-12-07",
+      "time_scope": "7d_extension",
+      "source": "ACS Applied Bio Materials",
+      "url": "https://doi.org/10.1021/acsabm.6c01620",
+      "doi": "10.1021/acsabm.6c01620",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 题录与摘要",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43150607&format=json&resultType=core"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "report_file": "SpinFront_2026-12-14.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "采购专项核查：本期未检索到新增已核实公告。核对中国政府采购网、全国公共资源交易平台、高校官网、东方招标只读接口、合同线索及海外采购平台，登记11份候选、全部排除；部分意向、交易列表、合同页面与海外入口受限，结论限于已核实的公开数据。",
+    "checked_at": "2026-12-14T06:01:13+08:00",
+    "registered_candidates": 11
+  }
+}

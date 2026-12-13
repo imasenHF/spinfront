@@ -909,13 +909,31 @@
       "python tests/build.test.py": "pass (1 case)",
       "screen_html_json_parity": "pass (10 ordered entries, scope, exact fields and links, procurement status in scope only, canonical JSON, home and both indexes)"
     },
-    "public_verification": "pending",
+    "public_verification": "Pass: five HTTP 200 endpoints; 10 ordered entries, text, dates, labels, source links; procurement status only in scope (0 announcements), canonical JSON, homepage, both indexes and copyright verified.",
     "footer": "当前模板品牌与日期分开呈现，版权两行一致；屏幕按规范三行，未变更模板。"
   },
   "deployment": {
-    "build": "pending",
-    "pages_deploy": "pending",
-    "public_verification": "pending"
+    "content_commit": "ee98fa31f00d76cffc2040beac2b316740eeef85",
+    "build": "success",
+    "pages_deploy": "success",
+    "pages_completed_at": "2026-12-13T22:11:10Z",
+    "public_verification": "pass",
+    "actions_run": 49170728807,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/49170728807",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-14/",
+    "public_archive_url": "https://plastocyanin.org/spinfront/",
+    "validated_urls": [
+      "https://plastocyanin.org/spinfront/2026-12-14/",
+      "https://plastocyanin.org/spinfront/",
+      "https://plastocyanin.org/spinfront/data/2026/SpinFront_2026-12-14.json",
+      "https://plastocyanin.org/spinfront/index.json",
+      "https://plastocyanin.org/spinfront/search-index.json"
+    ],
+    "archive_totals": {
+      "issues": 116,
+      "items": 1039
+    },
+    "procurement_display": "0 announcements; status in scope only, no extra article"
   },
   "final_review_status": "approved"
 }

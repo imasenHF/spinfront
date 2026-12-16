@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-16",
+  "scope_note": "检索截至2026-12-16 17:34（Asia/Shanghai）。按本次补跑检索截点编发。已启动增强搜索，补查出版商、Crossref、PubMed、arXiv、仪器厂商与专题议程，并对国内外采购路线分别核查。全库与最近 7 期查重，登记排除 4 个历史重复文献候选。共保留 9 条，其中近 24 小时 1 条，其余为近 7 天扩展。采购专项登记 8 份候选，确认 1 份采购公告，汇总为末条。另有湘潭大学 EPR 标包结果、维护液氦采购线索，暂未取得可核验原始公告。",
+  "items": [
+    {
+      "item_id": "SF-20261216-01",
+      "report_date": "2026-12-16",
+      "item_no": 1,
+      "title_cn": "五实验室验证二维 ¹H NMR 的尿液代谢物定量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "nus",
+        "qnmr",
+        "metabolomics"
+      ],
+      "application_ids": [
+        "quality_control"
+      ],
+      "sample_systems": [
+        "合成尿液",
+        "尿液样品"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Marchand 等在五个实验室、12 名操作人员之间比较 NUS ZF-TOCSY 外标定量。合成尿液中获得可定量结果的 34 项中，30 项平均相对偏差低于 5%，29 项平均相对精密度指标低于 5%。研究另用统一处理流程比较采集地点的影响。",
+      "meaning_cn": "重叠峰可借二维相关维度分辨，定量依赖统一采集、外标与处理条件。上述偏差和精密度来自合成尿液的室间比较，真实样品的可定量组分及表现还需按基质确认。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Metabolomics",
+      "url": "https://link.springer.com/article/10.1007/s11306-026-02577-4",
+      "doi": "10.1007/s11306-026-02577-4",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-02",
+      "report_date": "2026-12-16",
+      "item_no": 2,
+      "title_cn": "EPR 线形与超精细耦合量化环糊精包合作用",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr"
+      ],
+      "method_ids": [
+        "spin_probe"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "sample_systems": [
+        "甲基化 β-环糊精",
+        "氮氧自由基",
+        "乙酰丙酸/水"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Turchetti 等在 330 K 用氮氧探针 EPR 研究甲基化 β-环糊精包合。富水时由线形拟合结合、解离速率，富乙酰丙酸时利用随主体浓度变化的平均氮超精细耦合求结合常数。丁基探针的结合常数由水中约 790 M⁻¹ 降至所测富酸介质中的约 9.3 M⁻¹。",
+      "meaning_cn": "自由态与包合态可分时，完整线形含有交换速率信息。两态因快交换和较小的超精细差异而并谱时，浓度序列仍可按 1:1 模型拟合平衡参数。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Applied Magnetic Resonance",
+      "url": "https://link.springer.com/article/10.1007/s00723-026-01899-9",
+      "doi": "10.1007/s00723-026-01899-9",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1007/s00723-026-01899-9"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-03",
+      "report_date": "2026-12-16",
+      "item_no": 3,
+      "title_cn": "FOCUS NMR 并行提取混合物多个目标组分",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "sample_systems": [
+        "氨基酸混合物",
+        "葡萄汁",
+        "血清",
+        "糖加氢样品"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Zhan 等提出 FOCUS，通过多个并行的分子观测窗口同时采集目标组分，随后分离各目标的谱学贡献。论文在混合氨基酸、葡萄汁、血清及糖加氢体系等样品中验证，报告并行观测可改善单位测量时间的信噪比并减少目标峰重叠。",
+      "meaning_cn": "并行窗口可减少多个已知对象逐个测量的时间。与常规全谱比较时，应按相同总采集时间考察各目标的信噪比和窗口外信号的残留。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c07022",
+      "doi": "10.1021/acs.analchem.6c07022",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acs.analchem.6c07022"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-04",
+      "report_date": "2026-12-16",
+      "item_no": 4,
+      "title_cn": "DOSY 联合光学自旋测量解析溶液离子缔合",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "dosy"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "sample_systems": [
+        "Ir(IV) 六溴配合物",
+        "溶液离子对"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Rothbaum 等将 DOSY 提取的扩散系数与时间分辨法拉第旋转测得的皮秒自旋相干时间关联。对 Ir(IV) 六溴配合物的比较表明，较强的离子缔合伴随更慢的分子转动与更长的相干时间，单凭溶液黏度难以解释观测变动。",
+      "meaning_cn": "DOSY 表征溶液平移扩散，光学信号表征电子自旋去相干。将两类测量与溶剂条件配合，可检验离子缔合对运动与相干的解释。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-80109-3",
+      "doi": "10.1038/s41467-026-80109-3",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1038/s41467-026-80109-3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-05",
+      "report_date": "2026-12-16",
+      "item_no": 5,
+      "title_cn": "¹H HR-MAS 直接比较药用植物的化学谱型",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "natural_products",
+        "quality_control"
+      ],
+      "sample_systems": [
+        "Mikania glomerata 叶、茎、花及商品样品"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Wambier 等以 ¹H HR-MAS 直接测定 Mikania glomerata 的叶、茎和花。优化中采用氘代甲醇、5 kHz 转速和 256 次累加，zgpr 在测试条件下水抑制表现优于 noesypr1d。香豆素由烯氢共振辨识，部分糖类信号再用 ¹H–¹³C HSQC 核对。",
+      "meaning_cn": "对组织样品，转速、溶胀条件与抑水序列均会改变谱型。商业样品的相对峰强有明显差别，批间比较应统一采集与样品条件。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70166",
+      "doi": "10.1002/mrc.70166",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1002/mrc.70166"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-06",
+      "report_date": "2026-12-16",
+      "item_no": 6,
+      "title_cn": "弱场光学读出追踪 ³He 核磁化的三维轨迹",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "instrumentation"
+      ],
+      "sample_systems": [
+        "超极化 ³He 气体",
+        "氦气混合物"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Nacher 等在 10–200 μT 用光学读出连续跟踪超极化 ³He 的三维核磁化矢量。方法在射频施加期间仍可记录磁化运动，并用圆偏振与线偏振射频构成的复合脉冲观察布洛赫球上的轨迹。",
+      "meaning_cn": "射频作用期间可直接检查复合脉冲的旋转路径和中间状态。当前结果基于低场超极化氦气，应用于其他核种或场强仍取决于相应光学读出机制。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.20832",
+      "doi": "10.48550/arxiv.2612.20832",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-07",
+      "report_date": "2026-12-16",
+      "item_no": 7,
+      "title_cn": "BioScan-NMR 完成扩散测量梯度线圈初测",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "instrumentation"
+      ],
+      "sample_systems": [
+        "BioScan-NMR 梯度线圈"
+      ],
+      "instrument_component_ids": [
+        "gradient_system"
+      ],
+      "information_type": "product_software",
+      "summary_cn": "Valion Bio 与 LarmorBio 发布 BioScan-NMR 梯度线圈初次工程测试结果。该线圈产生了可测的磁场变化，拟用于平台的水扩散测量。公告将扩散测量本身和水扩散与独立活性指标的对应关系列为后续验证内容。",
+      "meaning_cn": "本次公开结果覆盖线圈产生磁场变化的初测。扩散系数测量精度、有效梯度标定和活性指标一致性仍待实测数据。",
+      "publication_date": "2026-12-15",
+      "time_scope": "24h",
+      "source": "Valion Bio 公司公告",
+      "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/valion-bio-and-larmorbio-achieve-key-engineering-milestone-toward-real-time-1553784",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-08",
+      "report_date": "2026-12-16",
+      "item_no": 8,
+      "title_cn": "NARO 专题报告介绍农业样品的 NMR 代谢谱与水脂分布",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "metabolomics"
+      ],
+      "application_ids": [
+        "food_agriculture"
+      ],
+      "sample_systems": [
+        "作物样品"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "event",
+      "summary_cn": "CEISAM 实验室公布 INRAE–NARO 联合讲座的技术议程，Yasuyo Sekiyama 于当地时间 12 月 15 日安排报告。议程以作物的生理和环境响应为例，讨论 NMR 代谢谱、无损水脂空间表征，以及代谢物鉴定和结构解析的限制。",
+      "meaning_cn": "溶液代谢谱和空间表征回答的测量问题不同。比较作物状态时，可用代谢谱分析化学组成，另用空间测量观察内部结构及水脂分布。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "CEISAM 实验室议程",
+      "url": "https://ceisam.univ-nantes.fr/en/conference-inrae-naro-jlc-2026-yasuyo-sekiyama-2/",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    },
+    {
+      "item_id": "SF-20261216-09",
+      "report_date": "2026-12-16",
+      "item_no": 9,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "sample_systems": [
+        "600 MHz 核磁共振波谱仪"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "tender",
+      "summary_cn": "12 月 15 日，陕西中医药大学发布中药新药研制活性物质制备与活性物质表征系统项目中标结果。合同包 1 包含 1 台 Bruker Ascend Evo 600，由广东省科控仪器设备有限公司中标，中标金额 1,332 万元。",
+      "meaning_cn": "600 MHz NMR 为单独合同包，所列金额对应该包 1 台设备。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "陕西中医药大学 600 MHz NMR 中标公告",
+      "url": "https://zbb.sntcm.edu.cn/cjgsgc/2035.chtml",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "report_file": "SpinFront_2026-12-16.html"
+    }
+  ]
+}

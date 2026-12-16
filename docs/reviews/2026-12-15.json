@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-15",
+  "retrieval_cutoff": "2026-12-15T06:00:00+08:00",
+  "repository": {
+    "base_head": "acec5646ed5244a1fd091fc385a405223da69bfe",
+    "historical_issues_reviewed": 116,
+    "recent_issues_reviewed": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ]
+  },
+  "search_summary": {
+    "scope_note": "检索截至2026-12-15 06:00（Asia/Shanghai）。按原定截点补编。已启动增强搜索，补查出版商、Crossref、PubMed、arXiv、仪器厂商与专题议程，并对国内外采购路线分别核查。首轮不足 8 条后继续查专业期刊、预印本和公开采购入口。全库与最近 7 期查重，登记排除 4 个重复文献候选。共保留 7 条，均标为近 7 天扩展。采购专项登记 5 份候选，确认 1 份采购公告，汇总为末条。部分出版方与采购入口访问受限。",
+    "crossref_europe_pmc": {
+      "nuclear magnetic resonance spectroscopy": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "solid-state NMR MAS DNP": {
+        "status": "response_received",
+        "records_returned": 35
+      },
+      "electron paramagnetic resonance": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "electron spin resonance": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "benchtop NMR spectrometer": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "diffusion NMR DOSY quantitative": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "NMR relaxation NOE CEST": {
+        "status": "response_received",
+        "records_returned": 35
+      },
+      "pulsed EPR DEER ENDOR HYSCORE": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "NMR probe resonator qNMR": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "reaction monitoring FlowNMR": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "transient EPR time resolved operando": {
+        "status": "response_received",
+        "records_returned": 35
+      },
+      "NMR assignment isotopic labeling": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "1090-7807": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "2666-4410": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "2699-0016": {
+        "status": "response_received",
+        "records_returned": 0
+      },
+      "0925-2738": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "0926-2040": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "0749-1581": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "0937-9347": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "0002-7863": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "1433-7851": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "2041-1723": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "2375-2548": {
+        "status": "response_received",
+        "records_returned": 0
+      },
+      "0031-9007": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "euro:\"nuclear magnetic resonance\" OR NMR": {
+        "error": "The read operation timed out"
+      },
+      "euro:\"electron paramagnetic resonance\" OR \"electron spin resonance\"": {
+        "error": "The read operation timed out"
+      },
+      "euro:\"diffusion NMR\" OR \"NMR spectroscopy\"": {
+        "error": "The read operation timed out"
+      }
+    },
+    "professional_journals": "专业期刊检索覆盖 JMR、JMR Open、Magnetic Resonance、JB NMR、SSNMR、MRC 与 Applied Magnetic Resonance，结合出版商页面、Crossref 和关键词补查。Elsevier 与 Wiley 部分页面拒绝读取，Crossref 部分查询返回 429，Europe PMC 批量接口超时。",
+    "preprints": "查 arXiv 原文、逐日公告列表、ChemRxiv 索引。ChemRxiv 页面直接读取 403。",
+    "instrument_vendors": "查 Bruker、JEOL、CIQTEK、Oxford Instruments、Magritek 与 Nanalysis 官方列表及索引。以公司原稿核实梯度线圈测试。Nanalysis 的所试新闻路径未返回有效结果。",
+    "technical_agendas": "查 ENC、EUROMAR、ICMRBS、EFEPR、ISMAR、专业 Workshop 和实验室独立议程，仅收录有明确方法内容的单场报告。",
+    "standards": "DOI、规范链接、规范标题及采购项目编号与阶段查重。日期不具备可信小时级证据时按近7天扩展。"
+  },
+  "selected_candidates": [
+    {
+      "item_id": "SF-20261215-01",
+      "title": "Chemical Exchange Saturation Transfer (CEST) NMR Reveals Slow-Motion Dynamics Imposed by Zn 2+ Coordination in Deep Eutectic Solvents",
+      "title_cn": "CEST 检出深共熔溶剂中的配位约束慢运动",
+      "source": "The Journal of Physical Chemistry B",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c05401",
+      "doi": "10.1021/acs.jpcb.6c05401",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "Kai-Yan Chen",
+      "first_author_surname": "Chen",
+      "author_source": "https://api.crossref.org/works/10.1021/acs.jpcb.6c05401",
+      "publication_status": "published",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://api.crossref.org/works/10.1021/acs.jpcb.6c05401",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "key_evidence",
+      "reason": "Chen 等将 CEST、弛豫测量和分子动力学用于 ZnCl₂–乙二醇深共熔体系。CEST Z 谱中接力 NOE 的符号反转显示慢转动状态，等助溶剂配比的无 ZnCl₂ 液体未出现同一特征。加水后慢运动特征较快消失，乙醇带来的变化较为渐进。",
+      "decision": "selected",
+      "duplicate_key": "10.1021/acs.jpcb.6c05401",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "nmr": "NMR对应本条正文中明示的实验、方法或用途",
+        "solution_nmr": "溶液NMR对应本条正文中明示的实验、方法或用途",
+        "cest": "化学交换饱和转移对应本条正文中明示的实验、方法或用途",
+        "inorganic_coordination": "无机配位对应本条正文中明示的实验、方法或用途",
+        "paper": "论文对应本条正文中明示的实验、方法或用途"
+      }
+    },
+    {
+      "item_id": "SF-20261215-02",
+      "title": "A Solid‐State NMR and Powder X‐Ray Diffraction Study of Polymorphism in Bicalutamide. Evidence for a New Form III",
+      "title_cn": "固体 NMR 在转子内跟踪比卡鲁胺晶型转化",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70162",
+      "doi": "10.1002/mrc.70162",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "Ellie Hao",
+      "first_author_surname": "Hao",
+      "author_source": "https://api.crossref.org/works/10.1002/mrc.70162",
+      "publication_status": "published",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://api.crossref.org/works/10.1002/mrc.70162",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "key_evidence",
+      "reason": "Hao 等用 ¹H→¹³C 和 ¹⁹F→¹³C CP/MAS、¹⁹F 旋转共振、¹H–¹³C HETCOR 及粉末衍射区分比卡鲁胺晶型。在转子内连续观察无定形样品结晶时，部分实验出现与已知晶型 I、II 均有差异的谱图和衍射图，研究者将其列为晶型 III。",
+      "decision": "selected",
+      "duplicate_key": "10.1002/mrc.70162",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "nmr": "NMR对应本条正文中明示的实验、方法或用途",
+        "solid_state_nmr": "固体NMR对应本条正文中明示的实验、方法或用途",
+        "cross_polarization": "交叉极化对应本条正文中明示的实验、方法或用途",
+        "mas": "魔角旋转对应本条正文中明示的实验、方法或用途",
+        "multidimensional_nmr": "多维NMR对应本条正文中明示的实验、方法或用途",
+        "pharma": "药物分析对应本条正文中明示的实验、方法或用途",
+        "paper": "论文对应本条正文中明示的实验、方法或用途"
+      }
+    },
+    {
+      "item_id": "SF-20261215-03",
+      "title": "Resonance assignment of the actin-binding segment of synaptopodin",
+      "title_cn": "三共振谱归属 synaptopodin 的肌动蛋白结合片段",
+      "source": "Biomolecular NMR Assignments",
+      "url": "https://link.springer.com/article/10.1007/s12104-026-10293-2",
+      "doi": "10.1007/s12104-026-10293-2",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "Max Pawlyta",
+      "first_author_surname": "Pawlyta",
+      "author_source": "https://api.crossref.org/works/10.1007/s12104-026-10293-2",
+      "publication_status": "published",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://api.crossref.org/works/10.1007/s12104-026-10293-2",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "method_core",
+      "reason": "Pawlyta 与 Mulder 对 synaptopodin 的 379–518 残基片段采集三共振谱，归属了接近全部主链共振及相当一部分脂肪族碳共振。化学位移分析识别出三段部分形成的螺旋，其中至少一段被认为可能参与与肌动蛋白的相互作用。",
+      "decision": "selected",
+      "duplicate_key": "10.1007/s12104-026-10293-2",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "nmr": "NMR对应本条正文中明示的实验、方法或用途",
+        "solution_nmr": "溶液NMR对应本条正文中明示的实验、方法或用途",
+        "multidimensional_nmr": "多维NMR对应本条正文中明示的实验、方法或用途",
+        "structural_biology": "结构生物学对应本条正文中明示的实验、方法或用途",
+        "paper": "论文对应本条正文中明示的实验、方法或用途"
+      }
+    },
+    {
+      "item_id": "SF-20261215-04",
+      "title": "Gas-Dependent Nanobubble Flooding: CT Front Evolution and NMR Pore-Class Recovery",
+      "title_cn": "NMR 区分纳米气泡驱替中的大小孔隙采收贡献",
+      "source": "Energy & Fuels",
+      "url": "https://doi.org/10.1021/acs.energyfuels.6c04284",
+      "doi": "10.1021/acs.energyfuels.6c04284",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "Bin Wang",
+      "first_author_surname": "Wang",
+      "author_source": "https://api.crossref.org/works/10.1021/acs.energyfuels.6c04284",
+      "publication_status": "published",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://api.crossref.org/works/10.1021/acs.energyfuels.6c04284",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "application_core",
+      "reason": "Wang 等比较 N₂ 和 CO₂ 纳米气泡的非混相驱替。CT 在岩心中追踪前沿，NMR 用同一母岩块切取的配对岩心估计大小孔隙的采收贡献。所测配方中，CO₂ 纳米气泡联合 AEO-7 表面活性剂时，小孔隙的采收贡献最大。",
+      "decision": "selected",
+      "duplicate_key": "10.1021/acs.energyfuels.6c04284",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "nmr": "NMR对应本条正文中明示的实验、方法或用途",
+        "geoscience_flow": "地学流动对应本条正文中明示的实验、方法或用途",
+        "paper": "论文对应本条正文中明示的实验、方法或用途"
+      }
+    },
+    {
+      "item_id": "SF-20261215-05",
+      "title": "Investigation of Dynamics in Coordination Polymers by Solid‐State NMR",
+      "title_cn": "固体 NMR 观察配位聚合物中的骨架与客体运动",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.71953",
+      "doi": "10.1002/chem.71953",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "Elisa Della Latta",
+      "first_author_surname": "Della Latta",
+      "author_source": "https://api.crossref.org/works/10.1002/chem.71953",
+      "publication_status": "published",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://api.crossref.org/works/10.1002/chem.71953",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "method_core",
+      "reason": "Della Latta 等综述固体 NMR 在配位聚合物动力学中的应用，按实验观测量梳理配体转动、骨架运动和孔内客体重取向的研究。文章以金属有机框架为主，比较对骨架组分与限域 CO₂、有机分子和水等客体运动的测量思路。",
+      "decision": "selected",
+      "duplicate_key": "10.1002/chem.71953",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "nmr": "NMR对应本条正文中明示的实验、方法或用途",
+        "solid_state_nmr": "固体NMR对应本条正文中明示的实验、方法或用途",
+        "inorganic_coordination": "无机配位对应本条正文中明示的实验、方法或用途",
+        "review": "综述对应本条正文中明示的实验、方法或用途"
+      }
+    },
+    {
+      "item_id": "SF-20261215-06",
+      "title": "Mapping Metabolic Aging and Disease‐Associated Acceleration Using an Interpretable NMR ‐Based Clock",
+      "title_cn": "血清 NMR 代谢谱用于构建代谢年龄模型",
+      "source": "Aging Cell",
+      "url": "https://doi.org/10.1111/acel.70886",
+      "doi": "10.1111/acel.70886",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "Alain Ibañez de Opakua",
+      "first_author_surname": "de Opakua",
+      "author_source": "https://api.crossref.org/works/10.1111/acel.70886",
+      "publication_status": "published",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://api.crossref.org/works/10.1111/acel.70886",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "application_core",
+      "reason": "de Opakua 等将高通量血清 NMR 代谢谱用于代谢年龄建模，开发数据涉及 29,390 名 7–106 岁参与者。模型综合定量代谢物及基于 NMR 推断的临床指标，文章报告年龄预测相关系数为 0.88，均方根误差约为 8.7 年。",
+      "decision": "selected",
+      "duplicate_key": "10.1111/acel.70886",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "nmr": "NMR对应本条正文中明示的实验、方法或用途",
+        "solution_nmr": "溶液NMR对应本条正文中明示的实验、方法或用途",
+        "metabolomics": "代谢组学对应本条正文中明示的实验、方法或用途",
+        "life_science": "生命科学对应本条正文中明示的实验、方法或用途",
+        "paper": "论文对应本条正文中明示的实验、方法或用途"
+      }
+    },
+    {
+      "item_id": "SF-20261215-07",
+      "title": "复旦大学台式电子顺磁共振波谱仪快速交易采购公告",
+      "title_cn": "采购与需求动态",
+      "source": "复旦大学台式 EPR 快速交易公告",
+      "url": "https://cz.fudan.edu.cn/fudanstatic/cgxxhw/20261214/7173.html",
+      "doi": "",
+      "actual_online_date": "2026-12-14",
+      "published_time": null,
+      "date_status": "verified_date_only",
+      "first_author": "",
+      "first_author_surname": "",
+      "author_source": null,
+      "publication_status": "unknown",
+      "time_scope": "7d_extension",
+      "source_status": "verified_primary_source",
+      "evidence_source": "https://cz.fudan.edu.cn/fudanstatic/cgxxhw/20261214/7173.html",
+      "evidence_locator": "原文题录及摘要中的研究方法与结果",
+      "magnetic_resonance_role": "direct_procurement",
+      "reason": "12 月 14 日，复旦大学发布台式电子顺磁共振波谱仪快速交易采购公告（HW2026120801）。拟购 1 台，预算 71 万元，最高限价 69.58 万元。采购文件获取截至 12 月 21 日 17:00，响应截止及唱价时间为 12 月 24 日 09:30，均为北京时间。",
+      "decision": "selected",
+      "duplicate_key": "https://cz.fudan.edu.cn/fudanstatic/cgxxhw/20261214/7173.html",
+      "dedup_status": "no_match_archive",
+      "date_review_status": "approved",
+      "fact_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "epr": "EPR对应本条正文中明示的实验、方法或用途",
+        "tender": "采购公告对应本条正文中明示的实验、方法或用途"
+      }
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "title": "Switch-based Q-band EPR cryoprobe",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108229",
+      "decision": "excluded",
+      "category": "duplicate",
+      "reason": "同一团队和实验已以 SSRN 预印本收录于 2026-10-04，期刊版不重复计数。"
+    },
+    {
+      "title": "Hyperpolarized Proton-NMR with TEMPOL",
+      "url": "https://doi.org/10.1002/anie.3875027",
+      "decision": "excluded",
+      "category": "duplicate",
+      "reason": "已收入 2026-12-12。"
+    },
+    {
+      "title": "Structural characterization of the Cu(II)-NTA spin label on β-sheets",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172217/",
+      "decision": "excluded",
+      "category": "duplicate",
+      "reason": "已收入 2026-12-13。"
+    },
+    {
+      "title": "Multinuclear high-field FlowNMR",
+      "url": "https://doi.org/10.1039/d6re00509h",
+      "decision": "excluded",
+      "category": "duplicate",
+      "reason": "同一论文已收入 2026-12-14，12 月 13 日机构转述不重复。"
+    },
+    {
+      "title": "Application of electron paramagnetic resonance in shaking studies of monoclonal antibody formulations",
+      "url": "https://doi.org/10.1016/j.jpha.2026.101862",
+      "decision": "excluded",
+      "category": "date_unverified",
+      "reason": "Crossref 核对首作者和题名，出版日期精度为月且无摘要。要求核实的精确在线日及 EPR 结果无法由当前可读原文确认。"
+    },
+    {
+      "title": "二维 NMR 代谢组学技术发展综述",
+      "url": "https://doi.org/10.1039/d6an00993j",
+      "decision": "excluded",
+      "category": "date_conflict",
+      "reason": "PubMed online 与历史出版商首次公开时间冲突。历史 Review 已记录在先在线版本，本期不以新刊期收录。"
+    }
+  ],
+  "procurement_review": {
+    "routes": {
+      "国内采购": "按采购意向、需求调查、招标、变更、结果和合同检索中国政府采购网、公共资源交易及高校采购站，并检索转载线索后核实采购学校原文。全国公共资源及湖南部分入口返回 503。东方招标公开配置可访问，未取得当前所查项目的近窗新公告正文。",
+      "海外采购": "检索 SAM.gov、加州 Cal eProcure、TED 和英国 Find a Tender 的 NMR/EPR 公告线索。加州此项目发布日期早于窗口，未取得其他近窗原文。"
+    },
+    "registered_candidates": 5,
+    "qualified_announcements": 1,
+    "excluded_count": 4,
+    "combined_item_id": "SF-20261215-07",
+    "candidates": [
+      {
+        "title": "复旦大学台式电子顺磁共振波谱仪快速交易采购公告",
+        "buyer": "复旦大学",
+        "date": "2026-12-14",
+        "url": "https://cz.fudan.edu.cn/fudanstatic/cgxxhw/20261214/7173.html",
+        "project_no": "HW2026120801",
+        "stage": "快速交易采购公告",
+        "direction": "epr",
+        "decision": "selected"
+      },
+      {
+        "title": "吉林大学中日联谊医院 EPR 澄清公告",
+        "url": "https://2202.bidcenter.com.cn/bidinfo-6-a0f73512c37219a9633d8a96e0aeae2208dd9c722ad9beb9.html",
+        "decision": "excluded",
+        "category": "duplicate",
+        "reason": "2026-12-11 澄清已在 2026-12-12 期收录。",
+        "buyer": "吉林大学中日联谊医院",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "加州 600 MHz NMR 安装招标",
+        "url": "https://caleprocure.ca.gov/event/1115/0000041072",
+        "decision": "excluded",
+        "category": "out_of_window",
+        "reason": "公开线索指出公告日期为 12 月 5 日，12 月 14 日为提问节点，无新增原始公告。",
+        "buyer": "California Department of Cannabis Control",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "多频率电子顺磁共振波谱仪（第二次）更正",
+        "url": "https://www.arrbid.com/biddetail/2026-5144791BD7254297B7EC585277874EBF.html",
+        "decision": "excluded",
+        "category": "out_of_window",
+        "reason": "发现的更正对应 12 月 3 日，仍无近 7 天的可读新增原文。",
+        "buyer": "中国科学院过程工程研究所",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "温州医科大学 400M 核磁共振波谱仪公开招标",
+        "url": "https://www.wmu.edu.cn/info/1324/118662.htm",
+        "decision": "excluded",
+        "category": "out_of_window",
+        "reason": "原招标公布在 12 月 8 日前，12 月 25 日为投标截止。",
+        "buyer": "温州医科大学"
+      }
+    ]
+  },
+  "validation": {
+    "build": "pass",
+    "public_verification": "pending",
+    "tests": {
+      "canonical_data": "pass",
+      "static_build": "pass",
+      "search": "pass",
+      "procurement": "pass (7 tests)",
+      "archive_build": "pass",
+      "html_json_parity": "pass, verified ordered entries, dates, body text, scope, links and final procurement item"
+    }
+  },
+  "deployment": {
+    "pages_deploy": "pending"
+  },
+  "final_review_status": "approved"
+}

@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-17",
+  "scope_note": "检索截至 2026-12-17 16:08（Asia/Shanghai）。近 24 小时可按时刻核实的条目不足 5 条，已启动增强搜索。覆盖磁共振专业期刊、重点综合期刊、预印本、厂商、专题议程及中外采购。对照全库和最近 7 期，登记排除重复文献 4 条。本期保留 10 条，均标为近 7 天扩展。采购登记 12 份候选，确认新增 1 份终止公告，列为末条。Crossref 部分检索限流，部分出版商内容及采购原件未能读取。",
+  "items": [
+    {
+      "item_id": "SF-20261217-01",
+      "report_date": "2026-12-17",
+      "item_no": 1,
+      "title_cn": "微型碱性电解池实现 X 波段工况 EPR",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "ec_epr"
+      ],
+      "application_ids": [
+        "electrochemistry_energy"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "碱性水电解",
+        "镍网电极",
+        "Zirfon 隔膜"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Rendon 等将微型碱性水电解池置入 X 波段谐振腔，在电解运行期间记录顺磁物种。3D 打印池体容纳镍网电极、Zirfon 隔膜和 30 wt% KOH 电解液，用于观察电极和隔膜体系在连续运行中的化学演变。",
+      "meaning_cn": "该设计在谐振腔几何限制下保留了电极与隔膜构型，可把谱图随时间的变化和实际电解过程对应。物种归属和信号定量还需结合离线样品、空白电解液及电极对照。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "Communications Chemistry",
+      "url": "https://www.nature.com/articles/s42004-026-02322-x",
+      "doi": "10.1038/s42004-026-02322-x",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1038/s42004-026-02322-x"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-02",
+      "report_date": "2026-12-17",
+      "item_no": 2,
+      "title_cn": "DM-NMR 重建不同非均匀采样条件下的蛋白质谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "nus",
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "蛋白质多维 NMR",
+        "非均匀采样"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chen 等提出 DM-NMR，用扩散模型学习全采样频域谱的特征，并在重建中加入时域低秩约束。研究跨多种采样率与采样表对照传统方法和其他深度学习方法，报告该模型在所评估条件下的重建表现更好。",
+      "meaning_cn": "方法通过同一个模型处理多种采样表。实际复现宜用全采样谱作为参照，按采样率分别比较弱交叉峰的漏检、伪峰及峰强偏差。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06330",
+      "doi": "10.1021/acs.analchem.6c06330",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acs.analchem.6c06330"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-03",
+      "report_date": "2026-12-17",
+      "item_no": 3,
+      "title_cn": "94 GHz ENDOR 分辨 SiC 色心周围的远程 ¹³C",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "endor"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "同位素富集 6H-²⁸SiC",
+        "氮空位中心",
+        "远程 ¹³C 核自旋"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Murzakhanov 等在约 3.4 T、120 K 条件下，结合光泵浦和 94 GHz 脉冲 ENDOR，从富集 ²⁸Si 的 6H-SiC 中分辨出 115(7) 和 220(10) kHz 两组超精细耦合。研究还观测到远程 ¹³C 的 Rabi 振荡，去相干时间约 10 ms。",
+      "meaning_cn": "同位素富集减弱了 ²⁹Si 自旋背景对弱耦合信号的遮蔽。两组耦合对应的配位壳层来自与第一性原理计算的比对，可据此区分实验观测与空间指认。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "JETP Letters",
+      "url": "https://link.springer.com/article/10.1134/S0021364026608420",
+      "doi": "10.1134/s0021364026608420",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-04",
+      "report_date": "2026-12-17",
+      "item_no": 4,
+      "title_cn": "H₂@C₆₀ 的 ¹H 信号跟踪光诱导主客体重排",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "H₂@C₆₀",
+        "杯[4]芳烃–偶氮苯主体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Subhani 等以 H₂@C₆₀ 内部的 H₂ 作为 ¹H NMR 探针，观测可见光响应的杯[4]芳烃–偶氮苯主体。包封氢的独立共振对照射及其后的光诱导恢复都有响应，可随时间观察主客体局部环境的变化。",
+      "meaning_cn": "特征共振与较拥挤的主体氢谱分开，可用于比较照射前后和恢复阶段。共振变化表征局部环境，具体构型及各组分比例仍需额外归属或定量对照。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "Organic Letters",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04720",
+      "doi": "10.1021/acs.orglett.6c04720",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acs.orglett.6c04720"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-05",
+      "report_date": "2026-12-17",
+      "item_no": 5,
+      "title_cn": "³¹P MAS NMR 结合 GIPAW 解析锌磷酸盐玻璃位移",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "ZnO–P₂O₅ 玻璃",
+        "非桥氧"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wei 等将 ³¹P MAS NMR 与机器学习分子动力学和 GIPAW 计算结合，比较不同 ZnO 含量下的磷位移。对所研究的结构模型，P–非桥氧键长是主要描述量，P–O–Zn 键角也随邻近锌环境变化并影响屏蔽。",
+      "meaning_cn": "相同磷酸盐连接度的位点仍可能因邻近 Zn 环境不同而出现位移差异。拟合玻璃宽峰时，可以将 P–O 键长和近邻配位与 Qⁿ 分布共同核对。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry B",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c06045",
+      "doi": "10.1021/acs.jpcb.6c06045",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1021/acs.jpcb.6c06045"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-06",
+      "report_date": "2026-12-17",
+      "item_no": 6,
+      "title_cn": "300 MHz 液体 NMR 验证自旋寄存器的算法冷却",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "¹³C 标记反式巴豆酸",
+        "四核自旋寄存器"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Xu 等在 300 MHz 液体 NMR 谱仪上用四个 ¹³C 自旋构成寄存器，以层析读出三枚目标自旋的状态。对比均匀和不均匀局部旋转方案后，打破对称性的控制可重新分配不同扇区的布居，使有效状态纯度越过对称控制下的上限。",
+      "meaning_cn": "这里的冷却指寄存器有效状态纯度变化。辅助核复位通过重复单周期实验模拟，比较时应区分算法控制效果与整段连续运行的实验条件。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.23726",
+      "doi": "10.48550/arxiv.2612.23726",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://arxiv.org/html/2612.23726v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-07",
+      "report_date": "2026-12-17",
+      "item_no": 7,
+      "title_cn": "16 个超导量子比特模拟强耦合 ¹⁹F NMR 谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "anti-3,5-二氟庚烷",
+        "16 自旋模型",
+        "11.75 T"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Burov 与 Javerzac 用 16 个超导量子比特模拟 11.75 T 下反式 3,5-二氟庚烷的 ¹⁹F NMR。单步线路为强耦合自旋对保留条件演化，器件实测输出解析出由 F–F 耦合引起的双峰分裂。",
+      "meaning_cn": "实验读出对应量子设备上的演化模拟。检验线路方案时，可用精确计算比较可辨谱线比例、峰位误差和器件噪声下的弱线保留。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24107",
+      "doi": "10.48550/arxiv.2612.24107",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-08",
+      "report_date": "2026-12-17",
+      "item_no": 8,
+      "title_cn": "动力学对称性方法拟合脂肪酸的复杂 ¹H NMR 谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "二十碳五烯酸",
+        "耦合质子自旋系统"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pawłowski 等通过寻找驱动动力学的算符计算分子谱，以二十碳五烯酸的实验 ¹H 谱检验。研究将接近 500 MHz 的实验谱分为六个频率窗口，在保留片段间耦合的自旋哈密顿量中拟合谱线细节，并与 GISSMO 结果比较。",
+      "meaning_cn": "对谱峰拥挤的多自旋体系，可分别比较不同时域近似、化学位移和耦合参数对细结构的影响。拟合匹配度也取决于耦合的初值及约束。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.23548",
+      "doi": "10.48550/arxiv.2612.23548",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://arxiv.org/html/2612.23548v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-09",
+      "report_date": "2026-12-17",
+      "item_no": 9,
+      "title_cn": "台式低场 ¹H 弛豫测量比较肺组织 T₁",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "离体大鼠肺组织",
+        "纤维化模型"
+      ],
+      "information_type": "paper",
+      "summary_cn": "de Oliveira da Silva 等以台式低场 ¹H 弛豫测量比较离体大鼠肺组织。模型组的 T₁ 缩短，而联合给药组的 T₁ 与对照更接近。研究同时比较了组织学评分，将 T₂ 差异列为探索性结果。",
+      "meaning_cn": "该实验展示了离体组织 T₁ 对样品状态变化的敏感性。模型组间的差异需要与组织学结果配合解读，不能由单次弛豫读数确定具体病理。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Medicine",
+      "url": "https://doi.org/10.1002/mrm.70702",
+      "doi": "10.1002/mrm.70702",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录与摘要",
+          "url": "https://api.crossref.org/works/10.1002/mrm.70702"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    },
+    {
+      "item_id": "SF-20261217-10",
+      "report_date": "2026-12-17",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "sample_systems": [
+        "试验用核磁共振波谱仪"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "tender",
+      "summary_cn": "12 月 15 日，中昊晨光化工研究院有限公司的晨曦 25001 项目试验用核磁共振波谱仪采购发布终止公告，招标编号为 0747-2660SCCZU222。公告所列终止原因为获取招标文件的投标人不足 3 家。",
+      "meaning_cn": "该次招标已终止。公告仅确认本次招标的处理结果，后续安排以采购人另行发布的公告为准。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "中昊晨光化工研究院｜试验用 NMR 采购终止公告",
+      "url": "https://e.sinochem.com/#/notice/detail?noticeId=2132737700599881730",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "report_file": "SpinFront_2026-12-17.html"
+    }
+  ]
+}

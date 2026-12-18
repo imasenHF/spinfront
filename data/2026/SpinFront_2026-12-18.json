@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-18",
+  "scope_note": "以 2026-12-18 06:00（北京时间）为截点补编。优先检索近 24 小时，因近 24 小时可核实到具体发布时间的合格条目不足 5 条，已启动增强搜索并扩展至近 7 天。覆盖磁共振专业期刊、综合期刊、预印本、仪器厂商、会议及中外采购平台，与全库及最近 7 期查重，排除 17 条重复文献和 1 份重复采购公告。本期共 10 条，均标为近 7 天扩展，其中 9 条为研究资讯，末条汇总 2 份已核实的采购公告。登记采购候选 5 份。Crossref 部分批量查询限流。中化平台停机维护，维保结果沿用当日原文核查记录，并与公开转载交叉核对。",
+  "items": [
+    {
+      "item_id": "SF-20261218-01",
+      "report_date": "2026-12-18",
+      "item_no": 1,
+      "title_cn": "亚地磁场下以 SABRE 极化 12 自旋核网络",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "phip",
+        "multinuclear_nmr"
+      ],
+      "application_ids": [],
+      "sample_systems": [
+        "全 ¹³C、¹⁵N 标记的丁腈",
+        "12 自旋耦合网络"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Kiryutin 等在低于当地地磁场的条件下，以对氢可逆交换信号放大（SABRE）向全 ¹³C、¹⁵N 标记的丁腈转移极化。研究在 9.4 T 读出谱图，测得 ¹³C 和 ¹⁵N 的极化率达到百分量级。密度矩阵模拟还给出 0.52 μT 转移场下多自旋网络的熵变化 ΔS/kᵦ ≈ −0.044。",
+      "meaning_cn": "低场极化与高场读出可以分别设定。实验直接测得核极化，低熵多自旋态的估计依赖模型与自旋耦合参数。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-026-83429-y",
+      "doi": "10.1038/s41598-026-83429-y",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录",
+          "url": "https://api.crossref.org/works/10.1038/s41598-026-83429-y"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-02",
+      "report_date": "2026-12-18",
+      "item_no": 2,
+      "title_cn": "天然丰度金刚石的 ¹³C 核磁共振光学读出",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "odmr"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "sample_systems": [
+        "金刚石",
+        "NV 色心",
+        "天然丰度 ¹³C"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Aiello 等利用金刚石氮空位（NV）色心与核自旋的耦合，将体相 ¹³C 核磁共振信号转换为荧光调制。作者估计参与极化的 ¹³C 约为 10¹⁶ 个，在 8–20 mT 的读出磁场下得到相近结果，峰峰荧光对比度超过 0.5%，T₂* 约 2 ms。",
+      "meaning_cn": "该方案用荧光读出体相核自旋信号。比较灵敏度时需同时考虑可见核自旋数、极化制备时间和单位时间噪声，荧光对比度只描述读出幅度。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "PRX Quantum",
+      "url": "https://doi.org/10.1103/h7dm-zmgm",
+      "doi": "10.1103/h7dm-zmgm",
+      "alternative_sources": [
+        {
+          "name": "作者预印本（实验方法与结果）",
+          "url": "https://arxiv.org/abs/2605.00152"
+        },
+        {
+          "name": "Crossref 正式出版题录",
+          "url": "https://api.crossref.org/works/10.1103/h7dm-zmgm"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-03",
+      "report_date": "2026-12-18",
+      "item_no": 3,
+      "title_cn": "¹⁹F DOSY 判别 α-手性伯胺的绝对构型",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "dosy"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "sample_systems": [
+        "α-手性伯胺",
+        "氨基酯",
+        "氨基醇"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Jung 等为 α-手性伯胺引入 2-氟苯甲酰基标记，在手性溶剂化试剂 [Co]BArF 存在下测量 ¹⁹F DOSY。测试样品中，S 对映体的扩散系数较大，相对差异最高为 13.7%。在 ¹⁹F 化学位移排序反转的样品中，扩散系数的排序仍保持一致。",
+      "meaning_cn": "在所测底物和试剂条件下，扩散系数可为对映体区分和绝对构型判断提供独立信息。用于其他胺类时需检查扩散拟合与基质差异。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c02517",
+      "doi": "10.1021/acs.analchem.6c02517",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.analchem.6c02517"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-04",
+      "report_date": "2026-12-18",
+      "item_no": 4,
+      "title_cn": "原位固态 NMR 跟踪镁铝层状双氢氧化物复水",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "sample_systems": [
+        "镁铝层状双氢氧化物",
+        "层状双氧化物",
+        "限水复水"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Feng 等用原位 ¹H 和 ²⁷Al 固态 NMR 观察限水条件下镁铝层状双氧化物的结构重建。谱图显示层内羟基逐步形成，铝由四配位向六配位转化。Mg/Al 摩尔比从 2 增至 4 时，水共振达到稳定所需的时间约从 240 min 减至 60 min。",
+      "meaning_cn": "两种核的时间序列可区分水环境变化与铝局部配位重建。过量水条件下，组成对重建的影响较弱。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry Letters",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03398",
+      "doi": "10.1021/acs.jpclett.6c03398",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.jpclett.6c03398"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-05",
+      "report_date": "2026-12-18",
+      "item_no": 5,
+      "title_cn": "MagMet-CSF 自动定量脑脊液 ¹H NMR 谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "metabolomics",
+        "qnmr",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "sample_systems": [
+        "人脑脊液",
+        "700 MHz ¹H NMR"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Lee 等用 MagMet-CSF 自动完成一维 ¹H 谱的相位和基线校正、化学位移定标、峰归属与迭代解卷积。作者用 7 份 700 MHz 脑脊液谱评估 74 项代谢物库，对照人工 Chenomx 分析得到 R² 约 0.988，绝对百分比差异中位数为 4.2%。",
+      "meaning_cn": "这些数值描述同一批谱图中两种定量方法的一致性。接近检出限时偏差增大，低丰度代谢物需结合拟合残差和定量限复核。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70169",
+      "doi": "10.1002/mrc.70169",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录",
+          "url": "https://api.crossref.org/works/10.1002/mrc.70169"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-06",
+      "report_date": "2026-12-18",
+      "item_no": 6,
+      "title_cn": "低转速 MAS 谱重建蛋白质高分辨率 ¹H 谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "sample_systems": [
+        "蛋白质",
+        "氘代与非氘代样品"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Napoli 等以两个较低魔角旋转频率下测得的 ¹H 谱为输入，用卷积神经网络重建线宽接近高转速实测谱的结果。研究在多种氘代和非氘代蛋白上评估，所测单体分子量最高达 39 kDa。较低转速允许使用样品装填量较大的转子。",
+      "meaning_cn": "该设计把较大样品量的信号优势与谱图重建结合。评价重建时可用实际高转速谱对照峰位、弱峰保留与线宽。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.15.774220",
+      "doi": "10.64898/2026.12.15.774220",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 首发记录及摘要",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.15.774220"
+        },
+        {
+          "name": "Europe PMC 预印本题录",
+          "url": "https://europepmc.org/article/PPR/PPR1397376"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-07",
+      "report_date": "2026-12-18",
+      "item_no": 7,
+      "title_cn": "在碳碳键形成反应中引入自旋标记",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_labeling"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "sample_systems": [
+        "氮氧自由基",
+        "Michael 加成体系",
+        "多自由基产物"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Zakirov 等在有机催化 Michael 加成中，将氮氧自由基标记分别置于催化剂、亲电体或亲核体。改变标记位置后，EPR 可报告的反应组分随之改变。部分反应得到二自由基和三自由基产物，研究同时用 HPLC 比较催化体系的动力学。",
+      "meaning_cn": "预先确定标记位置有助于选择 EPR 所观测的反应组分。结合色谱对照，可检查标记对反应进程本身的影响。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1021/acs.joc.6c02363",
+      "doi": "10.1021/acs.joc.6c02363",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 出版题录及摘要",
+          "url": "https://europepmc.org/article/MED/43196684"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-08",
+      "report_date": "2026-12-18",
+      "item_no": 8,
+      "title_cn": "冰晶 ¹H 化学位移计算对氢位置误差的敏感性",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "sample_systems": [
+        "冰晶多晶型",
+        "氢键网络"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Shermukhamedov 等比较采用完整原子几何与仅采用分子间几何的机器学习模型，预测多个冰晶多晶型中 1010 个氢位点的各向同性 ¹H 化学位移和 O–H 振动频率。去掉分子内几何的 MACE 模型报告了 0.06 ppm 的化学位移误差。",
+      "meaning_cn": "加入氢位置扰动后，仅使用分子间几何的描述符在所测条件下对误差更稳定。0.06 ppm 对应本文冰晶计算体系。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.6c04271",
+      "doi": "10.1021/acs.jpcc.6c04271",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.jpcc.6c04271"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-09",
+      "report_date": "2026-12-18",
+      "item_no": 9,
+      "title_cn": "MixONat 用 ¹³C NMR 筛查藤黄属提取物中的已知化合物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "sample_systems": [
+        "藤黄属叶与树皮提取物",
+        "多环多异戊烯基酰基间苯三酚"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "summary_cn": "Leong 等用 MixONat 将混合物 ¹³C 化学位移与已知天然产物数据匹配。叶提取物得到 5 种多环多异戊烯基酰基间苯三酚和 1 种间苯三酚衍生物的候选，树皮提取物得到 7 种同类多环化合物候选。两组中分别有 3 种和 5 种候选随后被分离确认。",
+      "meaning_cn": "混合物谱可用于分离前的已知成分筛查。化学位移接近的异构体仍需分离或用独立谱学信息确认。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70167",
+      "doi": "10.1002/mrc.70167",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版商题录",
+          "url": "https://api.crossref.org/works/10.1002/mrc.70167"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    },
+    {
+      "item_id": "SF-20261218-10",
+      "report_date": "2026-12-18",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "sample_systems": [
+        "科创部核磁共振波谱仪年度维保",
+        "国仪量子 EPR200M"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "tender",
+      "summary_cn": "12 月 17 日，江西蓝星星火有机硅有限公司公示科创部核磁共振波谱仪年度维保服务成交结果，项目编号 7156-PS202612030294，成交金额 14.15 万元。同日，湖北大学公告小分子原料药省重点实验室仪器设备中标结果，项目编号 HDTC-2026-112405/XHTC-HW-2026-1629，中标供应商为广东省中科进出口有限公司，整包中标金额 206.90 万元，其中一台国仪量子 EPR200M 的单价为 55.80 万元。",
+      "meaning_cn": "江西项目处于维保服务成交公示阶段。湖北大学项目公告列明 EPR200M 的品牌、型号、数量和单价，可单独读取该设备的中标价格。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "江西蓝星星火有机硅有限公司｜NMR 年度维保采购结果",
+      "url": "https://e.sinochem.com/#/notice/detail?noticeId=2133356482003529730",
+      "doi": "",
+      "alternative_sources": [
+        {
+          "name": "湖北大学｜小分子原料药省重点实验室仪器设备中标结果",
+          "url": "https://ztb.hubei-university.com/info/1195/14206.htm"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "report_file": "SpinFront_2026-12-18.html"
+    }
+  ]
+}

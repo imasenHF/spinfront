@@ -654,7 +654,8 @@
         "url": null,
         "project_no": null,
         "decision": "excluded",
-        "reason": "转载索引为履约验收节点，未定位可核实的原始发布时间且验收公告不在本期采购节点范围。"
+        "reason": "转载索引为履约验收节点，未定位可核实的原始发布时间且验收公告不在本期采购节点范围。",
+        "crosscheck_url": "https://www.bidcenter.com.cn/zhaobiao/zbkeyw-67750.html"
       },
       {
         "title": "核磁共振波谱仪冷却用液氦相关公告候选",
@@ -663,7 +664,9 @@
         "url": null,
         "project_no": null,
         "decision": "excluded",
-        "reason": "转载索引可见关联线索，未读取原件核实公告阶段、日期和采购单位。"
+        "reason": "转载索引可见关联线索，未读取原件核实公告阶段、日期和采购单位。",
+        "crosscheck_url": "https://4420.bidcenter.com.cn/bidinfo-1-a0f73512c37219a98125ee750f7b16d99f59ba0b199bfd17.html",
+        "secondary_date": "2026-12-16"
       }
     ],
     "routes": "中国政府采购网、全国公共资源交易平台、相关高校及采购人公开站点、公开采购聚合索引、SAM.gov 和欧英公开招标入口。中化公告补查包括原始链接和页面公开只读接口。"
@@ -675,10 +678,20 @@
     "procurement": "pass (7 tests)",
     "build_tests": "pass (1 test)",
     "html_json_parity": "pass (10 ordered stories, scope, summaries, dates, original links, 2 notices in final item)",
-    "public_verification": "pending"
+    "public_verification": "pass (HTTP 200 for dated issue, canonical JSON, archive index, search index, and home; report parity verified)"
   },
   "deployment": {
-    "public_verification": "pending"
+    "content_commit": "d1112194003753c9fbc14f92a3cc443ba317312f",
+    "build": "success",
+    "pages_deploy": "success",
+    "public_verification": "pass",
+    "actions_run": 50340868031,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/50340868031",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-18/",
+    "archive_totals": {
+      "issues": 120,
+      "items": 1075
+    }
   },
   "final_review_status": "approved"
 }

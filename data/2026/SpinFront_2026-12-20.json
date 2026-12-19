@@ -1,0 +1,424 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-20",
+  "scope_note": "截至 2026-12-20 06:04（北京时间），近24小时可按具体时刻确认的合格资讯不足5条，已启动增强搜索并回扫近7天。覆盖专业与综合期刊、预印本、厂商、会议及中外采购，登记排除 26 条与历史 DOI 相同的候选。本期共 10 条，均为近7天扩展。部分出版商及 Crossref 访问受限。采购专项登记 11 份候选，覆盖意向、需求征集、招采、变更、结果、终止和合同。确认 1 份新增已核实公告，汇总列于末条。中国政府采购网分类列表访问受限；过程所 EPR 延期、吉林 EPR 中标和湖南 EPR 合同线索未取得可核验原文。",
+  "items": [
+    {
+      "item_id": "SF-20261220-01",
+      "report_date": "2026-12-20",
+      "item_no": 1,
+      "title_cn": "双任意波形发生器构建 X/Q 波段脉冲 EPR 平台",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "endor",
+        "hyscore",
+        "eseem",
+        "dnp"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "microwave_bridge",
+        "software"
+      ],
+      "sample_systems": [
+        "X/Q 波段脉冲谱仪",
+        "双 AWG"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Stropp 等公开一套 X/Q 波段脉冲谱仪，分别用任意波形发生器生成微波与射频波形。微波链路从中频经逐级单边带混频覆盖 8.8–10.4 GHz 和 32.6–35.0 GHz，报告瞬时带宽大于 1 GHz、动态范围大于 50 dB。软件可从回波搜索和三脉冲 ESEEM 过渡到自动采集 HYSCORE。",
+      "meaning_cn": "波形发生器带宽、变频滤波、谐振器带宽和样品激发带宽应分开验收。预印本异步采集的瞬态窗口最长约 50 μs；特定回波列的灵敏度约为对照的三倍，不能直接套用于所有重复时间或样品。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27551",
+      "doi": "10.48550/arxiv.2612.27551",
+      "alternative_sources": [
+        {
+          "name": "arXiv 公告列表",
+          "url": "https://arxiv.org/list/physics.ins-det/recent"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-02",
+      "report_date": "2026-12-20",
+      "item_no": 2,
+      "title_cn": "台式 ¹⁹F 光致超极化区分氟酚异构体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [
+        "photo_cidnp"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟酚混合物",
+        "浮萍样品"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhu 等搭建 60 MHz 台式谱学及 20 MHz 成像的 ¹⁹F 光致超极化系统。优化条件下，报告最高信噪比增强约 9,209 倍，采集 574 s 的检出限为 5.0 μM。利用约 55 ppm 的 ¹⁹F 化学位移跨度，作者可在混合物中并行区分 16 种氟酚。",
+      "meaning_cn": "台式平台可利用氟核位移分散度区分异构体，定量仍需建立适用于各化合物和样品基质的校准。最高增强倍数、574 s 检出限与浮萍实验中的约两分钟检出对应不同条件，仪器选型时应分别比较。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c17181",
+      "doi": "10.1021/jacs.6c17181",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210333/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-03",
+      "report_date": "2026-12-20",
+      "item_no": 3,
+      "title_cn": "¹³C–³⁵Cl 固体核磁解析 MXene 的表面端基",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氯端基 MXene",
+        "钛铌锆碳化物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Karapitiye Pathiranage 等比较四种氯端基 MXene 的 ¹³C 和 ³⁵Cl 固体谱。两种钛基样品呈可分辨的氯中心跃迁粉末线形，符合氯与三个表面钛配位的模型；铌基和锆基样品氯谱较宽。作者还用 ¹³C{³⁵Cl} 自旋回波双共振去相曲线检验结构模型。",
+      "meaning_cn": "³⁵Cl 粉末线形约束局部电场梯度，异核去相补充碳氯近邻信息。讨论表面无序时，应把四极展宽、构型分布和多自旋耦合分开评估；用单一去相速率直接换算距离可能掩盖结构分布。",
+      "publication_date": "2026-12-19",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c17891",
+      "doi": "10.1021/jacs.6c17891",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212689/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-04",
+      "report_date": "2026-12-20",
+      "item_no": 4,
+      "title_cn": "密歇根大学保留原磁体完成干式低温 EPR 改造",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "magnet",
+        "vt_system"
+      ],
+      "sample_systems": [
+        "EPR300",
+        "X 波段连续波",
+        "原有电磁体"
+      ],
+      "information_type": "news_feature",
+      "summary_cn": "国仪量子披露，密歇根大学化学系在保留原有磁体的条件下完成 X 波段连续波 EPR300 与干式低温系统的集成。厂商称该系于 12 月验收，并在现场交接中演示了从冷却系统操作到低温谱图采集的流程。",
+      "meaning_cn": "复用磁体的方案应分别核对场隙、样品区和低温组件的机械接口，检查闭循环运行时的场漂移、谱线及振动对照。公告未给出最低温度、振动谱或灵敏度测试数值，不能据此推定其他磁体上的配置性能。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "CIQTEK",
+      "url": "https://www.ciqtekglobal.com/new-capabilities-existing-magnet-ciqtek-s-epr-upgrade-at-the-university-of-michigan_n395",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-05",
+      "report_date": "2026-12-20",
+      "item_no": 5,
+      "title_cn": "¹⁷O NMR 区分含磷铝硅酸盐玻璃的氧连接",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "含磷铝硅酸盐玻璃",
+        "¹⁷O 氧位点"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Yeo 等用 ¹⁷O NMR 分析含磷铝硅酸盐玻璃的氧连接。随着磷进入玻璃网络，Na–O–P 物种出现、Na–O–Si 减少。谱学结果显示明显的 Al–O–P 和 Al–O–Si，未检出 P–O–Si；作者据此判断磷酸盐网络较硅酸盐网络更容易解聚。",
+      "meaning_cn": "相较于只观测阳离子位点，¹⁷O 谱可直接检查桥氧连接。跨组成比较前，宜核对氧谱重叠、标记和采集条件对峰强的影响，并将连接变化与同批玻璃的弹性模量和硬度结果分别比较。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c05499",
+      "doi": "10.1021/acs.inorgchem.6c05499",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210283/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-06",
+      "report_date": "2026-12-20",
+      "item_no": 6,
+      "title_cn": "实时双核 NMR 追踪长时程配体结合",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "人单酰甘油脂肪酶",
+        "变构配体 Z9182"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tyukhtenko 等用实时 ¹H 和 ¹⁹F NMR 同时跟踪人单酰甘油脂肪酶与变构配体结合时的蛋白和配体谱学变化。预印本将数分钟出现的初始复合物、约 50 小时的结合演变和持续数周的紧结合态串联，并比较了不同配体加样顺序下的构象轨迹。",
+      "meaning_cn": "分钟到数周的时间跨度要求采样安排覆盖初期和长期节点，并对照样品稳定性、频率漂移以及两个核种的响应。观测时长和拟合得到的动力学参数属于所测酶与配体组合，不宜直接外推到给药方案。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.17.773985",
+      "doi": "10.64898/2026.12.17.773985",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 机构频道",
+          "url": "https://connect.biorxiv.org/group/content/54?page=1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-07",
+      "report_date": "2026-12-20",
+      "item_no": 7,
+      "title_cn": "VirMolAnalyte 2.0 将 ¹³C 虚拟谱匹配拆到片段",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "instrument_component_ids": [
+        "software"
+      ],
+      "sample_systems": [
+        "虚拟¹³C谱库",
+        "橄榄来源代谢物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Hu 等在虚拟 ¹³C NMR 筛库中加入按碳位点估计贡献、提取并约束匹配高贡献片段、可选的跨候选片段组合。基准比较中，遮盖连通子结构比按位移容差或随机遮盖更有利于取回有化学意义的片段；作者以橄榄中新分离的代谢物作应用示范。",
+      "meaning_cn": "片段评分便于定位全分子谱匹配失败的位置，后续可据此检查 HSQC、HMBC 或质谱中能区分候选连接的信号。结果受虚拟位移误差与候选库覆盖影响，生成的片段组合须经过独立谱图复核。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c04455",
+      "doi": "10.1021/acs.analchem.6c04455",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211026/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-08",
+      "report_date": "2026-12-20",
+      "item_no": 8,
+      "title_cn": "¹H/¹³C 化学位移与 DP4+ 判别 Lotuslactone 相对构型",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Lotuslactone",
+        "构象集合"
+      ],
+      "information_type": "paper",
+      "summary_cn": "de Souza 等用已报道的 ¹H 和 ¹³C 化学位移，比较 Lotuslactone 的四个非对映构型候选。多种能量和屏蔽计算组合均把 3R,4S 候选列为首选；删除单个核的位移后排序保持，单构象分析却可能改变首选。绝对构型仍以已报道的 2′R 为前提。",
+      "meaning_cn": "判断 DP4+ 排名时，应同时检查构象覆盖、玻尔兹曼加权和位移指认的敏感性。非手性介质中，对映体化学位移相同；高统计分数可用于相对构型排序，不能把它解释为独立的绝对构型测量。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance in Chemistry",
+      "url": "https://doi.org/10.1002/mrc.70170",
+      "doi": "10.1002/mrc.70170",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209024/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-09",
+      "report_date": "2026-12-20",
+      "item_no": 9,
+      "title_cn": "NMR 与晶体结构约束牛瓦烯衍生物的动态限制",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "牛瓦烯二羧酸衍生物",
+        "分子内酰胺氢键"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sweningson 等比较含不同取代基的牛瓦烯二羧酸衍生物，发现具有两个仲酰胺的样品重排动态受到限制。作者把 NMR、红外与单晶衍射结合，将这一现象与形成八元环的分子内氢键联系起来，为取代基对位置异构化的影响提供实验依据。",
+      "meaning_cn": "判断谱峰数与线形变化时，需区分结构不等价、交换变慢和溶剂改变氢键等因素。若要把受限动态转化为速率或能垒，宜补做变温线形拟合，并比较可形成和不能形成该氢键的衍生物。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.7841982",
+      "doi": "10.1002/anie.7841982",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212403/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    },
+    {
+      "item_id": "SF-20261220-10",
+      "report_date": "2026-12-20",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "台式核磁共振波谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "12 月 16 日，加拿大国家研究委员会公布新台式核磁共振波谱仪合同授予结果。项目编号 26-58162，合同编号 1049378，授予 Petrano Supply Inc.，合同金额为 111,068 加元。",
+      "meaning_cn": "原招标于 10 月 29 日发布，11 月 24 日 14:00（北美东部标准时间）截止。授标公告所附采购说明要求在 2027 年 3 月 31 日前交付至渥太华；公告未披露最终成交设备的型号或核种配置。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "加拿大国家研究委员会｜台式 NMR 合同授予",
+      "url": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-541-75712659",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "report_file": "SpinFront_2026-12-20.html"
+    }
+  ]
+}

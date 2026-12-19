@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-19",
+  "scope_note": "截至 2026-12-19 06:03（北京时间），近24小时可按具体时刻确认的合格资讯不足5条，已启动增强搜索，回扫近7天。检查专业及综合期刊、文献库、预印本、厂商、会议和中外采购来源。对照全库及最近7期，登记排除18条已报道文献或期刊版本。本期共10条，含9条研究和方法资讯、1条采购汇总，均为近7天扩展。部分出版商及 Crossref 批量查询受限。采购专项登记12份候选，确认新增1份正式公告，汇总列于末条。中国政府采购网部分路线限访，吉林 EPR 中标、湖南 EPR 合同及浙江双机验收线索未取得可核验原文。",
+  "items": [
+    {
+      "item_id": "SF-20261219-01",
+      "report_date": "2026-12-19",
+      "item_no": 1,
+      "title_cn": "靶向 DNP 解析钙钛矿量子点表面配体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "dnp",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "CsPbBr₃量子点",
+        "磷酸乙醇胺",
+        "双自由基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kovalenko 等将受控数量的双自由基极化剂连接至 CsPbBr₃ 量子点表面配体，对稀疏表面位点做固体 DNP-NMR。预印本报告按相同测量时间折算的信噪比为比较条件的 55 倍，并用多维相关谱区分配体头基的晶格匹配结合、配体分布及尾链与表面的接触。",
+      "meaning_cn": "将极化剂放在界面附近，有利于采集体相信号占优时难以识别的表面相关峰。比较不同配体时应控制自由基负载量，并检查局部近邻信号与常规 DNP 条件下的相对强度；55 倍仅对应论文中的比较条件。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://www.researchsquare.com/article/rs-11859766/v1",
+      "doi": "10.21203/rs.3.rs-11859766/v1",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-02",
+      "report_date": "2026-12-19",
+      "item_no": 2,
+      "title_cn": "金刚石中性空位用于室温 ¹³C 超极化",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "金刚石中性空位",
+        "天然丰度¹³C"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Mindarava 等用 EPR 测得金刚石中性空位激发五重态的四阶零场分裂参数绝对值约为 16.2 kHz。预印本另用针对自旋 2 的极化转移序列，在 0.34 T 极化场下测得室温单晶金刚石 ¹³C 的 NMR 信号，相对热平衡参照增强约 6280 倍。",
+      "meaning_cn": "中性空位激发态的立方对称性抑制二阶零场分裂，测得的剩余四阶项可用于核对有取向分布时的激发带宽。6280 倍来自体相单晶和特定极化场；随机取向颗粒的实际表现仍需要独立检验。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27013",
+      "doi": "10.48550/arxiv.2612.27013",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-03",
+      "report_date": "2026-12-19",
+      "item_no": 3,
+      "title_cn": "¹H NMR 辅助区分含碳酞菁的互变异构体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "含碳酞菁",
+        "质子互变异构体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Takayama 等结合 ¹H NMR、单晶衍射和计算，对含碳酞菁的两种质子互变异构体作出归属：低极性弯曲形态有三个内环质子，平面形态有外围 meso-N–H。研究还比较了溶剂极性、氢键和酸碱添加剂对平衡及近红外吸收、荧光的影响。",
+      "meaning_cn": "该体系可用内环与外围质子信号追踪互变平衡，并与同一溶剂条件下的吸收和荧光数据对照。谱图归属需同时考虑化学交换和溶剂效应；单晶中可见的构型不能直接代表溶液中各形态的布居。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c20725",
+      "doi": "10.1021/jacs.6c20725",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207378/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-04",
+      "report_date": "2026-12-19",
+      "item_no": 4,
+      "title_cn": "EPR 检出难以分离的氨基卤代硼自由基",
+      "direction_ids": [
+        "epr",
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氨基卤代硼自由基",
+        "卡宾配体",
+        "低价硼物种"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sachs 等比较不同卡宾和卤素配位环境下的低价硼物种。大部分单电子还原产物可分离，其中一个溴代硼自由基仅由 EPR 以痕量检出。研究结合 NMR、EPR、晶体结构及计算，将顺磁自由基与不同配位构型的低价硼产物区分开。",
+      "meaning_cn": "对不能分离的硼自由基，可将 EPR 谱与同系列可分离化合物对照，关注可分辨的超精细结构以及杂质自由基的贡献。痕量信号可确认该物种出现，无法单独确定其产率或证明后续反应必经该物种。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c05574",
+      "doi": "10.1021/acs.inorgchem.6c05574",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203984/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-05",
+      "report_date": "2026-12-19",
+      "item_no": 5,
+      "title_cn": "位点选择性 ¹³C 标记减少芳香侧链 CEST 伪影",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "cest",
+        "cpmg",
+        "relaxation_dispersion"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "GB1",
+        "芳香侧链"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Dreydoppel 等分别建立芳香侧链的 ¹H 和 ¹³C CEST 实验，并比较蛋白质的同位素标记方案。两类 CEST 均需位点选择性 ¹³C 标记以避免强耦合伪影。GB1 折叠交换的两类 CEST 结果约为 96 和 97 s⁻¹，CPMG 参照为 94 s⁻¹。",
+      "meaning_cn": "芳香环近邻 ¹³C 的强耦合可使饱和转移曲线出现非交换凹陷。样品设计宜先检查位点标记，再以 CPMG 核查交换速率；在论文测试的弱饱和场下，¹H CEST 未要求额外位点氘代。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Journal of Biomolecular NMR",
+      "url": "https://doi.org/10.1007/s10858-026-00502-4",
+      "doi": "10.1007/s10858-026-00502-4",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190817/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-06",
+      "report_date": "2026-12-19",
+      "item_no": 6,
+      "title_cn": "EPR 约束钆基磁性离子液体的高阶自旋项",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Gd(III)",
+        "Dy(III)",
+        "磁性离子液体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Hilari 等比较钆基与镝基磁性离子液体的磁热响应。钆基体系在 1.8 K、0–7 T 条件下的磁熵变绝对值为 19.7 J·kg⁻¹·K⁻¹。EPR 分析指出其零场分裂较小而菱形项不可忽略，并将最高达 ΔMₛ = 5 的跃迁与高阶自旋哈密顿量项联系起来。",
+      "meaning_cn": "模拟这类高自旋谱时，仅保留二阶轴向零场分裂项可能遗漏有诊断价值的弱跃迁。宜联合测试场取向与频率验证跃迁归属，再与低温磁热数据对照；磁熵变数值对应给定温度和磁场变化范围。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry B",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c07032",
+      "doi": "10.1021/acs.jpcb.6c07032",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43187191/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-07",
+      "report_date": "2026-12-19",
+      "item_no": 7,
+      "title_cn": "固体 ³⁵Cl NMR 辨识掺镧氯化物中的局部跳迁",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "electrochemistry_energy"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "CsSn₀.₉La₀.₁Cl₃.₁",
+        "氯离子固体电解质"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Panja 等用 ³⁵Cl 固体 NMR 和迁移路径计算分析掺镧氯化物，观察到间隙氯离子的局部跳迁。衍射确认 CsSn₀.₉La₀.₁Cl₃.₁ 为立方相样品；独立电学测量给出的 60 °C 氯离子电导率为 1.11 × 10⁻⁴ S·cm⁻¹，活化能约 0.22 eV。",
+      "meaning_cn": "³⁵Cl NMR 对局部动态敏感，宏观电导还取决于迁移路径的连续性和晶界等因素。可将温度依赖的氯谱变化与同批样品的阻抗及相纯度比较；用局部跳迁速率直接估计体相电导需要额外模型与验证。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Advanced Materials",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75849",
+      "doi": "10.1002/adma.75849",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190360/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-08",
+      "report_date": "2026-12-19",
+      "item_no": 8,
+      "title_cn": "¹H–²⁷Al 相关谱辨认沸石酸位点近邻质子",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [
+        "catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "H-ZSM-5",
+        "部分配位骨架铝",
+        "沸石酸位点"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Li 等对比不同水合状态的 H-ZSM-5，以 ¹H 和 ²⁷Al 的同核、异核相关谱辨认部分配位骨架铝附近的两类质子，其中一类 Brønsted 酸性质子约在 4.0 ppm。吡啶定量红外另行确认该类铝位点的 Brønsted 与 Lewis 酸性可逆转换。",
+      "meaning_cn": "酸位点归属可联合比较相关峰、水合前后的谱形及吡啶吸附结果。约 4.0 ppm 的峰位单独不足以区分完全和部分配位骨架铝；当样品活化历史或残余水分不一致时，相关峰强度也不宜直接用于比较位点含量。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.7306390",
+      "doi": "10.1002/anie.7306390",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191433/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-09",
+      "report_date": "2026-12-19",
+      "item_no": 9,
+      "title_cn": "NMR 与定量 EPR 区分价态互变和自由基缔合",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "二茂铁",
+        "三芳基甲基",
+        "蒽撑桥"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Rehse 等结合 NMR、EPR 与穆斯堡尔谱，识别抗磁形式及与之平衡的双自由基价态互变体。对还原态做定量 EPR 自旋计数时，作者发现蒽撑桥连体比联苯撑桥连体更少发生伴随有机自由基信号损失的二聚。",
+      "meaning_cn": "价态互变和二聚都可能改变可检测自旋数，比较桥连体时宜控制还原程度、浓度及 EPR 积分条件，并用其他谱学结果约束价态归属。EPR 信号变弱本身不足以确定二聚结构或确定互变平衡位置。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.72018",
+      "doi": "10.1002/chem.72018",
+      "alternative_sources": [
+        {
+          "name": "PubMed 题录与摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193300/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    },
+    {
+      "item_id": "SF-20261219-10",
+      "report_date": "2026-12-19",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "1 GHz NMR 波谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "12 月 16 日，印度塔塔基础研究所海得拉巴校区发布 1 GHz 核磁共振波谱仪供货、安装和调试国际招标，编号 TIFR/PD/IC26-08/26-27/M/08。预计费用为 8.08 亿印度卢比（808,000,000 INR），投标截止为 2027 年 1 月 12 日 13:00（印度标准时间）。",
+      "meaning_cn": "附件要求标准口径 54 mm、四通道固液两用配置，包含最高转速至少 100 kHz 的固体三共振 MAS 探头，以及带 X、Y、Z 梯度和自动调谐匹配的 ¹H/¹³C/¹⁵N 液体低温探头；各探头射频通道的标准样品信噪比须在安装时验证。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "塔塔基础研究所海得拉巴校区｜1 GHz NMR 国际招标",
+      "url": "https://www.tifrh.res.in/webdata/documents/events/tenders/2027/jan/TIFR_PD_IC26-08_26-27_M_08.pdf",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "report_file": "SpinFront_2026-12-19.html"
+    }
+  ]
+}

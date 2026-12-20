@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-21",
+  "scope_note": "截至 2026-12-21 06:02（北京时间），近24小时可按具体时刻确认的合格资讯不足5条，已启动增强搜索并回扫近7天。覆盖专业和综合期刊、预印本、厂商、会议与中外采购。对照全库及最近7期，登记排除 32 条历史同 DOI 候选。本期共 10 条，均为近7天扩展。部分题录查询限流。采购专项登记 12 份候选，覆盖意向、需求调查、招采、变更、结果、终止及合同。本期未检索到新增已核实公告。中国政府采购网部分列表和正文访问受限；岩心核磁更正及过程所 EPR 延期未取得可核验原文。",
+  "items": [
+    {
+      "item_id": "SF-20261221-01",
+      "report_date": "2026-12-21",
+      "item_no": 1,
+      "title_cn": "长距离 DEER 与 SAXS 联合约束抗体片段构象",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "deer_peldor"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "NISTmAb Fab₂",
+        "Protein L"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Singh 等同时拟合长距离 DEER 和小角 X 射线散射数据，比较柔性连接 Fab₂ 在有无 Protein L 时的构象集合，并在模型细化中用两类数据交叉验证。实验约束的标记点平均距离为 11–13 nm，分布的均方根宽度约 2–3 nm；拟合得到伸展和紧凑构象。",
+      "meaning_cn": "DEER 提供标记点距离分布，SAXS 补充整体形状。长距离实验应检查偶极演化时间和背景扣除对分布尾部的影响，并用两类数据分别检验模型；平均距离不能直接指定某个单一构象。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Protein Science",
+      "url": "https://doi.org/10.1002/pro.70893",
+      "doi": "10.1002/pro.70893",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://api.crossref.org/works/10.1002/pro.70893"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-02",
+      "report_date": "2026-12-21",
+      "item_no": 2,
+      "title_cn": "溶液、细胞内与细胞表面 NMR 的配体结合读出",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "蛋白质与配体结合",
+        "胞内与细胞表面体系"
+      ],
+      "information_type": "review",
+      "summary_cn": "Li 等在观点文章中比较纯化蛋白溶液、活细胞内及完整细胞表面三类 NMR 测量环境。文章讨论蛋白位移扰动、配体观察和竞争测量在结合位点与靶标占据分析中的用途，并说明细胞相关测量受样品条件、谱图灵敏度和通量限制。",
+      "meaning_cn": "溶液体系可先建立可复测的游离态与结合态参照，再用细胞测量检验目标环境中的结合。细胞内信号衰减还可能来自非特异相互作用、拥挤或样品状态变化；应结合空白细胞、竞争配体和活性对照区分解释。",
+      "publication_date": "2026-12-19",
+      "time_scope": "7d_extension",
+      "source": "npj Drug Discovery",
+      "url": "https://www.nature.com/articles/s44386-026-00104-y",
+      "doi": "10.1038/s44386-026-00104-y",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-03",
+      "report_date": "2026-12-21",
+      "item_no": 3,
+      "title_cn": "SpectJEPA 以模拟谱复核分子结构检索",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "¹H",
+        "¹³C",
+        "HSQC",
+        "红外与串联质谱"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Qiao 等在预印本中提出 SpectJEPA，将分子结构和多种谱图映射到同一表示空间。训练数据包括 ¹H、¹³C 和二维 HSQC 谱；模型既能由谱图检索候选，也能由候选预测谱图。作者报告，加入正向谱图复核后，基准中利用单谱检索时剩余的异构体错误减少近一半。",
+      "meaning_cn": "这种流程可把查库结果转成可以逐峰核对的候选。实际应用中应分别跟踪化学位移误差、HSQC 相关峰完整性和候选库外样品的失败率；多模态基准的整体加速不能等同于核磁位移的单项精度。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.09.772517",
+      "doi": "10.64898/2026.12.09.772517",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.09.772517"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-04",
+      "report_date": "2026-12-21",
+      "item_no": 4,
+      "title_cn": "EPR 与磁化率约束有机双自由基的弱交换",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "炔桥有机双自由基",
+        "开壳层单重态"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Westhofen 等结合 EPR、磁化率和计算比较三种炔桥有机双自由基。论文按所用符号约定给出约 −1、−0.4 和 −0.05 kcal/mol 的单重态与三重态能隙，计算结果与开壳层单重态归属一致。最小能隙接近简并，需结合两类磁性数据判断。",
+      "meaning_cn": "顺磁信号本身不足以指定基态。将 EPR 与温度依赖磁化率联用时，应注明交换哈密顿量的表达式与符号、对照样品和拟合温区，并区分交换参数与报告的单重态和三重态能量差。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.72015",
+      "doi": "10.1002/chem.72015",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193319/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-05",
+      "report_date": "2026-12-21",
+      "item_no": 5,
+      "title_cn": "长程 HSQMBC 补充四至六键异核结构约束",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "天然产物",
+        "长程异核耦合"
+      ],
+      "information_type": "review",
+      "summary_cn": "Agee 等回顾长程 HSQMBC 在天然产物结构归属中的应用，整理了常规 HMBC 难以覆盖的四至六键 ¹H–¹³C 相关及四键 ¹H–¹⁵N 相关。作者讨论在脉冲序列末端重聚焦反相磁化的作用：采集时可采用异核宽带去耦。",
+      "meaning_cn": "常规 HMBC 短程相关不足时，可用 LR-HSQMBC 补测弱异核耦合，并结合短程约束核对候选结构。单个长程交叉峰不足以确定唯一键数；没有观察到的相关也不能单独排除连接。",
+      "publication_date": "2026-12-14",
+      "time_scope": "7d_extension",
+      "source": "Journal of Natural Products",
+      "url": "https://doi.org/10.1021/acs.jnatprod.6c00829",
+      "doi": "10.1021/acs.jnatprod.6c00829",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184684/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-06",
+      "report_date": "2026-12-21",
+      "item_no": 6,
+      "title_cn": "粗提物 ¹H NMR 复核相近异构体的质谱指认",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "quality_control"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "查获植物基质",
+        "JWH 类合成大麻素"
+      ],
+      "information_type": "paper",
+      "summary_cn": "de Queiroz 等比较查获植物材料粗提物的 ¹H NMR 与气相色谱质谱库匹配。核磁数据揭示若干相近结构或位置异构体的初始指认偏差，并给出定量结果：两份样品中已指认组分的总含量为 1.79%–2.36%，以质量计。",
+      "meaning_cn": "对谱库中碎片相似的候选，可用 ¹H 谱的位移、积分与耦合信息检查结构指认。复杂基质下应先核对目标峰重叠和定量积分误差，再作含量解释；低浓度候选还需独立确认可测范围。",
+      "publication_date": "2026-12-15",
+      "time_scope": "7d_extension",
+      "source": "Journal of Forensic Sciences",
+      "url": "https://doi.org/10.1111/1556-4029.70548",
+      "doi": "10.1111/1556-4029.70548",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193834/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-07",
+      "report_date": "2026-12-21",
+      "item_no": 7,
+      "title_cn": "EPR 和捕获实验辨认压电催化中的活性物种",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "ZnSnO₃/Bi₂Fe₄O₉",
+        "罗丹明 B"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tu 等比较 ZnSnO₃/Bi₂Fe₄O₉ 复合材料及其单组分在机械振动下的催化响应。EPR 与活性物种捕获实验合并分析，指向超氧自由基和空穴参与；研究另用光电子谱约束能级关系，将活性物种结果用于解释染料降解现象。",
+      "meaning_cn": "活性物种归属需要将复合物与单组分、无振动和空白体系分别比较。EPR 捕获信号对可检测自由基敏感，空穴贡献依赖互补实验；两类结果均不足以单独确定界面载流子的迁移方向。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "Langmuir",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c05962",
+      "doi": "10.1021/acs.langmuir.6c05962",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198039/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-08",
+      "report_date": "2026-12-21",
+      "item_no": 8,
+      "title_cn": "多体液 ¹H NMR 代谢谱区分探索性关联与统计证据",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "metabolomics"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "全血",
+        "尿液",
+        "脑脊液"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chiu 等比较脊髓性肌萎缩受试者与匹配对照的全血、尿液 ¹H NMR 代谢谱，并分析患者脑脊液。探索模型给出 24 个候选代谢物，包括谷胱甘肽相关化合物；脑脊液中的疼痛相关性在置换检验和多重比较校正后未达显著。",
+      "meaning_cn": "多种体液可提供不同观察维度，但基质、尿液稀释程度和谱峰匹配规则应分开处理。候选代谢物须以独立样本及预设统计方法验证；目前的数据不能作为疾病相关疼痛的诊断指标。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Pain",
+      "url": "https://doi.org/10.1016/j.jpain.2026.107029",
+      "doi": "10.1016/j.jpain.2026.107029",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211753/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-09",
+      "report_date": "2026-12-21",
+      "item_no": 9,
+      "title_cn": "NMR 与高分辨质谱辨认美拉德反应着色前体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "甲基乙二醛",
+        "氨基酸模型体系",
+        "吡咯和吡啶"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Rüger 等比较甲基乙二醛与不同氨基酸的模型反应，以高分辨质谱和 NMR 确认三个主要吡啶或吡咯型着色前体。各体系高分子产物收率接近，为 2.6%–2.7%；这些产物对颜色的贡献则随氨基酸变化，丙氨酸体系约为 44%，脯氨酸体系约为 2%。",
+      "meaning_cn": "对来源不同的着色组分，可先用质谱缩小组成范围，再依据核磁相关与位移判断环系和取代位置。高分子产物的颜色贡献与其质量收率应分开测定；二元模型体系也不能直接代表复杂食品中的反应比例。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Journal of Agricultural and Food Chemistry",
+      "url": "https://doi.org/10.1021/acs.jafc.6c15253",
+      "doi": "10.1021/acs.jafc.6c15253",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206383/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    },
+    {
+      "item_id": "SF-20261221-10",
+      "report_date": "2026-12-21",
+      "item_no": 10,
+      "title_cn": "¹⁹F EXSY 与 CPMG 比较小分子构象交换",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "cpmg",
+        "relaxation_dispersion",
+        "std_nmr"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟代小分子",
+        "牛血清白蛋白"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sheetal 等用变温 ¹⁹F NMR、二维 EXSY、线形分析与 CPMG 弛豫色散比较氟代小分子的两态构象交换。加入牛血清白蛋白后，模型给出的分子内交换减慢；改变蛋白与配体比例时，表观交换还包含结合与解离过程。",
+      "meaning_cn": "有近邻峰重叠或速率跨交换区间时，可用不同温度下的线形与 EXSY、CPMG 交叉核对；蛋白存在时宜分开建模分子内旋转和分子间结合，避免把单一拟合速率解释为构象转化。",
+      "publication_date": "2026-12-14",
+      "time_scope": "7d_extension",
+      "source": "Physical Chemistry Chemical Physics",
+      "url": "https://doi.org/10.1039/d6cp01830k",
+      "doi": "10.1039/d6cp01830k",
+      "alternative_sources": [
+        {
+          "name": "作者与日期核验题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43183232/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "report_file": "SpinFront_2026-12-21.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "采购专项登记 12 份候选，覆盖意向、需求调查、招采、变更、结果、终止及合同。本期未检索到新增已核实公告。中国政府采购网部分列表和正文访问受限；岩心核磁更正及过程所 EPR 延期未取得可核验原文。",
+    "checked_at": "2026-12-21T06:02:07+08:00",
+    "registered_candidates": 12
+  }
+}

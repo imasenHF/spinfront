@@ -387,6 +387,10 @@
         "in_vivo_mrs": "活体单体素训练与 GABA 编辑谱验证",
         "spectral_processing": "谱重建、合成谱和谱形评估",
         "paper": "按来源的实际出版或公告性质归类"
+      },
+      "preprint_dedup": {
+        "url": "https://arxiv.org/abs/2603.00736",
+        "status": "same work; no archival match for earlier preprint by DOI, URL or title; only the current journal version is included"
       }
     },
     {
@@ -1348,7 +1352,7 @@
   },
   "validation": {
     "local": "pass",
-    "public_verification": "pending",
+    "public_verification": "pass: dated issue, home, canonical JSON, archive and search index all returned HTTP 200; exact 10 ordered entries, dates, source links and procurement last",
     "canonical_data": "pass: 124 issues / 1115 items, epigraph mapping",
     "build": "pass",
     "search": "pass: date, DOI, facets, legacy and combined directions",
@@ -1357,7 +1361,20 @@
     "html_json_parity": "pass: 10 ordered stories, exact summary/technical commentary/date/source text and links, procurement at end, home and both indices match"
   },
   "deployment": {
-    "status": "pending_push"
+    "status": "published",
+    "content_commit": "92381347922e2c0e21e8b3c33504ad1990ce6e26",
+    "build": "success",
+    "pages_deploy": "success",
+    "public_verification": "pass",
+    "actions_run": 50912094645,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/50912094645",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-22/",
+    "archive_totals": {
+      "issues": 124,
+      "items": 1115
+    },
+    "build_job_id": 157159110399,
+    "deploy_job_id": 157159306410
   },
   "final_review_status": "approved"
 }

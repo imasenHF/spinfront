@@ -1590,10 +1590,23 @@
     "procurement": "pass: 7 tests",
     "build_tests": "pass: 1 test",
     "html_json_parity": "pass: exact content/order/dates/links, tender last, home and indices",
-    "public_verification": "pending"
+    "public_verification": "pass: live issue, home, report JSON, archive index and search index all HTTP 200 and matched 10 ordered items, date, source links, full summary and technical commentary and tender last."
   },
   "deployment": {
-    "status": "pending_push"
+    "status": "published",
+    "content_commit": "5e614cb3875dd723cf68309dddbccc6c437c74f1",
+    "actions_run": 51183590480,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/51183590480",
+    "build": "success",
+    "build_job_id": 158084136580,
+    "pages_deploy": "success",
+    "deploy_job_id": 158084329811,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-23/",
+    "archive_totals": {
+      "issues": 125,
+      "items": 1125
+    }
   },
   "final_review_status": "approved"
 }

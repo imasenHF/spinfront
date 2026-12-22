@@ -1,0 +1,438 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-23",
+  "scope_note": "截至 2026-12-23 06:04（北京时间），近24小时内能按具体时刻核验的合格资讯不足5条，已启动增强搜索并回扫近7天。本期共10条，均按近7天扩展编排；按 DOI、规范链接、标题和采购阶段与全库及最近7期查重，登记排除34条历史同 DOI 记录。采购专项登记15份，核实1份、排除14份，已核实公告列在末条。中国政府采购网部分页面及个别题录服务受限；吉林大学 EPR 更正、NMR 废标和成都生物研究所探头废标未取到原件，未计入。",
+  "items": [
+    {
+      "item_id": "SF-20261223-01",
+      "report_date": "2026-12-23",
+      "item_no": 1,
+      "title_cn": "多核 NMR 区分牙膏模型中的锡价态与配位",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr",
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "mas",
+        "dnp"
+      ],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟化亚锡",
+        "焦磷酸盐",
+        "锡酸钠模型"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Bequette 等用 ³¹P 溶液谱积分跟踪氟化亚锡与焦磷酸盐模型中 Sn²⁺ 和 Sn⁴⁺ 的比例；在冻结体系中，DNP 增强的 ¹¹⁷Sn{³¹P} REDOR 与 ¹¹⁹Sn{¹⁷O} J 分辨实验确认锡与焦磷酸盐结合，并显示部分锡在配体存在时仍与水配位。",
+      "meaning_cn": "配方对比可先用 ³¹P 积分筛查锡价态变化，再用锡—磷、锡—氧的双共振区分配位环境。论文的 140 Hz 是 ¹⁷O 富集锡酸钠模型中测得的一键耦合值，不能直接当作所有牙膏配方的判据。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Molecular Pharmaceutics",
+      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01163",
+      "doi": "10.1021/acs.molpharmaceut.6c01163",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43222441&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-02",
+      "report_date": "2026-12-23",
+      "item_no": 2,
+      "title_cn": "syncDIPSHIFT 用偶极相互作用测位点取向",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "syncDIPSHIFT",
+        "取向矩",
+        "拉伸聚碳酸酯"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Hempel 等在预印本中提出 syncDIPSHIFT，以局部自旋对的偶极相互作用估计固体样品的位点取向矩，并用拉伸聚碳酸酯演示。相较依赖化学位移各向异性的 syncMAS，该方法可用更高转速，也能探测化学位移各向异性较小的脂肪族碳。",
+      "meaning_cn": "取向测量可利用偶极张量提供的方向信息，并通过较高 MAS 转速改善直接维分辨率。解释不同碳位点时仍需指定相关自旋对与几何模型；取向矩描述的是分布的统计特征，不能唯一还原任意取向分布。",
+      "publication_date": "2026-12-16",
+      "time_scope": "7d_extension",
+      "source": "Magnetic Resonance Discussions",
+      "url": "https://mr.copernicus.org/preprints/mr-2026-16/",
+      "doi": "10.5194/mr-2026-16",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-03",
+      "report_date": "2026-12-23",
+      "item_no": 3,
+      "title_cn": "固体 NMR 分辨多孔聚合物中两类吸附 CO₂",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "relaxometry"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟化聚芳醚",
+        "三蝶烯",
+        "CO₂"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Della Latta 等用多核固体 NMR、静态 ¹³C 线形分析和 ¹H／¹⁹F 场循环弛豫，比较氟化聚芳醚膜在抽空和 1 bar CO₂ 吸附时的动态。吸附后，三蝶烯、叔丁基和含氟联苯的局部运动加快；较慢运动变化不大，CO₂ 至少有两类迁移性和受限程度不同的组分。",
+      "meaning_cn": "静态 ¹³C 线形与场循环弛豫覆盖不同运动时间尺度，可区分吸附分子的局部受限与聚合物链段活动。实验在 1 bar 比较两种状态；要把两类信号分别关联到孔径或实际渗透速率，还需独立测量。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Macromolecules",
+      "url": "https://doi.org/10.1021/acs.macromol.6c01775",
+      "doi": "10.1021/acs.macromol.6c01775",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.macromol.6c01775"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-04",
+      "report_date": "2026-12-23",
+      "item_no": 4,
+      "title_cn": "低场 J 谱压低水的零频峰，定量醇类",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "cpmg",
+        "qnmr",
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "水中乙醇",
+        "水中异丙醇",
+        "FB-JREF-CPMG"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Marcolan 等在预印本中比较低场非均匀磁场下的两种 J 谱定量方法。将标准 CPMG 与全带宽 J 重聚焦 CPMG 的回波谱相减，可压低未耦合质子在 0 Hz 的强峰；差谱积分随水中乙醇或异丙醇浓度线性变化，重复性整体优于事后去除中心峰。",
+      "meaning_cn": "对水峰较强的低场体系，配对采集后相减可以保留目标 J 耦合信号。两次测量应保持回波间隔、样品状态和增益一致；研究验证对象是乙醇与异丙醇水溶液，换用复杂混合物时需重新检查谱峰重叠和标定。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15014732/v1",
+      "doi": "10.26434/chemrxiv.15014732/v1",
+      "alternative_sources": [
+        {
+          "name": "Crossref 题录",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15014732/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-05",
+      "report_date": "2026-12-23",
+      "item_no": 5,
+      "title_cn": "EPR 追踪铂配位富勒烯自由基在溶液中持续三个月",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Pt–Li⁺@C₆₀•⁻",
+        "内嵌富勒烯"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Fukushi 等通过在 C₆₀ 内封装锂离子并在外部配位铂片段，获得两种含电荷分离富勒烯自由基的配合物。作者以 EPR 联合光谱和计算表征顺磁物种；室温、惰性条件下，溶液中的自由基信号仍可在三个月以上检出。",
+      "meaning_cn": "这项结果给出了在规定储存条件下用 EPR 追踪分子自旋稳定性的实例。比较不同配合物时，宜固定溶剂、浓度、氧暴露和测量条件并记录信号积分；惰性条件下持续可测不等于空气中稳定，也不能直接说明自旋相干时间。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.72011",
+      "doi": "10.1002/chem.72011",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1002/chem.72011"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-06",
+      "report_date": "2026-12-23",
+      "item_no": 6,
+      "title_cn": "原位光照 EPR 追踪金属有机框架的配体自由基",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "photocatalysis",
+        "materials"
+      ],
+      "instrument_component_ids": [
+        "illumination"
+      ],
+      "sample_systems": [
+        "三苯胺自由基阳离子",
+        "Cd-MOF",
+        "Zn-MOF"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tang 等比较以镉或锌为节点的三苯胺衍生物金属有机框架。照光时的原位 EPR 和 X 射线光电子能谱共同支持形成配体中心的三苯胺自由基阳离子；光物理与电化学测量显示，镉框架的光生电荷分离更有利。",
+      "meaning_cn": "比较两种金属节点时，可在相同照光和测谱条件下对照暗态与光态，检验顺磁物种出现是否与催化响应同步。EPR 支持配体自由基的参与，单独用信号强度不能量化电荷分离效率，也不能证明完整催化循环。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.6c22055",
+      "doi": "10.1021/acsami.6c22055",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acsami.6c22055"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-07",
+      "report_date": "2026-12-23",
+      "item_no": 7,
+      "title_cn": "CASPER 与二维 NMR 交叉验证肝素前体五糖",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "肝素前体五糖",
+        "CASPER",
+        "糖苷键"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pongener 等以 CASPER 预测不同候选五糖的化学位移，并将预测值与合成样品的实测 NMR 数据比较。目标序列在候选中排名第一，HMBC 跨键相关和 NOESY 空间相关进一步确认了交替 β-(1→4)／α-(1→4) 键连的线性序列。",
+      "meaning_cn": "对重复糖单元易出现谱峰重叠的样品，可先用计算位移缩小候选，再以跨糖苷键和空间相关峰验证关键连接。排名依赖候选集合和峰归属，不能替代对异构体诊断峰的逐一核对。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1021/acs.joc.6c02348",
+      "doi": "10.1021/acs.joc.6c02348",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.joc.6c02348"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-08",
+      "report_date": "2026-12-23",
+      "item_no": 8,
+      "title_cn": "¹H qNMR 与 HPLC 比较三种胡芦巴的葫芦巴碱含量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "food_agriculture"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "葫芦巴碱",
+        "胡芦巴水提组分",
+        "4,4′-二氟二苯甲酮"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Dogan 等以 4,4′-二氟二苯甲酮为内标，积分 9.21 ppm 的 H-2 单峰，用 64 次扫描与 60 s 弛豫延迟测定三种胡芦巴水提组分的葫芦巴碱。qNMR 与 HPLC-DAD 给出相同排序，但 HPLC 的测值均偏高，其中一种的差异显著。",
+      "meaning_cn": "该 H-2 单峰适合本组水提样品，换基质前仍应检查定量峰和内标峰是否重叠，并按目标物和内标的弛豫时间验证延迟。跨方法出现系统偏差时，需要分别核查色谱共洗脱和核磁内标干扰。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "International Journal of Molecular Sciences",
+      "url": "https://www.mdpi.com/1422-0067/27/24/11613",
+      "doi": "10.3390/ijms272411613",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://researchonline.ljmu.ac.uk/id/eprint/30069/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-09",
+      "report_date": "2026-12-23",
+      "item_no": 9,
+      "title_cn": "EPR 为铜催化 N–S 偶联中的氮烯自由基提供证据",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "catalysis",
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "铜配合物",
+        "氮烯自由基",
+        "N–S 偶联"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chakraborty 等研究铜配合物催化的氮–硫偶联，以 EPR、质谱和计算共同检验氮烯自由基中间体。作者将该物种的形成归因于单电子转移，并提出与金属或配体中心的反铁磁相互作用有助于稳定该中间体。",
+      "meaning_cn": "铜配合物及反应中间体都可能有顺磁贡献。可比较催化剂本底与反应各阶段的 EPR 信号，再以质谱和计算约束候选物种。该归属依赖多种证据；一张反应后 EPR 谱不足以确定自旋耦合与反应顺序。",
+      "publication_date": "2026-12-20",
+      "time_scope": "7d_extension",
+      "source": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.79349",
+      "doi": "10.1002/advs.79349",
+      "alternative_sources": [
+        {
+          "name": "作者、日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1002/advs.79349"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-23.html"
+    },
+    {
+      "item_id": "SF-20261223-10",
+      "report_date": "2026-12-23",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [
+        "probe",
+        "autosampler"
+      ],
+      "sample_systems": [
+        "CASIM",
+        "600 MHz NMR"
+      ],
+      "information_type": "tender",
+      "summary_cn": "波兰科学院有机化学研究所于 2026-12-22 发布公开招标（项目 ZP-2401-5/26，欧盟公告 892778-2026），为 CASIM 中心采购 ¹H 共振频率 600 MHz 的全新 NMR 波谱仪 1 台，含送货、安装、调试及使用和维护培训；投标截止为 2027-01-28 11:00（波兰时间，UTC+1；北京时间 18:00）。",
+      "meaning_cn": "公告将不少于 24 位列为自动进样容量下限；达到 100 位且满足配套条件可获加分。可在双通道控制台上完成三共振实验的第二支 600 MHz 液体探头也是加分项。此配置属于评标条款，尚无中标结果。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "波兰科学院有机化学研究所｜CASIM 600 MHz NMR 招标",
+      "url": "https://bip.icho.edu.pl/przetarg/p-zakup-spektrometru-magnetycznego-rezonansu-jadrowego-nmr-600-mhz-wsparcie-centrum-casim",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "publication_status": "unknown",
+      "report_file": "SpinFront_2026-12-23.html"
+    }
+  ]
+}

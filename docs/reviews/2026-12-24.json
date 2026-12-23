@@ -356,7 +356,8 @@
         "computation_nmr": "用谱模拟核对结构候选或用计算化学位移检验模型",
         "structural_biology": "以人体内源蛋白局部及整体构象为问题",
         "paper": "原始研究论文或论文预印本"
-      }
+      },
+      "publisher_confirmation": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1015012&type=printable"
     },
     {
       "item_id": "SF-20261224-06",
@@ -435,6 +436,11 @@
         "food_agriculture": "功能食品原料黄精作为样品",
         "natural_products": "植物根茎中天然低聚糖的结构",
         "paper": "原始研究论文或论文预印本"
+      },
+      "preprint_dedup": {
+        "doi": "10.2139/ssrn.6880780",
+        "url": "https://ssrn.com/abstract=6880780",
+        "result": "同一工作的2026-06-04预印本，未在历史日报正文或公开索引找到；只收录当期正式期刊版本。"
       }
     },
     {
@@ -1164,7 +1170,9 @@
           "",
           ""
         ],
-        "reason": "聚合站以同一项目号给出两处转载，只登记一次。校方动态列表与页面调用的公开查询实测未返回公告记录，云采购公开意向接口 HTTP 204，CCGP 遇限流或 403。与 12-22 废标是不同阶段，未取得此次二次招标正式原件，不纳入。"
+        "reason": "聚合站以同一项目号给出两处转载，只登记一次。校方动态列表与页面调用的公开查询实测未返回公告记录，云采购公开意向接口 HTTP 204，CCGP 遇限流或 403。与 12-22 废标是不同阶段，未取得此次二次招标正式原件，不纳入。",
+        "earlier_stage_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261125_27750203.htm",
+        "earlier_stage_archive_item_id": "SF-20261126-10"
       },
       {
         "buyer": "浙江理工大学",
@@ -1258,7 +1266,9 @@
           "https://cgglzx.jlu.edu.cn/sfw_cms/e?page=cms.psms.gglist&typeDetail=GG&cid=50671"
         ],
         "decision": "excluded",
-        "dedup_status": "seen_in_review_only"
+        "dedup_status": "seen_in_review_only",
+        "earlier_stage_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261125_27750203.htm",
+        "earlier_stage_archive_item_id": "SF-20261126-10"
       },
       {
         "buyer": "中国科学院成都生物研究所",
@@ -1403,10 +1413,23 @@
     "procurement": "pass: 7 tests",
     "build_tests": "pass: 1 test",
     "html_json_parity": "pass: exact item count, order, title, abstract, technical commentary, date, original sources and DOI; scope-only procurement display; home and two indices",
-    "public_verification": "pending"
+    "public_verification": "pass: issue, home, report JSON, archive index and search index HTTP 200 and verified exact 10 ordered items, dates, source links, summaries, technical commentary, and procurement result in scope only."
   },
   "deployment": {
-    "status": "pending_deploy_after_submission"
+    "status": "published",
+    "content_commit": "9ac23e699052b5d3ffd0aa4fefca88be218aa7c5",
+    "actions_run": 51450237920,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/51450237920",
+    "build": "success",
+    "build_job_id": 158989564510,
+    "pages_deploy": "success",
+    "deploy_job_id": 158989733644,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-24/",
+    "archive_totals": {
+      "issues": 126,
+      "items": 1135
+    }
   },
   "final_review_status": "approved"
 }

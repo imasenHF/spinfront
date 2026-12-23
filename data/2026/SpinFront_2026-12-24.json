@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-24",
+  "scope_note": "截至 2026-12-24 06:01（北京时间），近24小时内能按具体时刻核验的合格资讯不足5条，已启动增强搜索，覆盖专业期刊、预印本与机构、仪器与软件、会议培训及采购，并回扫近7天。与全库及最近7期查重，登记排除 31 条历史同 DOI 记录。本期共10条，均为近7天扩展。部分期刊和题录接口受限，已用可取得的出版商记录或题录核实入选内容。本期未检索到新增已核实公告。专项检查境内外 NMR/EPR 的意向、需求调查、市场调研、招标、变更、成交、终止和合同，登记 11 份候选，核实新增 0 份、排除 11 份。吉林大学 NMR 二次招标和浙江理工大学 EPR 终止只取得转载线索；校方或政府平台的动态列表、只读接口未能提供可核对的原件。",
+  "items": [
+    {
+      "item_id": "SF-20261224-01",
+      "report_date": "2026-12-24",
+      "item_no": 1,
+      "title_cn": "¹⁹F 定量 NMR 追踪流域含氟化合物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "environment"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "三氟乙酸",
+        "地表水",
+        "市政饮用水",
+        "农业径流"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wong 等用定量 ¹⁹F NMR 比较加拿大圭尔夫地区的地表水、市政饮用水和农业径流。所有样品均检出三氟乙酸，定量结果为 2.63–1520 ng/L。沿地表水下游方向，可辨别的非三氟乙酸含氟共振增多，与沿线存在城市、工业、污水和径流输入同时出现。",
+      "meaning_cn": "在同一批样品上把 ¹⁹F 谱中的目标物积分与非目标峰记录分开，可同时比较浓度和谱型；非目标共振不能直接当作已鉴定的 PFAS，也不能单凭下游趋势确认污染源。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Environmental Science: Processes & Impacts",
+      "url": "https://doi.org/10.1039/d6em00769d",
+      "doi": "10.1039/d6em00769d",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43226143&resultType=core&format=json"
+        },
+        {
+          "name": "Crossref 出版商登记",
+          "url": "https://api.crossref.org/works/10.1039/d6em00769d"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-02",
+      "report_date": "2026-12-24",
+      "item_no": 2,
+      "title_cn": "用黏度归一化从四极核弛豫中辨别离子水合",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "relaxometry"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氯化镁水溶液",
+        "氯化钙水溶液",
+        "四极核"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wong 等在浓盐水溶液中测量 ²⁵Mg、⁴³Ca、³⁵Cl 和 ¹⁷O 的纵向弛豫速率 R₁，再除以溶液黏度 η。原始 R₁ 随浓度升高，R₁/η 则显示出与镁、钙和氯离子缔合阶段一致的变化，并可比较不同阴离子对镁离子水合层的影响。",
+      "meaning_cn": "做浓度系列时，可在同一温度分别记录 R₁ 和体相黏度，并列比较原始曲线和归一化曲线。此比值适合筛查局部环境变化，不能单独换算出离子对比例或配位距离。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "Chemical Science",
+      "url": "https://doi.org/10.1039/d6sc07967a",
+      "doi": "10.1039/d6sc07967a",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43230015&resultType=core&format=json"
+        },
+        {
+          "name": "Crossref 出版商登记",
+          "url": "https://api.crossref.org/works/10.1039/d6sc07967a"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-03",
+      "report_date": "2026-12-24",
+      "item_no": 3,
+      "title_cn": "用正向谱模拟复核 NMR 结构推断候选",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "小分子",
+        "分子式",
+        "实测一维氢谱和碳谱"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tavassol 等从分子式和实测一维 ¹H、¹³C NMR 谱生成候选结构，再正向模拟谱学数据逐一核对，并用模拟的二维相关辅助排查。在专门挑选的 20 个较难测试化合物中，首位候选有 19 个与参考结构完全匹配，前三位覆盖全部 20 个。",
+      "meaning_cn": "可在自动解析中保留候选结构、峰位残差和约束依据，便于复核近似异构体。二维相关来自模拟；遇到候选难分的样品，应再采集实测二维谱。小样本预印本结果不代表常规样品的准确率。",
+      "publication_date": "2026-12-17",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28288",
+      "doi": "10.48550/arxiv.2612.28288",
+      "alternative_sources": [
+        {
+          "name": "Google Research 对同一预印本的解读",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-04",
+      "report_date": "2026-12-24",
+      "item_no": 4,
+      "title_cn": "用降秩回归评估谱学数据之间的信息重叠",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "铝硅体系",
+        "多方法谱学矩阵",
+        "校准样本"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sedenkova 等用因子分析估计光谱矩阵的有效维数，再用降秩回归拟合成对的谱学数据。在包含固体核磁的示例中，他们从 ²⁷Al MAS 谱预测 ²⁹Si MAS 谱，比较两种测量在同一校准系列中的信息重叠，并把该分析用于另外两组谱学数据。",
+      "meaning_cn": "配置多谱种表征时，可用留出的实测样品比较重建偏差，再决定哪些实验需要优先实测。模型反映校准系列中的相关性；化学组成或制样条件明显改变时，需要重新验证。",
+      "publication_date": "2026-12-19",
+      "time_scope": "7d_extension",
+      "source": "JACS Au",
+      "url": "https://doi.org/10.1021/jacsau.6c01628",
+      "doi": "10.1021/jacsau.6c01628",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-05",
+      "report_date": "2026-12-24",
+      "item_no": 5,
+      "title_cn": "用化学位移与溶液实验检验 p53 无序域预测",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "人 p53 第一转录激活结构域",
+        "无序蛋白构象集合"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Bakker 等针对 p53 第一转录激活结构域，比较六种生成模型与分子动力学参考集合，并用实验 NMR 化学位移及小角 X 射线散射、圆二色谱和荧光能量转移数据检验。比较结果随构建体长度、原子核和所选指标而变，没有单一模型与全部实验观测一致。",
+      "meaning_cn": "筛选无序蛋白构象集合时，可以分别用逐残基化学位移检验局部构象、用散射或能量转移检验整体尺寸。只拟合某一类观测可能保留错误的局部分布。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "PLOS Computational Biology",
+      "url": "https://doi.org/10.1371/journal.pcbi.1015012",
+      "doi": "10.1371/journal.pcbi.1015012",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43222417&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-06",
+      "report_date": "2026-12-24",
+      "item_no": 6,
+      "title_cn": "用分段 HSQC 追踪玉米秸秆预处理中的木质素键型",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "process_analysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "玉米秸秆",
+        "溶出木质素",
+        "残余木质素"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ma 等比较玉米秸秆亚硫酸钾流通预处理与批式处理，并用二维异核单量子相关谱（HSQC）追踪残余和溶出木质素中的 β-O-4、β-β 和 β-5 键型。相对峰强随处理时间变化，溶出部分仍保留相当多的 β-O-4 结构；流通处理后段馏分的表观分子量较高。",
+      "meaning_cn": "分时收集流出液并对残余固体取样，可区分键型何时转入溶液。比较峰面积时应统一制样和采集条件，普通 HSQC 峰强适合比较相对变化，不宜直接当作绝对键数。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Bioresource Technology",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136528",
+      "doi": "10.1016/j.biortech.2026.136528",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43223429&resultType=core&format=json"
+        },
+        {
+          "name": "Crossref 出版商登记",
+          "url": "https://api.crossref.org/works/10.1016/j.biortech.2026.136528"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-07",
+      "report_date": "2026-12-24",
+      "item_no": 7,
+      "title_cn": "三维色谱分离后以二维 NMR 区分黄精低聚果糖",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "food_agriculture",
+        "natural_products"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "黄精根茎",
+        "低聚果糖异构体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zheng 等用配带电气溶胶检测和柱后分流的三维色谱，分离黄精根茎中缺少紫外发色基团的低聚果糖，得到最多 20 种三至五糖异构体。对各馏分采集二维 NMR 谱后，发现其连接型式比常见的菊粉型、左聚糖型和混合型分类更丰富。",
+      "meaning_cn": "含多种近似异构体时，可先用非紫外检测指导分馏，再用高纯度馏分的二维相关信号逐一核对糖苷键；这样能减少在混合谱中把重叠峰误分给同一结构的情况。",
+      "publication_date": "2026-12-19",
+      "time_scope": "7d_extension",
+      "source": "Food Chemistry",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152765",
+      "doi": "10.1016/j.foodchem.2026.152765",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43223060&resultType=core&format=json"
+        },
+        {
+          "name": "Crossref 出版商登记",
+          "url": "https://api.crossref.org/works/10.1016/j.foodchem.2026.152765"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-08",
+      "report_date": "2026-12-24",
+      "item_no": 8,
+      "title_cn": "EPR 与淬灭对照区分多孔碳吸附和氧化去除",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "environmental_catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "缺陷富集空心碳球",
+        "过一硫酸盐",
+        "磺胺甲噁唑"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wang 等用富缺陷空心碳球活化过一硫酸盐，在 50 分钟内去除溶液中 98% 的磺胺甲噁唑，其中 65 个百分点来自吸附、33 个百分点来自氧化转化。EPR 与淬灭实验共同显示，超氧自由基是氧化环节中的主要活性氧物种。",
+      "meaning_cn": "比较碳基催化剂时，宜分别记录吸附空白、氧化剂对照和 EPR 谱，再比较淬灭前后变化。只看污染物消失或自由基信号，无法分别判断吸附和氧化的贡献。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Langmuir",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c07243",
+      "doi": "10.1021/acs.langmuir.6c07243",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43219241&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-09",
+      "report_date": "2026-12-24",
+      "item_no": 9,
+      "title_cn": "EPR 联合瞬态吸收比较聚合物异质结电荷转移",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "photocatalysis",
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "噻吩连接的共轭多孔聚合物",
+        "氮化碳异质结"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等比较两种连接结构的三嗪基共轭聚合物与氮化碳形成的异质结。EPR、飞秒瞬态吸收和开尔文探针力显微镜等结果共同支持：噻吩连接增强了界面电子耦合和电荷分离。优化样品在波长大于 420 nm 的光照下，无外加助催化剂时的产氢速率为 60.53 mmol·g⁻¹·h⁻¹。",
+      "meaning_cn": "比较不同连接体时，可在同一光照条件下联用 EPR 与瞬态吸收，并以表面电势或能带资料辅助判断电荷迁移方向。EPR 单独不能确定完整的 S 型迁移路径。",
+      "publication_date": "2026-12-19",
+      "time_scope": "7d_extension",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.77373",
+      "doi": "10.1002/smll.77373",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43216139&resultType=core&format=json"
+        },
+        {
+          "name": "Crossref 出版商登记",
+          "url": "https://api.crossref.org/works/10.1002/smll.77373"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-24.html"
+    },
+    {
+      "item_id": "SF-20261224-10",
+      "report_date": "2026-12-24",
+      "item_no": 10,
+      "title_cn": "¹H NMR 检查晶圆切割胶带交联点水解",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "硼酸酯－巯基交联剂",
+        "乙烯基硅氧烷",
+        "晶圆切割胶带"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Park 等研究可水解的硼酸酯交联点，用 ¹H NMR 验证水使该键断裂，并以 SEM–EDS 测量晶圆剥离后的残留。浸水 24 小时后，八个测点中有七个的硫低于检测限；交联剂是配方中硫的唯一来源，因此硫可作残留示踪。",
+      "meaning_cn": "评估类似胶带时，可以把溶液 ¹H NMR 的断键证据与基底表面的残留测量配对。应保留浸泡时长和检测限；七个测点低于检测限不能外推为整片无残留。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "RSC Advances",
+      "url": "https://doi.org/10.1039/d6ra10586f",
+      "doi": "10.1039/d6ra10586f",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43225506&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-24.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。专项检查境内外 NMR/EPR 的意向、需求调查、市场调研、招标、变更、成交、终止和合同，登记 11 份候选，核实新增 0 份、排除 11 份。吉林大学 NMR 二次招标和浙江理工大学 EPR 终止只取得转载线索；校方或政府平台的动态列表、只读接口未能提供可核对的原件。",
+    "checked_at": "2026-12-24T06:01:46+08:00",
+    "registered_candidates": 11
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-25",
+  "scope_note": "截至 2026-12-25 05:58（北京时间），有明确首发时刻且在近24小时内的合格资讯不足5条，已启动增强搜索，分查专业和综合期刊、预印本与机构、仪器软件、会议培训及中外采购，并回扫近7天。按 DOI、规范链接、题名、公告阶段与全库及最近7期查重，登记排除 21 条历史同 DOI 记录。本期共10条，均为近7天扩展。采购专项登记 18 份，核实新增 4 份、排除 14 份，合并列在末条。中国政府采购网及部分题录访问受限；浙江理工大学终止、湘潭大学合同、桐乡高研院变更及怀柔实验室新疆研究院成交未取得正式原件，不计入。",
+  "items": [
+    {
+      "item_id": "SF-20261225-01",
+      "report_date": "2026-12-25",
+      "item_no": 1,
+      "title_cn": "³¹P 纯位移、扩散和异核相关解析富磷混合物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "pure_shift",
+        "dosy",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "环磷腈",
+        "富磷反应混合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Černá 等为少氢、少碳的富磷体系组合多种 ³¹P NMR 实验：用纯位移谱拆开重叠信号，用 DOSY 按扩散差异区分组分，并用 ³¹P–¹⁵N HMQC/HMBC 间接读取天然丰度 ¹⁵N 位移。除环磷腈模型化合物外，团队还在四份难以分离的反应混合物上验证了这套方法。",
+      "meaning_cn": "富磷样品可先用 ³¹P 纯位移谱找出可分辨的组分，再以 DOSY 和异核相关交叉归属。去耦改善的是峰重叠，单靠纯位移谱的线数不能给出完整连接关系。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05748",
+      "doi": "10.1021/acs.analchem.6c05748",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43230997&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-02",
+      "report_date": "2026-12-25",
+      "item_no": 2,
+      "title_cn": "makeshift 将 BMRB 数据整理与动力学分析纳入 Python",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "computation_nmr",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [
+        "software"
+      ],
+      "sample_systems": [
+        "BMRB 数据",
+        "蛋白质化学位移",
+        "弛豫数据"
+      ],
+      "information_type": "paper",
+      "summary_cn": "El Nesr 等发布开源 Python 工具 makeshift，可按条目读取和解析 BMRB 数据，并在同一接口完成化学位移重定标、二级结构倾向计算和弛豫数据分析。团队重新实现了若干原先未开源或没有 Python 版本的常用计算，并对照原实现验证结果。",
+      "meaning_cn": "做跨条目分析时，可把原始 BMRB 编号、位移参考修正和核种一起保存。实现一致性验证不能消除不同样品条件或弛豫实验方案造成的系统差异。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Biochemistry",
+      "url": "https://doi.org/10.1021/acs.biochem.6c00614",
+      "doi": "10.1021/acs.biochem.6c00614",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43231623&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-03",
+      "report_date": "2026-12-25",
+      "item_no": 3,
+      "title_cn": "同一份酸水解液用 ¹H qNMR 测几丁质与相对蛋白含量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "qnmr"
+      ],
+      "application_ids": [
+        "process_analysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "黑水虻原料",
+        "虾壳",
+        "蟹壳",
+        "几丁质"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Yimlamai 等在同一份生物质酸水解液中用 ¹H qNMR 读取葡萄糖胺和乙酸，以估计几丁质含量和乙酰化度；另用丙氨酸信号报告牛血清白蛋白当量。乙酸在 0.5–5 mg/mL 的验证范围内均满足预设的 ±20% 接受界限，方法用于黑水虻原料和虾蟹壳。",
+      "meaning_cn": "比较提取步骤时，可同时跟踪两种几丁质标志物和相对蛋白指标，提高单份样品的信息量。蛋白结果是校准当量，换原料时需检查氨基酸组成和水解回收差异。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Biomacromolecules",
+      "url": "https://doi.org/10.1021/acs.biomac.6c01518",
+      "doi": "10.1021/acs.biomac.6c01518",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43235839&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-04",
+      "report_date": "2026-12-25",
+      "item_no": 4,
+      "title_cn": "Ailsa 从实测二维 NMR 提取约束并驱动结构枚举",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "256 套有机化合物实测谱",
+        "nmrXiv",
+        "LSD"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Nainala 等将实测 Bruker 一维、二维谱和分子式交给 Ailsa，由它提取归属约束后调用 LSD 枚举结构，再按预测 ¹³C 位移排序。在 256 套实验数据中，按原库结构核对，178 套的正确结构排首位。研究还发现，重原子数较多的样品首位命中率低于小分子组。",
+      "meaning_cn": "评估自动解析时，可分别记下正确结构是否进入候选池、进入后是否排到首位。本文多数可复核的失败发生在约束生成阶段；命中率比较还应区分原库结构与事后修订结构。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15014849/v1",
+      "doi": "10.26434/chemrxiv.15014849/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15014849/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-05",
+      "report_date": "2026-12-25",
+      "item_no": 5,
+      "title_cn": "匹配样品条件后联合分解 NMR 与圆二色谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "端粒 DNA",
+        "圆二色谱",
+        "构象集合"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Iwano 等在匹配链浓度和缓冲液的条件下分别采集端粒 DNA 的 NMR 与圆二色谱，再用共享组分相对丰度的曲线分辨模型联合拟合。模型分离出两类数据各自的组分谱，显示离子浓度、链浓度、配体及 pH 会改变可分辨构象组分的相对占比。",
+      "meaning_cn": "联合分析前应把链浓度、缓冲条件和配体状态对齐；否则两种方法可能观察到不同构象集合。拟合得到的是光谱上可区分的组分，占比须结合模型约束解读。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.77396",
+      "doi": "10.1002/smll.77396",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43230746&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-06",
+      "report_date": "2026-12-25",
+      "item_no": 6,
+      "title_cn": "超极化 ¹³C NMR 跟踪细胞丙酮酸到乳酸的转化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "pharma"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "超极化 ¹³C 丙酮酸",
+        "培养细胞",
+        "乳酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Mangas-Florencio 等在培养细胞中用超极化 ¹³C NMR 监测丙酮酸向乳酸转化，按场景采用动态单脉冲采集或化学位移成像，并用多腔室平台进行平行测量。部分处理组的乳酸生成下降，而相同条件下裂解液的乳酸脱氢酶活性反而升高。",
+      "meaning_cn": "对照检测药物处理效应时，可把活细胞超极化时间序列与细胞活力、裂解液酶活一起分析。谱中的转换信号随摄取和细胞状态而变，不能直接等同于某一种酶的活性。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03832",
+      "doi": "10.1021/acs.analchem.6c03832",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43235920&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-07",
+      "report_date": "2026-12-25",
+      "item_no": 7,
+      "title_cn": "分解硝氧自由基 EPR 谱以估计活细胞表观 pH",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_probe",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "pH 敏感硝氧自由基 NR1",
+        "培养细胞",
+        "线粒体相关谱组分"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Raizvikh 等用 pH 敏感硝氧自由基 NR1 获取三种培养细胞的 EPR 谱，拟合区分转动受限和快速运动组分，并由快速组分估计表观胞质 pH。受限组分的谱学归属还与共聚焦结果交叉核对；在所测培养条件下，探针可保持可检测信号 2–4 小时。",
+      "meaning_cn": "同一份细胞谱里，慢转动与快转动组分对应的微环境不同。用 EPR 做 pH 校准时，宜同时报告拟合组分、温度和探针浓度，不把整条谱的平均读数直接视为胞质 pH。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry Letters",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03412",
+      "doi": "10.1021/acs.jpclett.6c03412",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.jpclett.6c03412"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-08",
+      "report_date": "2026-12-25",
+      "item_no": 8,
+      "title_cn": "用施主 EPR 区分掺杂氧化镓薄膜的畴与输运线索",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "β-Ga₂O₃ 薄膜",
+        "Si、Ge、Sn 施主"
+      ],
+      "information_type": "paper",
+      "summary_cn": "von Bardeleben 等在 Si、Ge 和 Sn 掺杂的 β-Ga₂O₃ 外延薄膜中，用施主 EPR 的多组共振和相对强度估计畴比例。主畴分别约占 87%、98% 和 79%；Si 掺杂样品从 10 K 到 300 K 的线宽由 14 G 降至 0.3 G，Ge 和 Sn 掺杂样品在低温下的线宽变化较小。",
+      "meaning_cn": "同一取向和功率条件下，比较低温线宽及其温度依赖，可把取向畴与输运相关线索分开。文中的施主团簇是结合 EPR 和霍尔测量提出的解释，不宜用单次线宽直接判定。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Journal of Applied Physics",
+      "url": "https://doi.org/10.1063/5.0347927",
+      "doi": "10.1063/5.0347927",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1063/5.0347927"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-09",
+      "report_date": "2026-12-25",
+      "item_no": 9,
+      "title_cn": "时间分辨 EPR 追踪过氧化物与亚硫酸盐引发体系",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "time_resolved_epr"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "过氧化物–亚硫酸盐引发体系",
+        "聚合反应"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Shi 等把时间分辨 EPR 与原位衰减全反射红外结合，跟踪过氧化物与亚硫酸盐引发体系。联合数据支持先出现中间体，再持续生成亚硫酸根相关和叔丁氧基衍生自由基；改变氧化剂与还原剂比例后，占主导的自由基种类和所得聚合物的分子量分布也发生变化。",
+      "meaning_cn": "比较引发体系时，可按混合时刻对齐 EPR 与红外序列，区分中间体出现和自由基信号累积。两类谱学的响应不同，信号强度不能直接换算为各传播链的比例。",
+      "publication_date": "2026-12-18",
+      "time_scope": "7d_extension",
+      "source": "Industrial & Engineering Chemistry Research",
+      "url": "https://doi.org/10.1021/acs.iecr.6c04778",
+      "doi": "10.1021/acs.iecr.6c04778",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.iecr.6c04778"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-25.html"
+    },
+    {
+      "item_id": "SF-20261225-10",
+      "report_date": "2026-12-25",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr",
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "核磁共振波谱仪",
+        "台式电子顺磁共振波谱仪",
+        "EPR200-Plus"
+      ],
+      "information_type": "tender",
+      "summary_cn": "复旦大学于 12 月 24 日公告，台式电子顺磁共振波谱仪 1 台（HW2026120801）因参与唱价的供应商不足 3 家，快速交易失败；原预算 71 万元、最高限价 69.58 万元，原响应截止为 12 月 24 日 09:30。吉林大学于 12 月 23 日发布核磁共振波谱仪 1 套的第二次公开招标（JLU-WT26330），预算及最高限价均为 600 万元，投标截止为 2027 年 1 月 13 日 09:30；同一项目此前于 12 月 22 日公告废标，原投标截止为当日 09:30，递交响应文件的供应商不足 3 家。吉林大学同日还更正电子顺磁共振波谱仪项目（JLU-WT26346）的中标公告，代理服务费改为 2.4972 万元，其余内容不变；原中标为国仪量子 EPR200-Plus 1 套，金额 312.9 万元。以上时间均为北京时间。",
+      "meaning_cn": "吉林大学二次招标的简要需求列出独立超导磁体、机柜和至少 14 组低温匀场线圈，液氦维持时间至少 365 天，合同签订后 90 个日历天内交货；公告正文未列工作频率。复旦大学本次公告只确认交易失败，没有发布新一轮响应截止时间。吉林大学的 EPR 更正只涉及代理服务费，未改变中标配置。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "复旦大学｜台式 EPR 快速交易失败",
+      "url": "https://cz.fudan.edu.cn/fudanstatic/zbgghw/20261224/7240.html",
+      "doi": "",
+      "alternative_sources": [
+        {
+          "name": "吉林大学｜NMR 二次公开招标",
+          "url": "https://provider.yuncaitong.cn/publish/2026/12/23/20MXZSPO0HX9LCKQ/content.pdf"
+        },
+        {
+          "name": "吉林大学｜NMR 废标",
+          "url": "https://provider.yuncaitong.cn/publish/2026/12/22/20MXYEYHHLUZZ3X9/content.pdf"
+        },
+        {
+          "name": "吉林大学｜EPR 中标结果更正",
+          "url": "https://provider.yuncaitong.cn/publish/2026/12/22/20MXYFEDMKWA1W1R/content.pdf"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "publication_status": "unknown",
+      "report_file": "SpinFront_2026-12-25.html"
+    }
+  ]
+}

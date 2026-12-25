@@ -310,7 +310,8 @@
         "spin_probe": "稳定硝氧自由基读出局部孔内环境",
         "materials": "颗粒、框架、复合物或地聚合物材料",
         "paper": "原始论文或预印本"
-      }
+      },
+      "publisher_confirmation": "https://www.mdpi.com/1420-3049/32/1/24"
     },
     {
       "item_id": "SF-20261226-05",
@@ -349,7 +350,8 @@
         "spin_labeling": "共价连接的聚合物自旋标记",
         "polymers": "聚合引发或聚合物网络",
         "paper": "原始论文或预印本"
-      }
+      },
+      "publisher_confirmation": "https://pubs.acs.org/doi/10.1021/acs.macromol.6c01925"
     },
     {
       "item_id": "SF-20261226-06",
@@ -425,7 +427,8 @@
         "spin_trapping": "捕获自由基并测 EPR",
         "food_agriculture": "研究葵花籽油的体相氧化",
         "paper": "原始论文或预印本"
-      }
+      },
+      "publisher_confirmation": "https://pubs.acs.org/doi/10.1021/acs.jafc.6c11121"
     },
     {
       "item_id": "SF-20261226-08",
@@ -504,7 +507,8 @@
         "multidimensional_nmr": "二维异核相关谱与 3Q MAS",
         "materials": "颗粒、框架、复合物或地聚合物材料",
         "paper": "原始论文或预印本"
-      }
+      },
+      "publisher_confirmation": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cphc.70662"
     },
     {
       "item_id": "SF-20261226-10",
@@ -1480,10 +1484,23 @@
     "procurement": "pass: 7 tests",
     "build_tests": "pass: 1 test",
     "html_json_parity": "pass: local issue, home, structured data and archive/search indices; exact date, order, summary, technical commentary and source; one procurement source in last entry",
-    "public_verification": "pending"
+    "public_verification": "pass: current issue, home, report JSON, archive index and search index HTTP 200; exact 10 ordered items, text, dates, references and single procurement notice last."
   },
   "deployment": {
-    "status": "pending_deploy_after_submission"
+    "status": "published",
+    "content_commit": "56b9821c93db62139907bb3a1d4848090c2fa77c",
+    "actions_run": 51855343104,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/51855343104",
+    "build": "success",
+    "build_job_id": 160317565956,
+    "pages_deploy": "success",
+    "deploy_job_id": 160317783818,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-26/",
+    "archive_totals": {
+      "issues": 128,
+      "items": 1155
+    }
   },
   "final_review_status": "approved"
 }

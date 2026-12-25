@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-26",
+  "scope_note": "截至 2026-12-26 06:01（北京时间），近24小时内能按具体首发时刻核验的合格资讯不足5条，已启动增强搜索，分查综合与专业期刊、预印本、机构、仪器软件、会议及中外采购，回扫近7天。与全库及最近7期查重，登记排除 24 条历史同 DOI 记录。本期共10条，均为近7天扩展。采购专项登记 18 份，核实新增 1 份、排除 17 份，已核实公告置于末条。中国政府采购网、部分采购平台和题录接口访问受限；过程工程所 EPR 更正、北京林业大学采购意向及核磁中标等线索，未取得正式原件，不计入。",
+  "items": [
+    {
+      "item_id": "SF-20261226-01",
+      "report_date": "2026-12-26",
+      "item_no": 1,
+      "title_cn": "用定向微晶的 MAS 边带相位测定化学位移张量取向",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "L-丙氨酸",
+        "磁定向微晶阵列"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tatsubo 等把磁定向微晶装入 MAS 转子，以不同旋转边带的复数幅值和相位拟合欧拉角，确定化学位移张量主轴相对于晶轴的取向。团队在三组不同取向的 L-丙氨酸微晶阵列上验证该方法，得到的主轴取向与块状单晶的已有测量一致。",
+      "meaning_cn": "不易长出大单晶时，可尝试用可重复定向的微晶获得张量取向。拟合依赖边带相位，不能只用边带强度；应分别检查样品取向分布和采集相位的一致性。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108233",
+      "doi": "10.1016/j.jmr.2026.108233",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43240178&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-02",
+      "report_date": "2026-12-26",
+      "item_no": 2,
+      "title_cn": "统一基准比较通用模型与专用 NMR 结构解析器",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "¹H/¹³C NMR 谱",
+        "有机小分子",
+        "结构解析基准"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kliuev 等用 ¹H 和 ¹³C 谱比较六种通用语言模型和四种专用结构解析器。在按化合物类型和复杂度编排的 105 个分子上，最好的通用模型正确解析 28%，两种领先的专用工具分别达到 51% 和 54%。另一组不在这两种工具训练集的 1015 个分子中，对应比例降为 39% 和 46%。",
+      "meaning_cn": "验收自动解谱时，可单列训练外样品、较大分子和含卤素等容易漏判的结构。不宜把不同数据集的命中率直接排序；即使首位结构匹配较好，也应复核分子式约束与弱信号。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Journal of Chemical Information and Modeling",
+      "url": "https://doi.org/10.1021/acs.jcim.6c04098",
+      "doi": "10.1021/acs.jcim.6c04098",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43239838&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-03",
+      "report_date": "2026-12-26",
+      "item_no": 3,
+      "title_cn": "用 ³¹P 和 ²⁷Al 定量固体 NMR 直接测颗粒吸附量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "qnmr",
+        "multinuclear_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氢氧化铝颗粒",
+        "磷酸铝颗粒",
+        "磷脂囊泡"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Keating 等以铝盐颗粒和磷脂囊泡作模型，用定量 ³¹P 和 ²⁷Al 固体 NMR 分别测定磷脂与含铝吸附剂，再与依据液相耗减量推算的结果比较。反复冻融后，两种铝盐颗粒的吸附容量均下降超过 70%；其中氢氧化铝的 ²⁷Al 谱只发生轻微变化。",
+      "meaning_cn": "评价颗粒表面功能时，可以把直接量化吸附量与观察材料主体配位环境分开。主体谱形变化小，并不意味着表面吸附性能稳定；定量流程仍需验证两种核的定标和响应。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15014801/v1",
+      "doi": "10.26434/chemrxiv.15014801/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15014801/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-04",
+      "report_date": "2026-12-26",
+      "item_no": 4,
+      "title_cn": "用连续波和脉冲 EPR 跟踪 ZIF-8 中正丁醇进出孔道",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr",
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "spin_probe"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "ZIF-8",
+        "TEMPO",
+        "正丁醇",
+        "聚乙酸乙烯酯复合材料"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Larionov 等在 ZIF-8 中用稳定硝氧自由基 TEMPO 作自旋探针，以连续波和脉冲 EPR 比较水与正丁醇进入孔道后的局部环境。团队还用原位连续波 EPR 监测不同温度下的正丁醇脱附，并评估了复合材料在重复吸附与脱附循环中的稳定性。",
+      "meaning_cn": "同一复合样品做温度序列时，可用局部探针谱跟踪孔内环境变化，并配合独立吸附量测定。TEMPO 的响应反映其所在位置，不能直接当作全样品的正丁醇含量。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Molecules",
+      "url": "https://doi.org/10.3390/molecules0004767455",
+      "doi": "10.3390/molecules0004767455",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.3390/molecules0004767455"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-05",
+      "report_date": "2026-12-26",
+      "item_no": 5,
+      "title_cn": "用聚合物自旋标记区分凝胶局部运动与整体流变",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr"
+      ],
+      "method_ids": [
+        "spin_labeling"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "黏蛋白仿生聚合物",
+        "PEG",
+        "自旋标记凝胶"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ponomareva 等给仿黏蛋白聚合物接上长度不同的自旋标记，并用连续波 EPR、流变和电子显微镜观察成胶。EPR 显示标记处的运动受限程度与宏观黏弹模量不总是同步，还与骨架电荷、交联剂长度及标记相对骨架的位置有关。",
+      "meaning_cn": "凝胶筛选可同时记录标记位点的运动与整体流变，并把标记长度和位置维持一致。局部谱形有变化时，应先比较探针约束和骨架收缩，不能直接归因为网络整体变硬。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Macromolecules",
+      "url": "https://doi.org/10.1021/acs.macromol.6c01925",
+      "doi": "10.1021/acs.macromol.6c01925",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.macromol.6c01925"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-06",
+      "report_date": "2026-12-26",
+      "item_no": 6,
+      "title_cn": "EPR 自旋捕获比较两种光引发剂的自由基产出",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "肟酯",
+        "肟草酸酯",
+        "丙烯酸酯"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Yang 等比较两种受三重态敏化的肟类光引发剂。肟草酸酯对敏化剂三重态的淬灭快约 2.4 倍，但在 405 nm 光照下，肟酯体系的最终丙烯酸酯转化率更高，为 87.8% 对 72.1%。EPR 自旋捕获和二氧化碳监测显示，肟酯体系的自由基相关反应更明显。",
+      "meaning_cn": "评估光引发剂时，宜把三重态淬灭、捕获谱和单体实际转化率并列。快淬灭只说明初始激发态衰减快，不能据此判断有多少自由基最终参与引发。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.7144780",
+      "doi": "10.1002/anie.7144780",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43234621&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-07",
+      "report_date": "2026-12-26",
+      "item_no": 7,
+      "title_cn": "用 EPR 自旋捕获检验游离脂肪酸对食用油氧化的影响",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "food_agriculture"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "高亚油酸与高油酸葵花籽油",
+        "游离脂肪酸",
+        "过氧化物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Jin 等在两类葵花籽油中比较游离酸和酯化对照。棕榈酸和肉桂酸缩短氧化诱导期，棕榈酸甲酯未显示同样效应；EPR 自旋捕获提示自由基积累增加，顶空分析也观察到醛类等挥发物分布变化。加入不同过氧化物后，游离酸的促氧化效应进一步增强。",
+      "meaning_cn": "同批油样可把耗氧诱导期、自由基捕获谱和顶空醛类一起比较，并保留酯化对照。EPR 信号增加只能支持自由基积累，不能单独判定过氧化物经过哪条反应路径。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Journal of Agricultural and Food Chemistry",
+      "url": "https://doi.org/10.1021/acs.jafc.6c11121",
+      "doi": "10.1021/acs.jafc.6c11121",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A43229732&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-08",
+      "report_date": "2026-12-26",
+      "item_no": 8,
+      "title_cn": "用 Ti(III) 的 EPR 信号跟踪钛–苄基键均裂",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination",
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "苄基钛茂配合物",
+        "Ti(III)",
+        "苯乙烯"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Bossavit 等以 Ti(III) 的 EPR 信号跟踪苄基钛茂配合物的钛–碳键均裂，并与密度泛函计算比较。两种方法给出的键解离能分别为 15.2 和 15.9 kcal/mol。团队还用该体系引发苯乙烯聚合，并比较了额外加入 Ti(III) 物种后的聚合控制表现。",
+      "meaning_cn": "可把可观测的 Ti(III) 信号用于比较同系列配合物的均裂动力学，但需考虑信号强度和物种浓度的对应关系。该能值适用于文中键型，不宜直接套用到其他金属或配体。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Organometallics",
+      "url": "https://doi.org/10.1021/acs.organomet.6c00351",
+      "doi": "10.1021/acs.organomet.6c00351",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.organomet.6c00351"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-09",
+      "report_date": "2026-12-26",
+      "item_no": 9,
+      "title_cn": "多核 MAS NMR 区分硒酸盐固化中的局部变化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "multinuclear_nmr",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "磷酸基地聚合物",
+        "硒酸盐",
+        "无定形铝磷酸盐"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Kim 等用高场多核 MAS NMR 比较掺入硒酸盐前后的磷酸基地聚合物，并以原位 ²⁷Al MAS NMR、红外和 XPS 检查早期反应。¹H、¹⁷O、²⁷Al 和 ²⁹Si 的局部环境总体变化不大；作者把新出现的 ³¹P 共振暂时归于聚磷酸盐中可能出现的部分位点取代。",
+      "meaning_cn": "判断固化材料是否发生局部取代时，可把 ³¹P 新信号与氧、铝等核的局部结构约束一起分析。新峰只提供一种可能归属，宜结合其他谱学证据再确认。",
+      "publication_date": "2026-12-19",
+      "time_scope": "7d_extension",
+      "source": "ChemPhysChem",
+      "url": "https://doi.org/10.1002/cphc.70662",
+      "doi": "10.1002/cphc.70662",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期与摘要核验",
+          "url": "https://api.crossref.org/works/10.1002/cphc.70662"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-26.html"
+    },
+    {
+      "item_id": "SF-20261226-10",
+      "report_date": "2026-12-26",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "台式电子顺磁共振波谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "复旦大学于 2026 年 12 月 25 日发布台式电子顺磁共振波谱仪（第二次）快速交易采购公告，项目编号 HW2026120801，拟购 1 台，预算 71 万元，最高限价 69.58 万元；响应截止和唱价时间均为 2027 年 1 月 5 日 10:30（北京时间）。这是前一轮快速交易失败后发布的二次采购。",
+      "meaning_cn": "公告用途包括固体、液体和气体样品中未成对电子信号的定性识别、定量分析与动力学检测；采购文件获取截至 2026 年 12 月 30 日 17:00（北京时间），与提交响应的截止时间不同。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "复旦大学｜台式 EPR 二次快速交易",
+      "url": "https://cz.fudan.edu.cn/fudanstatic/cgxxhw/20261225/7247.html",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "publication_status": "unknown",
+      "report_file": "SpinFront_2026-12-26.html"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-27",
+  "scope_note": "截至 2026-12-27 06:01（北京时间），近24小时内能按具体首发时刻核验的合格资讯不足5条，已启动增强搜索，分查综合与专业期刊、预印本、机构、仪器软件、会议和中外采购，回扫近7天。与全库及最近7期查重，登记排除27条历史同 DOI 记录。本期10条，均为近7天扩展；采购专项登记21份，核实新增1份、排除20份，采购汇总置于末条。中石化公告由官方页面的索引正文、官方列表索引及第三方记录交叉核验，详情直连跳回首页；中国政府采购网及部分采购与题录接口访问受限。",
+  "items": [
+    {
+      "item_id": "SF-20261227-01",
+      "report_date": "2026-12-27",
+      "item_no": 1,
+      "title_cn": "用 MATCH-HSQC 改善耦合差异较大的碳多重性编辑",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "小分子",
+        "¹JCH 跨度较大的自旋体系"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Baumann 等重设二维 HSQC 的多重性编辑模块，开发 MATCH-HSQC。相较于通常把编辑延迟按约 145 Hz 设定的常规序列，新序列的 CH 编辑判别不依赖 ¹JCH，CH₂ 和 CH₃ 的依赖也减弱；在耦合常数范围两端，新序列还能恢复部分信号。",
+      "meaning_cn": "同一样品若兼有 ¹JCH 差异较大的基团，可把两套编辑谱并行采集，重点比较弱峰的符号和强度。MATCH-HSQC 的横向磁化演化时间较长，¹H–¹H 耦合可能造成信号损失；拥挤谱中的弱峰仍需结合不编辑的 HSQC 判读。",
+      "publication_date": "2026-12-26",
+      "time_scope": "7d_extension",
+      "source": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.6c12704",
+      "doi": "10.1021/acsomega.6c12704",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acsomega.6c12704"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-02",
+      "report_date": "2026-12-27",
+      "item_no": 2,
+      "title_cn": "从 NMR 比较苯酚与苄醇对司美格鲁肽寡聚体的相互作用",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "pharma"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "司美格鲁肽寡聚体",
+        "苯酚",
+        "苄醇"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Shamaprasad 等结合 NMR、小角 X 射线散射和分子动力学，比较苯酚与苄醇在司美格鲁肽寡聚体周围的分布。三种手段均支持苯酚在寡聚体周围富集更多。NMR 和模拟进一步把差异联系到特定残基附近的相互作用，尤其是 Trp25。",
+      "meaning_cn": "配方筛选时，可用散射观察整体聚集状态，再用残基层面的 NMR 信息区分防腐剂的局部作用。Trp25 附近的结果适用于论文所测的体系，不能单凭该位点信号预测其他脂化肽是否聚集，也不能据此判断配方的临床表现。",
+      "publication_date": "2026-12-26",
+      "time_scope": "7d_extension",
+      "source": "Molecular Pharmaceutics",
+      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01068",
+      "doi": "10.1021/acs.molpharmaceut.6c01068",
+      "alternative_sources": [
+        {
+          "name": "出版商提交的 Crossref 题录（含摘要）",
+          "url": "https://api.crossref.org/works?query.bibliographic=Characterization+of+Semaglutide%E2%88%92Preservative+Interactions+by+Small-Angle+X-ray+Scattering%2C+NMR+Spectroscopy%2C+and+Molecular+Simulations&rows=3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-03",
+      "report_date": "2026-12-27",
+      "item_no": 3,
+      "title_cn": "变温 EPR 观察聚酯粉末涂层的固化早期变化",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "工业聚酯粉末涂层",
+        "顺磁中心"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pisiak 等对两种工业聚酯粉末涂层做 300–500 K 的变温 EPR，比较激光处理与热退火。谱线在约 370 K 出现形状变化，作者将其归因于固化起始；其中一种涂层经激光处理后，在 450–500 K 另现一条谱线。红外热像在选定照射条件下测得表面约 383 K。",
+      "meaning_cn": "可同时记录线宽、积分强度和共振场，判断局部照射后是否出现普通升温对照未见的变化。红外热像给出的是涂层表面读数，EPR 则反映顺磁中心；谱线变化可提示固化出现，未经独立校准不能直接换算成转化率。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "Materials",
+      "url": "https://doi.org/10.3390/ma0004730911",
+      "doi": "10.3390/ma0004730911",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.3390/ma0004730911"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-04",
+      "report_date": "2026-12-27",
+      "item_no": 4,
+      "title_cn": "原位自旋捕获 EPR 追踪耦合光氧化的自由基路径",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping",
+        "operando_epr"
+      ],
+      "application_ids": [
+        "photocatalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "硝基芳烃光催化体系",
+        "醇",
+        "氧气"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zeng 等结合原位 EPR 自旋捕获、光谱和电化学，研究硝基芳烃催化的可见光醇氧化与过氧化氢生成。捕获谱参与判断不同催化剂结构对自由基路径的影响；另用 ¹⁸O₂ 示踪，确认在所测体系中生成物的氧来自气相氧。两类证据对应不同的机理问题。",
+      "meaning_cn": "捕获谱可检验结构改变后可捕获的自由基是否不同；同位素示踪独立检验生成物的氧源。捕获信号的强弱不能直接视为各路径的通量。论文的激发态轨迹模拟用于比较趋势，未定量复现实验的激发条件。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.2866318",
+      "doi": "10.1002/anie.2866318",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 收录的作者、摘要与上线日期",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fanie.2866318&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-05",
+      "report_date": "2026-12-27",
+      "item_no": 5,
+      "title_cn": "台式 qNMR：保留约两成谱点时，浓度误差主要来自哪里",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "benchtop_nmr"
+      ],
+      "method_ids": [
+        "qnmr",
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "醇类混合物",
+        "两组台式 ¹H NMR 数据"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhao 等比较台式 ¹H qNMR 的限窗分析和全谱分析。两组已采集数据中，以两个锚窗对齐并限窗拟合只用约 19% 的分析谱点，平均绝对误差的中位数分别为 30.73 和 35.69 mM；全谱同时用于对齐和浓度拟合时，分别降至 8.31 和 13.58 mM。",
+      "meaning_cn": "仅把对齐步骤切换到全谱、仍用有限窗口拟合时，两组误差为 30.11 和 35.44 mM，接近双锚窗方案。这表明在这两组数据上，追加拟合信息比单独改进对齐更有效。19% 是事后计算所用的谱点比例，不能据此主张采集可缩短到原来的两成。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Molecules",
+      "url": "https://doi.org/10.3390/molecules0004751197",
+      "doi": "10.3390/molecules0004751197",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.3390/molecules0004751197"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-06",
+      "report_date": "2026-12-27",
+      "item_no": 6,
+      "title_cn": "连续波 EPR 九线谱显示 BINOL 双自由基的分子内交换",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "cw_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "BINOL 双氮氧自由基",
+        "一对对映体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Mamontov 等用连续波 EPR 测量一对轴手性 BINOL 双氮氧自由基。谱图显示特征九线，定量分析得到每个分子约两个未成对电子，支持两个自由基单元存在有效的分子内自旋交换。圆二色和旋光结果独立确认对映体关系。该研究为预印本。",
+      "meaning_cn": "比较此类双自由基与相应单自由基时，可以把超精细线型与自旋定量一起用作判据。九线分裂支持两个谱学相关的自旋中心；在没有耦合模型和独立拟合的情况下，线数不能直接换算交换常数，也不能作为区分两种对映体的依据。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15014793/v1",
+      "doi": "10.26434/chemrxiv.15014793/v1",
+      "alternative_sources": [
+        {
+          "name": "出版商提交的 Crossref 题录（含摘要）",
+          "url": "https://api.crossref.org/works?query.bibliographic=Synthesis+and+Characterization+of+BINOL-Bis%28nitronyl+nitroxide%29+Radicals%3A+Insights+from+Circular+Dichroism%2C+Cyclic+Voltammetry%2C+EPR%2C+HPLC+and+TGA&rows=3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "preprint"
+    },
+    {
+      "item_id": "SF-20261227-07",
+      "report_date": "2026-12-27",
+      "item_no": 7,
+      "title_cn": "EPR 配合衍射比较两种二氧化钛晶型中的铁掺杂",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "defect_epr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "铁掺杂二氧化钛纳米粉",
+        "锐钛矿",
+        "金红石"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pomogailo 等用 X 射线衍射和 EPR 比较铁掺杂的锐钛矿与金红石纳米粉。衍射用于辨认晶型，EPR 则为局部顺磁环境和磁相互作用提供信息。联合分析表明，二氧化钛的晶型和引入的铁量共同影响铁在晶格中的分布、磁相互作用和缺陷形成。",
+      "meaning_cn": "比较掺铁样品时，可在各晶型内分别做铁含量系列，并用衍射约束晶型差异，再判断 EPR 变化能否随掺杂量重复。若样品同时改变晶相与铁含量，不能把单个顺磁峰的差别直接解释为某一特定缺陷浓度的变化。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Mendeleev Communications",
+      "url": "https://doi.org/10.71267/mencom.8222",
+      "doi": "10.71267/mencom.8222",
+      "alternative_sources": [
+        {
+          "name": "出版商提交的 Crossref 题录（含摘要）",
+          "url": "https://api.crossref.org/works?query.bibliographic=Concentration-dependent+differences+in+iron+incorporation+into+anatase+and+rutile+nanopowders%3A+EPR+spectroscopy+data&rows=3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-08",
+      "report_date": "2026-12-27",
+      "item_no": 8,
+      "title_cn": "¹⁹F NMR 筛选 RNA 配体：在 RNA 端还是配体端观察",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "ligand_observed_nmr",
+        "multidimensional_nmr"
+      ],
+      "application_ids": [
+        "ligand_screening"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氟标记 RNA",
+        "含氟小分子和片段"
+      ],
+      "information_type": "review",
+      "summary_cn": "Xu 等在方法评述中比较从 RNA 一侧和从小分子一侧观察 ¹⁹F 信号的用途。在 RNA 上做位点氟标记，可用化学位移扰动定位受结合影响的区域；对含氟片段则可用配体的峰位、线宽和弛豫变化先筛查结合。文章也讨论了含 ¹⁹F–¹³C 自旋对的 RNA 如何用 TROSY 型 HSQC 改善分辨率。",
+      "meaning_cn": "若目的在于从片段库找命中，可先测配体侧 ¹⁹F；如需判断 RNA 上哪些位置受影响，再选用位点标记样品。对筛查阳性结果应做滴定或独立对照：峰的展宽能提示相互作用，但单凭一次展宽不能定量亲和力，也不能定位结合位点。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "Journal of Medicinal Chemistry",
+      "url": "https://pubs.acs.org/jmcmar/article/doi/10.1021/acs.jmedchem.6c03693/5497614/19F-NMR-in-Small-Molecule-Drug-Discovery-Targeting",
+      "doi": "10.1021/acs.jmedchem.6c03693",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.jmedchem.6c03693"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "early_access"
+    },
+    {
+      "item_id": "SF-20261227-09",
+      "report_date": "2026-12-27",
+      "item_no": 9,
+      "title_cn": "二维谱和 qNMR 区分胶原材料的修饰位点与双端交联",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multinuclear_nmr",
+        "multidimensional_nmr",
+        "qnmr"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "重组人源化 III 型胶原",
+        "BDDE 交联胶原"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Cui 等以 ¹H、¹³C 一维谱和 COSY、HSQC、HMBC 关联谱辨认重组 III 型胶原的交联位点，确定赖氨酸 ε-氨基是主要修饰位置。三批产品的平均修饰度为 88.7% ± 1.5%，定量谱估得每个胶原分子平均有 4.7 ± 0.2 个双端连接的 BDDE 分子。",
+      "meaning_cn": "只看修饰度会把一端接入的分子与双端交联混在一起。可先确定赖氨酸相关峰归属，再分别估算修饰比例和双端连接数，以判断不同批次是总修饰量变化还是交联产物分布变化。这里的数值来自特定胶原与交联剂，不能直接作为其他产品的控制限。",
+      "publication_date": "2026-12-20",
+      "time_scope": "7d_extension",
+      "source": "Molecules",
+      "url": "https://www.mdpi.com/1420-3049/31/24/4701",
+      "doi": "10.3390/molecules31244701",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.3390/molecules31244701"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261227-10",
+      "report_date": "2026-12-27",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "20 MHz 核磁共振波谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "中天合创能源有限责任公司于2026年12月25日发布公开招标公告（项目编号 NWZ261230-3833-150584），采购 1 台 20 MHz 核磁共振波谱仪，投标截止时间为2027年1月7日09:00（北京时间）。",
+      "meaning_cn": "公告列明设备频率和数量，并注明技术规格书中的带星号条款为实质性要求。具体配置以招标文件和后续正式澄清为准。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "中天合创能源有限责任公司｜20 MHz 核磁共振波谱仪招标公告",
+      "url": "https://ec.sinopec.com/f/supp/notice/bidNotice.do?id=5B84083BD829D3210DCEB404D1AB51F2",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-27",
+      "last_updated": "2026-12-27",
+      "report_file": "SpinFront_2026-12-27.html"
+    }
+  ]
+}

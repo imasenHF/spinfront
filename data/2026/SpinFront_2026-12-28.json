@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-28",
+  "scope_note": "截至 2026-12-28 05:59（北京时间），近24小时能按具体时刻核实首发的合格资讯不足5条，已启动增强搜索，分查综合与专业期刊、预印本、机构、仪器软件、会议和中外采购。与全库及最近7期查重，登记排除36条历史同 DOI 记录。本期收录10条，均为近7天扩展。本期未检索到新增已核实公告。采购专项登记22份，均未入选；核查采购意向、需求征集与市场调研、招采、变更、结果、废标和合同等阶段。复旦二次采购及中天合创招标已在此前期次报道；温州医科大学废标、遵义师范学院采购意向仍未取得正式原件。中国政府采购网及部分地方采购平台访问受限。",
+  "items": [
+    {
+      "item_id": "SF-20261228-01",
+      "report_date": "2026-12-28",
+      "item_no": 1,
+      "title_cn": "用首时点 HSQC 校正一分钟量级细胞代谢谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr",
+        "spectral_processing",
+        "metabolomics"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "三维细胞培养",
+        "HepG2",
+        "MCF-7"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Xiao 等先用首时点的二维 HSQC 建立代谢物参考，用网络将参考线形转换为展宽的一维 ¹H 峰形，再对连续采集的一维 NOESY 预饱和谱做非负拟合。在两种细胞系中，分辨较好的信号与二维结果的相关系数为 0.84–0.999；约 1.26 和 1.29 ppm 的重叠脂质峰一致性最差。",
+      "meaning_cn": "对连续代谢观测，可先用二维谱确定组分，再用一维谱提高时间分辨率。验证时要分别检查可分辨峰和重叠峰，尤其要留意培养过程中线形或匀场条件是否漂移；相关性高也不能替代对浓度偏差的检查。",
+      "publication_date": "2026-12-26",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06763",
+      "doi": "10.1021/acs.analchem.6c06763",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works?query.bibliographic=Deep-Learning-Enhanced+1D+1H+NMR+with+HSQC-Guided+Lineshape+Correction+for+Minute-Scale+Metabolic+Monitoring+in+Living+Cells&rows=3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-02",
+      "report_date": "2026-12-28",
+      "item_no": 2,
+      "title_cn": "用 DNA 亚胺峰和 NOE 优化睾酮适配体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "Tess.1 DNA 适配体",
+        "睾酮"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Schellinck 等比较 Tess.1 DNA 适配体与睾酮结合前后的谱图，用 DNA 亚胺区和可分辨的睾酮峰辨认结合伴随的结构变化。研究以这些信号指导序列截短和修改，获得仍能识别睾酮的变体；分子间 NOE 给出了结合口袋与配体的空间接近关系。",
+      "meaning_cn": "筛选序列变体时，可先看游离态与结合态的关键亚胺峰能否复现，再用 NOE 看接触关系是否保留。保留结合指纹不能直接证明亲和力明显提高；文中的量热结果只显示有限改善，也不等于已经确定复合物的完整三维结构。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.72031",
+      "doi": "10.1002/chem.72031",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works?query.bibliographic=From+Binding+Readout+to+Molecular+Recognition%3A+NMR%E2%80%90Guided+Optimization+of+a+Testosterone+Aptamer&rows=3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-03",
+      "report_date": "2026-12-28",
+      "item_no": 3,
+      "title_cn": "三电极原位 ⁷Li NMR 分辨快充析锂与后续回嵌",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "battery"
+      ],
+      "instrument_component_ids": [
+        "resonator"
+      ],
+      "sample_systems": [
+        "快充电池",
+        "锂金属",
+        "石墨和硅负极含锂物种"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Sadighi 等将三电极电池与平行板谐振器结合，同步测量快充中的负极电位和原位 ⁷Li 谱。不同谱信号区分金属锂、硅合金中的锂和石墨嵌层中的锂。研究据此追踪析锂后金属锂信号的变化，区分可重新溶解并被负极吸收的一部分。",
+      "meaning_cn": "三电极给出负极电位，⁷Li 谱补充电位本身难以区分的锂物种。比较快充条件时可把两类数据在同一时间轴对齐；若要把信号强度换算成析锂比例，还需校准不同锂物种的响应，不能把峰面积直接当作容量损失。",
+      "publication_date": "2026-12-21",
+      "time_scope": "7d_extension",
+      "source": "ACS Energy Letters",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02977",
+      "doi": "10.1021/acsenergylett.6c02977",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acsenergylett.6c02977"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-04",
+      "report_date": "2026-12-28",
+      "item_no": 4,
+      "title_cn": "MAS NMR 区分 TIA-1 聚集体刚性核心与折叠结构域",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "TIA-1 聚集体",
+        "RRM123-Q44",
+        "Q44"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Pradhan 等用魔角旋转固体 NMR 比较两种 TIA-1 聚集体。在含三个 RNA 识别结构域的构建体中，质子驱动自旋扩散谱仅多出少量侧链相关峰；突变对照指向连接 RRM1 与 RRM2 的一段链在聚集态中被固定。INEPT 实验则表明识别结构域仍可保持折叠。",
+      "meaning_cn": "同一聚集体可同时含刚性和较灵活的部分。用刚性组分相关谱与 INEPT 谱对照，可区分两类信号；某个结构域在刚性谱里缺峰，不等于该区域未折叠。实验结果依赖具体构建体，不宜外推为全长蛋白在细胞中的结构。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Journal of Magnetic Resonance",
+      "url": "https://doi.org/10.1016/j.jmr.2026.108235",
+      "doi": "10.1016/j.jmr.2026.108235",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43241661&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-05",
+      "report_date": "2026-12-28",
+      "item_no": 5,
+      "title_cn": "砂岩受载时，用 T₂ 谱追踪孔隙与裂隙演化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "砂岩",
+        "渗压",
+        "孔隙与裂隙"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Shao 等在 0–3 MPa 渗压条件下，对砂岩加载过程做实时 NMR，并在破坏后做 CT 三维重建。T₂ 分布以短弛豫时间的组分为主，幅度变化与孔隙压密闭合、裂隙发展及破坏时贯通的阶段相符。研究还用多重分形指标描述 T₂ 分布的不均一程度。",
+      "meaning_cn": "若要区分压密与开裂，可同步对照载荷曲线和不同 T₂ 区间的幅度。T₂ 受表面弛豫和流体条件影响，不能未经校准就换算成孔径；破坏后 CT 可核对最终裂隙形态，不能当作加载期间每个时点的直接图像。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "Fractal and Fractional",
+      "url": "https://doi.org/10.3390/fractalfract0004768510",
+      "doi": "10.3390/fractalfract0004768510",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works?query.bibliographic=Pore-Fracture+Structure+Evolution+of+Sandstone+Under+Seepage+Pressure+Based+on+Real-Time+NMR+and+CT+3D+Reconstruction&rows=3"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-06",
+      "report_date": "2026-12-28",
+      "item_no": 6,
+      "title_cn": "EPR 联合淬灭对照检验钛材料的非自由基脱硫路径",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "羧基功能化钛材料",
+        "Ti–OOH",
+        "氧化脱硫"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等用 EPR、淬灭对照和紫外可见漫反射光谱，比较羧基功能化钛材料在氧化脱硫中的反应路径。三类证据共同支持一种非自由基解释：表面 Ti–OH 与氧化剂作用后形成 Ti–OOH 中间体，随后参与硫化物氧化。EPR 的作用是与其他方法一起约束自由基路径。",
+      "meaning_cn": "若要区分自由基与金属过氧中间体，可在同一反应条件下比较 EPR、淬灭效应和固体光谱。EPR 未检出自由基只能限定该条件下可观测的信号，不能单独证明自由基完全不存在，也不能靠一张谱直接给 Ti–OOH 定量。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Dalton Transactions",
+      "url": "https://doi.org/10.1039/d6dt02024k",
+      "doi": "10.1039/d6dt02024k",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43225961&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-07",
+      "report_date": "2026-12-28",
+      "item_no": 7,
+      "title_cn": "EPR 区分铜配位环境与取代基造成的氧化还原变化",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "8-羟基喹啉衍生物",
+        "Cu(II) 配合物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Enyedy 等比较 8-羟基喹啉及其衍生物的铜配合物。EPR 参数支持 Cu(II) 通过氮和去质子化的氧配位，且更换配体 5 位取代基后，各向同性和各向异性参数总体变化较小。与此相对，电化学测得的 Cu(II)/Cu(I) 电位随取代基而变。",
+      "meaning_cn": "做同系物对照时，可用 EPR 判断 Cu(II) 的配位环境是否随取代改变，再用伏安法单独量化氧化还原电位。相近的 EPR 参数并不意味着还原行为相同；Cu(I) 也不能用这组 Cu(II) 谱直接定量。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Bioinorganic Chemistry and Applications",
+      "url": "https://doi.org/10.1155/bca/4024510",
+      "doi": "10.1155/bca/4024510",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43236331&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-08",
+      "report_date": "2026-12-28",
+      "item_no": 8,
+      "title_cn": "用 ¹H、¹³C NMR 和晶体衍射核对环加成的异常产物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "取代环丁烯",
+        "钌催化环加成产物"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Trifonova 等分析钌催化环加成得到的环丁烯，发现乙酰氧基的位置与预期不同。研究用 ¹H、¹³C NMR 谱判定产物连接关系，语言模型参与谱学分析，随后用可结晶衍生物的 X 射线衍射独立验证结构；迁移路径则另外用计算解释。",
+      "meaning_cn": "面对几种元素组成相同的区域异构体，可先列出彼此可区分的氢、碳信号，再用独立证据核对候选结构。这里可结晶衍生物提供了验证；语言模型给出的解释不能代替峰归属，结构被确认也不代表迁移机理已经直接测到。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Beilstein Journal of Organic Chemistry",
+      "url": "https://www.beilstein-journals.org/bjoc/articles/22/157",
+      "doi": "10.3762/bjoc.22.157",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.3762/bjoc.22.157"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-09",
+      "report_date": "2026-12-28",
+      "item_no": 9,
+      "title_cn": "离体 ¹H–¹³C NMR 区分脑组织的酮体与乙酸代谢示踪",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multinuclear_nmr"
+      ],
+      "application_ids": [
+        "life_science"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "小鼠脑组织",
+        "¹³C 标记 β-羟丁酸与乙酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Vidyadharan 等用离体 ¹H–¹³C NMR 分析小鼠不同脑区的同位素示踪。与对照相比，模型小鼠海马和下丘脑把 β-羟丁酸标记传入谷氨酸 C4 和 GABA C2 的程度更高；乙酸来源的脑氨基酸标记未见同样变化。两种示踪底物给出了不同的代谢读数。",
+      "meaning_cn": "用同位素解释脑区代谢时，应保留底物、被标记碳位点和取样脑区三项信息，避免把整个样品的 ¹³C 增加当作同一条通路增强。这里的信号来自组织离体读数和小鼠模型，不能等同于人体活体波谱的直接测量。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Neurochemistry International",
+      "url": "https://doi.org/10.1016/j.neuint.2026.106312",
+      "doi": "10.1016/j.neuint.2026.106312",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43240867&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-28.html"
+    },
+    {
+      "item_id": "SF-20261228-10",
+      "report_date": "2026-12-28",
+      "item_no": 10,
+      "title_cn": "把可再分析的 NMR 谱数据随 PDF 保存",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "NMR 谱数据",
+        "论文补充材料",
+        "技术手册"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Olufayo 等提出把可再分析的 NMR 谱数据嵌入 PDF，针对的是论文补充材料只保留栅格谱图、读者难以重做积分或检查峰形的问题。同一份文档可同时提供用于阅读的谱图和用于复核的数据。该预印本提出的是保存方法，未比较不同阅读器的长期兼容性。",
+      "meaning_cn": "交付谱图时，可测试接收方是否能从文件取出数据，并在另一套软件中复核谱轴和积分。PDF 随附数据可减少图和数据分离的情况；仍宜独立归档，尤其在无法确认期刊平台会保留内嵌数据时。",
+      "publication_date": "2026-12-23",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15014830/v1",
+      "doi": "10.26434/chemrxiv.15014830/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15014830/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-28.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。采购专项登记22份，均未入选；核查采购意向、需求征集与市场调研、招采、变更、结果、废标和合同等阶段。复旦二次采购及中天合创招标已在此前期次报道；温州医科大学废标、遵义师范学院采购意向仍未取得正式原件。中国政府采购网及部分地方采购平台访问受限。",
+    "checked_at": "2026-12-28T05:59:39+08:00",
+    "registered_candidates": 22
+  }
+}

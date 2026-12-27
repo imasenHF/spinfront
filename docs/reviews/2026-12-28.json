@@ -96,7 +96,8 @@
       "institutions_preprints": "arXiv、ChemRxiv、期刊引用与中外机构；未用教材。",
       "vendors_and_events": "厂商与会议各自查官方页面和定向新闻索引；未核实同时满足窗口和独立技术信息的记录。",
       "procurement": "政府、全国交易、高校、聚合站、SAM.gov和CanadaBuys分别检索；中国政府采购网检索入口200但只给无可用记录的响应，不视作无公告。东方招标公开列表按方法词及编号、ZBLX26110548实际 FormNo 接口读取；对于跨期和未取到原件的阶段不重复刊出。"
-    }
+    },
+    "supplemental_source_recheck": "Entries 1–9: supplemental URLs returned 200 and a matching DOI. Entry 10: Crossref individual request read during review returned the original posted date, title, author and authority abstract; subsequent check of same endpoint was throttled (429)."
   },
   "selected_candidates": [
     {
@@ -361,7 +362,8 @@
         }
       },
       "decision": "selected",
-      "reason": "可核实来源和日期；谱学角色满足门槛。"
+      "reason": "可核实来源和日期；谱学角色满足门槛。",
+      "date_evidence_note": "Europe PMC electronicPublicationDate 2026-12-22 takes precedence over the year-only RSC Crossref issue date."
     },
     {
       "item_id": "SF-20261228-07",
@@ -447,7 +449,8 @@
         }
       },
       "decision": "selected",
-      "reason": "可核实来源和日期；谱学角色满足门槛。"
+      "reason": "可核实来源和日期；谱学角色满足门槛。",
+      "related_preprint_for_dedup": "10.26434/chemrxiv.15005600/v1 (same work, 2026-07-02; neither version occurs in historical content)"
     },
     {
       "item_id": "SF-20261228-09",
@@ -1724,10 +1727,25 @@
     "search": "pass",
     "procurement": "pass: seven tests",
     "archive": "pass: one test",
-    "parity": "pass: local homepage, issued cards, canonical JSON, archive search; procurement status in scope only; exact content, order, dates, tags and sources"
+    "parity": "pass: local homepage, issued cards, canonical JSON, archive search; procurement status in scope only; exact content, order, dates, tags and sources",
+    "public_verification": "pass: 5 endpoints returned HTTP 200; exact article text, date, ordering, classification and source links; procurement result appears only in scope; archive and search hold all ten cards."
   },
   "deployment": {
-    "status": "pending_commit"
+    "status": "published",
+    "content_commit": "3d4f08659fe185a5fea5eadc8e16f1f772cfdff4",
+    "actions_run": 52178485592,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/52178485592",
+    "build": "success",
+    "build_job_id": 161350058453,
+    "pages_deploy": "success",
+    "deploy_job_id": 161350322824,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-28/",
+    "archive_totals": {
+      "issues": 130,
+      "items": 1175
+    },
+    "verified_at": "2026-12-28T06:06:43+08:00"
   },
   "final_review_status": "approved"
 }

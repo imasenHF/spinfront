@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-29",
+  "scope_note": "截至 2026-12-29 06:00（北京时间），近24小时内能按具体时刻核实首发的合格资讯不足5条，已启动增强搜索，分查综合及专业期刊、预印本、机构、仪器软件、会议和中外采购。全库及最近7期查重，登记排除31条历史同 DOI 记录。本期10条：1条近24小时、9条近7天扩展。采购专项登记23份，核实新增1份、排除22份，采购汇总置于末条。中国政府采购网、部分地方采购网站和题录接口访问受限；未取得原件的公告未入选。",
+  "items": [
+    {
+      "item_id": "SF-20261229-01",
+      "report_date": "2026-12-29",
+      "item_no": 1,
+      "title_cn": "补齐三种晶型纤维素的固体 ¹³C 峰归属",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "纤维素 Iα",
+        "纤维素 Iβ",
+        "纤维素 II"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Brouwer 等把二维固体 ¹³C 相关谱与平面波密度泛函计算结合，补齐纤维素 Iα、Iβ 和 II 的峰归属。实验相关谱先辨认葡萄糖单元内各个碳位点，并把属于同一单元的峰分组；随后用计算位移比较两种候选对应关系，判断各组峰来自晶体中的哪一个不等价单元。",
+      "meaning_cn": "这一归属可用于比较晶型转换前后的谱峰变化，尤其适合已有二维相关谱、但不同单元的峰组尚未对应到晶体位点的样品。数据对应的是这三种晶型；若样品同时含有无定形组分或多种晶型，仍需单独验证重叠峰。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "Biomacromolecules",
+      "url": "https://doi.org/10.1021/acs.biomac.6c02670",
+      "doi": "10.1021/acs.biomac.6c02670",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.biomac.6c02670"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261229-02",
+      "report_date": "2026-12-29",
+      "item_no": 2,
+      "title_cn": "用独立异构体枚举复核简化后的 COSY、HMBC 相关图",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "multidimensional_nmr",
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "natural_products"
+      ],
+      "instrument_component_ids": [
+        "software"
+      ],
+      "sample_systems": [
+        "天然产物结构",
+        "COSY 与 HMBC 相关表",
+        "ChemDraw"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Gao 等在预印本中提出 nmr-cegar，用独立的结构枚举检查删减相关线后是否保留原始关联表允许的结构解。21 个天然产物算例中，18 例完成了全表枚举，简化图在相同约束下均未改变候选异构体集合；另 3 例触及 2,000 个异构体的枚举上限。",
+      "meaning_cn": "版面清楚并不能证明结构唯一。可先保留原始 COSY、HMBC 表，再用相同约束比较简化前后的全部候选；若全表枚举已触及上限，应把该样品标为未能穷尽，而不能把简化图当成结构确认。这是既有案例上的回溯验证。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15014945/v1",
+      "doi": "10.26434/chemrxiv.15014945/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15014945/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "preprint"
+    },
+    {
+      "item_id": "SF-20261229-03",
+      "report_date": "2026-12-29",
+      "item_no": 3,
+      "title_cn": "94 GHz 脉冲 EPR 在 Gd³⁺ 多能级体系中重分配布居",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "稀释分子 Gd³⁺ 配合物",
+        "S = 7/2"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Subramanya 等在预印本中用 94 GHz 脉冲 EPR 控制稀释 Gd³⁺ 配合物的 S = 7/2 自旋布居。靠近魔角时，多个跃迁落入 1 GHz 瞬时带宽；选择性烧孔可追踪相邻能级间转移，扫频脉冲则同时重分配多个能级的布居。中心跃迁强度最高增强 13.5 倍。",
+      "meaning_cn": "比较不同脉冲方案时，先核对该取向下的跃迁频率是否都在仪器的有效带宽内，再用 Rabi 振荡或相位记忆时间测量判断可控制的状态。13.5 倍指中心跃迁信号的最大增强，不能直接当作所有跃迁或仪器本底灵敏度的提升。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-12189199/v1",
+      "doi": "10.21203/rs.3.rs-12189199/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3APPR1400825&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "preprint"
+    },
+    {
+      "item_id": "SF-20261229-04",
+      "report_date": "2026-12-29",
+      "item_no": 4,
+      "title_cn": "用时间分辨 EPR 比较重原子取代后的三重态自旋选择性",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "time_resolved_epr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "BODIPY 及其衍生物",
+        "Se、I、Br 取代"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Zhang 等比较硒、碘和溴取代的 BODIPY 类分子。时间分辨 EPR 显示，硒取代 BODIPY 的系间窜越自旋选择性不同于典型重原子效应。光谱动力学还显示，部分含硒分子的系间窜越产率随溶剂极性变化，样品中观测到约 8%–74% 的区间。",
+      "meaning_cn": "筛选三重态敏化剂时，可用瞬态 EPR 比较自旋子能级的布居偏好，再用独立的光谱动力学估算产率和寿命。EPR 极化线形不能直接换算成总三重态产率，溶剂或聚合物膜的环境也应分开比较。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.72041",
+      "doi": "10.1002/chem.72041",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43242070&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "early_access"
+    },
+    {
+      "item_id": "SF-20261229-05",
+      "report_date": "2026-12-29",
+      "item_no": 5,
+      "title_cn": "自旋捕获 EPR 检验等离子体水界面的 PFOA 转化路径",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "environment"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "全氟辛酸",
+        "等离子体水界面",
+        "活性氧信号"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Vanlalhmingmawia 等结合 EPR 自旋捕获、清除对照和计算，研究等离子体水界面上的全氟辛酸转化。除羟基和其他活性氧相关信号外，研究记录到一个六线信号，并将其与水自由基阳离子联系起来。作者据此提出：该物种可能启动转化，羟基自由基参与后续反应。",
+      "meaning_cn": "多种活性信号可能在同一谱图出现。复核六线信号的归属时，可结合空白、清除对照与产物分析，分别判断哪些组分被捕获、哪些与转化步骤相符；出现六线信号不等于已证明水自由基阳离子是唯一的起始氧化剂。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry A",
+      "url": "https://doi.org/10.1021/acs.jpca.6c07329",
+      "doi": "10.1021/acs.jpca.6c07329",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43240059&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261229-06",
+      "report_date": "2026-12-29",
+      "item_no": 6,
+      "title_cn": "在线 T₂ 谱比较页岩中不同压力下的 CO₂ 驱替",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "鄂尔多斯盆地页岩",
+        "CO₂",
+        "含油纳米孔"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Yuan 等用在线 NMR 和分子动力学比较页岩中 CO₂ 注入后的传质。初始谱中 T₂ 小于 1 ms 的面积占 61.5%；在报告的压力条件下，总 T₂ 谱面积衰减从 10 MPa 时的 8.7% 增至 25 MPa 时的 23.5%。团队用模拟另行分析了表面竞争吸附。",
+      "meaning_cn": "看短 T₂ 组分变化时，应同时对照总谱面积和空白条件，避免把弛豫性质改变直接解释成采出量或孔径改变。文中的表观采收率来自特定岩样和 NMR 读数，外推到其他岩样前，需核对表面弛豫及流体条件。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "Advances in Nano Research",
+      "url": "https://doi.org/10.12989/anr.2026.21.6.06",
+      "doi": "10.12989/anr.2026.21.6.06",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.12989/anr.2026.21.6.06"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261229-07",
+      "report_date": "2026-12-29",
+      "item_no": 7,
+      "title_cn": "EPR 联合 XPS 比较 MoO₃ 气敏纳米片的氧空位",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "defect_epr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "MoO₃ 纳米片",
+        "胺类蒸气",
+        "氧空位"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chen 等比较三种 MoO₃ 气敏层。EPR 与 X 射线光电子谱共同支持其中一种垂直纳米片的氧空位更多；这组气敏层对五种结构相近的胺响应更强，响应差别也更大，但三种气敏层对各胺的响应顺序相同。作者还用红外和计算分析吸附与界面电荷转移。",
+      "meaning_cn": "比较不同制备批次时，可先用 EPR 与 XPS 检查缺陷，再用同一组分析物测响应。缺陷信号增强可作为材料变化的证据，但不能单独把性能差异归因于氧空位；纳米片取向和气体扩散路径也同时变化。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Analytical Chemistry",
+      "url": "https://doi.org/10.1021/acs.analchem.6c02012",
+      "doi": "10.1021/acs.analchem.6c02012",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43237151&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261229-08",
+      "report_date": "2026-12-29",
+      "item_no": 8,
+      "title_cn": "EPR 与淬灭实验区分磁性生物炭降解双氯芬酸的反应路径",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "environmental_catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "磁性污泥生物炭",
+        "过硫酸盐",
+        "双氯芬酸"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Chi 等用 EPR、淬灭实验和材料表征研究磁性生物炭活化过硫酸盐后去除双氯芬酸的路径。结果支持自由基和非自由基过程均有贡献，涉及硫酸根自由基、羟基自由基及单线态氧等物种。在作者测试的共存阴离子中，磷酸二氢根造成的抑制最强。",
+      "meaning_cn": "比较不同水样时，可同时记录 EPR 信号、目标物去除及磷酸盐等水质条件。淬灭和 EPR 提供的是各路径是否可能参与的证据，不能从峰高直接算出反应比例；目标物减少也不能单独证明已完全矿化。",
+      "publication_date": "2026-12-22",
+      "time_scope": "7d_extension",
+      "source": "RSC Advances",
+      "url": "https://doi.org/10.1039/d6ra11794e",
+      "doi": "10.1039/d6ra11794e",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43230030&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "published"
+    },
+    {
+      "item_id": "SF-20261229-09",
+      "report_date": "2026-12-29",
+      "item_no": 9,
+      "title_cn": "用 TEMP 探针 EPR 复核 808 nm 照射下聚合物颗粒的光化学响应",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_probe"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "共轭聚合物纳米颗粒",
+        "TEMP",
+        "808 nm 照射"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Khan 等研究共轭聚合物纳米颗粒在 808 nm 下的光热与光化学响应。团队将 TEMP 探针 EPR 与 DPBF 漂白对照使用，为照射产生反应性氧物种提供两类读数。温升和漂白变化也被分别记录，光化学证据与光热表现因此可以分开比较。",
+      "meaning_cn": "若要检验含光热效应的样品，可比较照光、避光及温度匹配的对照，并分别读出探针信号和温升。TEMP 探针响应支持有光诱导反应，但不能直接换算出单线态氧的绝对产率，也不能据实验室检测推断临床疗效。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Journal of Materials Chemistry B",
+      "url": "https://doi.org/10.1039/d6tb02434c",
+      "doi": "10.1039/d6tb02434c",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43237511&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html",
+      "publication_status": "early_access"
+    },
+    {
+      "item_id": "SF-20261229-10",
+      "report_date": "2026-12-29",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "600 MHz 液体核磁共振波谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "上海交通大学桐乡高等研究院于 2026 年 12 月 28 日发布第二轮国际公开招标公告（项目编号 0773-2641SHHW0067），采购 1 套 600 MHz 液体核磁共振波谱仪，公告列磁场强度为 14 T，预算和最高限价均为 1,200 万元；投标及开标时间为 2027 年 1 月 19 日 09:30（北京时间）。",
+      "meaning_cn": "本轮为重新招标，投标截止时间不沿用前一轮。公告明确列出数量、14 T 磁场条款及预算上限，其余配置以本轮招标文件为准。",
+      "publication_date": "2026-12-28",
+      "time_scope": "24h",
+      "source": "上海交通大学桐乡高等研究院｜600 MHz 液体核磁重新招标",
+      "url": "https://www.ebnew.com/businessShow/711274293.html",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "report_file": "SpinFront_2026-12-29.html"
+    }
+  ]
+}

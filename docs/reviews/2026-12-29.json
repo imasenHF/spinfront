@@ -117,7 +117,8 @@
       ],
       "content_routes": "分别核对综合重点出版商、专业期刊、预印本、国内/海外机构、厂商产品软件及会议。定向方法词涵盖液态、固体、低场与TD、谱图处理、CW/脉冲/快速扫场/时间分辨 EPR、工况以及部件。首发确认后再入选；未取得厂商或会议独立新事件。",
       "procurement_routes": "中国政府采购网、全国公共资源交易平台、高校、行业发布平台、SAM.gov、CanadaBuys 和 TED；东方招标官方列表及公开详情按实际返回 FormNo 核查；动态空白不作无公告判断。聚合来源只用于线索和交叉核对。"
-    }
+    },
+    "targeted_verification": "9 条研究补证链接均 HTTP 200，分别核对到匹配的 DOI、作者及电子发表或首版日期；采购公告和发布平台索引 HTTP 200。"
   },
   "selected_candidates": [
     {
@@ -1728,10 +1729,25 @@
     "search": "pass",
     "procurement": "pass: 7 tests",
     "archive": "pass: 1 test",
-    "parity": "pass: local HTML/screen/JSON exact story order, summaries, commentary, dates, tags and sources; procurement is last; archive/home/search current"
+    "parity": "pass: local HTML/screen/JSON exact story order, summaries, commentary, dates, tags and sources; procurement is last; archive/home/search current",
+    "public_verification": "pass: five HTTP 200 endpoints; exact text, dates, tags, sources, card order and totals, with 1 procurement notice in last card."
   },
   "deployment": {
-    "status": "pending_commit"
+    "status": "published",
+    "content_commit": "b47fa776087e62f86460f76043e501a766b5ecd4",
+    "actions_run": 52395446224,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/52395446224",
+    "build": "success",
+    "build_job_id": 162070347238,
+    "pages_deploy": "success",
+    "deploy_job_id": 162070681218,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-29/",
+    "archive_totals": {
+      "issues": 131,
+      "items": 1185
+    },
+    "verified_at": "2026-12-29T06:06:39+08:00"
   },
   "final_review_status": "approved"
 }

@@ -1,0 +1,451 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-30",
+  "scope_note": "截至 2026-12-30 05:59（北京时间），可按具体时刻确认首发的近24小时资讯不足5条，已启动增强搜索，分查综合与专业期刊、预印本、机构、仪器软件、会议和中外采购；与全库及最近7期查重，登记排除24条历史同 DOI 记录。本期10条，1条近24小时、9条近7天扩展。本期未检索到新增已核实公告。采购专项登记26份、均未入选，覆盖意向、需求、招采、变更、结果、废标及合同。莆田学院采购结果、云南大学低温探头合同和云南中医药大学设备意向仅取得转载或索引，未取得官方结果或合同原件；福建、云南部分官方采购入口受限。",
+  "items": [
+    {
+      "item_id": "SF-20261230-01",
+      "report_date": "2026-12-30",
+      "item_no": 1,
+      "title_cn": "SPARKLE NMR 从拥挤、展宽的谱中读出目标化合物",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "复杂混合物",
+        "生物组织",
+        "原位电化学体系"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Cui 等提出 SPARKLE NMR，在测量前选定目标化合物，再用自旋回波框架重聚磁化并获取同相谱信号。即使磁场不均匀使常规谱峰展宽，或峰被混合物谱线遮盖，该方法仍能获得目标信号。作者在组织样品、小型水生生物和原位电化学体系中展示了应用。",
+      "meaning_cn": "适合先明确要追踪的分子，再比较复杂基质中能否保留可辨峰。验证时可用空白及加标样品检查选择性，并将目标谱峰与常规谱对照；目标信号变清楚，不能据此认定未知组分已被识别，定量也需单独校准。",
+      "publication_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "source": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.79437",
+      "doi": "10.1002/advs.79437",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://api.crossref.org/works/10.1002/advs.79437"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-02",
+      "report_date": "2026-12-30",
+      "item_no": 2,
+      "title_cn": "液态与冻结基质中，四重态自旋极化寿命的排序反转",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [
+        "time_resolved_epr"
+      ],
+      "application_ids": [
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "苝二酰亚胺–氮氧自由基二联体",
+        "光生四重态"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ando 等在预印本中用时间分辨和脉冲 EPR 比较三种苝二酰亚胺–氮氧自由基二联体。295 K 流动溶液中，强耦合分子的初始发射极化寿命最长，为 0.34 μs；80 K 冻结溶液中，表观四重态极化衰减时间排序反转，中等耦合分子达到 29.10 μs。",
+      "meaning_cn": "若要为溶液和冻结样品选择同一自旋探针，应在两种环境中分别测极化寿命及相位记忆时间。初始发射极化与冻结条件下的表观衰减是不同读数，不能把两者的数值直接视作同一个弛豫常数。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15015086/v1",
+      "doi": "10.26434/chemrxiv.15015086/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15015086/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-03",
+      "report_date": "2026-12-30",
+      "item_no": 3,
+      "title_cn": "用 ¹H DOSY 和葡聚糖标准估算马尾藻多糖分子量",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "dosy"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "马尾藻多糖",
+        "葡聚糖分子量标准"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ma 等用 ¹H DOSY 测量马尾藻多糖的扩散系数，用一系列已知分子量的葡聚糖，建立扩散系数对数与分子量对数的校准关系，据此估算多糖的重均分子量。研究还比较了脉冲序列、采集参数和样品浓度对校准曲线的影响。",
+      "meaning_cn": "做多糖分子量比较时，可让标准和样品在相同溶剂、温度及可比浓度下测扩散。扩散系数还受分子构象和聚集影响；若未知样与葡聚糖的水动力行为差异较大，应使用匹配的标准或用凝胶渗透色谱核对。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Talanta",
+      "url": "https://doi.org/10.1016/j.talanta.2026.131155",
+      "doi": "10.1016/j.talanta.2026.131155",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43243729&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-04",
+      "report_date": "2026-12-30",
+      "item_no": 4,
+      "title_cn": "缺陷 EPR 比较多阳离子萤石型燃料电池氧化物",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "defect_epr"
+      ],
+      "application_ids": [
+        "fuel_cell"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "多阳离子铈基萤石氧化物",
+        "固体氧化物燃料电池"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Ali 等用 EPR、拉曼、XPS 和程序升温还原比较两种铈基萤石氧化物。引入钼和钐的多阳离子样品呈现更强的缺陷相关顺磁信号，其他表征也显示氧环境更不均一、可还原性更强。计算另行给出氧空位形成能及迁移势垒下降的结果。",
+      "meaning_cn": "比较高熵氧化物的谱强时，可在相同测量条件下对照信号和样品量，再与 XPS 或还原实验核对。更强的缺陷相关谱支持局部顺磁环境发生变化；EPR 峰高本身不能直接换算氧空位总量，也不给出迁移势垒。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.77427",
+      "doi": "10.1002/smll.77427",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43244941&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-05",
+      "report_date": "2026-12-30",
+      "item_no": 5,
+      "title_cn": "EPR 帮助区分芴衍生物光解中的自由基阳离子和三重态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氨基取代芴醇",
+        "自由基阳离子",
+        "三重态"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Santra 等比较芴衍生物在含氧及氩气环境中的光解。含氧时，一些样品形成持续超过一分钟的近红外吸收物种，EPR、化学氧化和光谱电化学支持将其归属为自由基阳离子；氩气下观察到的三重态，则由瞬态吸收配合其他证据归属。",
+      "meaning_cn": "研究光解中间体时，先按气氛对照近红外吸收与 EPR，再看两种信号是否同步出现。一个气氛下的自由基证据不宜移用于另一个气氛下的三重态；瞬态吸收中的寿命也不等同于 EPR 自旋弛豫时间。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry A",
+      "url": "https://doi.org/10.1021/acs.jpca.6c07727",
+      "doi": "10.1021/acs.jpca.6c07727",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43244441&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-06",
+      "report_date": "2026-12-30",
+      "item_no": 6,
+      "title_cn": "三轴加载下用低场 NMR 追踪煤样的孔裂隙变化",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "relaxometry"
+      ],
+      "application_ids": [
+        "geoscience_flow"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "煤样",
+        "围压和轴向加载",
+        "孔隙与裂隙"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Tian 等在 5、10 和 20 MPa 围压下改变轴压与围压的比值，用低场 NMR 分析煤样不同尺度孔裂隙的变化。总孔隙度随加载先快速降低、随后略有回升。作者判断，低围压下不同孔径区间的响应更明显，高围压下以压缩和闭合为主。",
+      "meaning_cn": "解释载荷下的谱变化时，可先比较不同弛豫区间随加载的变化，并和总谱面积及载荷记录交叉核对。弛豫区间和孔径的对应受表面弛豫影响，不能直接把另一种煤样的分段阈值搬用到本样品。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "Fractal and Fractional",
+      "url": "https://doi.org/10.3390/fractalfract0004765345",
+      "doi": "10.3390/fractalfract0004765345",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://api.crossref.org/works/10.3390/fractalfract0004765345"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-07",
+      "report_date": "2026-12-30",
+      "item_no": 7,
+      "title_cn": "用 ¹³C 化学位移比较两类氯代醌亚胺的取代基效应",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "氯代醌亚胺",
+        "N-芳硫基与 N-芳磺酰基"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Avdeenko 等测量两类氯代醌亚胺的 ¹³C 谱，比较芳环对位给电子和吸电子取代基如何改变醌式核心的碳峰位。两类化合物的核心峰位变化方向和范围相近。作者将与未氯代体系的差异联系到局部几何结构，尤其是 C=N–S 键角可能改变。",
+      "meaning_cn": "比较取代基系列时，应逐个跟踪同一碳位点，避免把整个谱区的漂移混为一个电子效应。化学位移可检验同系列的趋势；若要确认键角改变，还需晶体结构或计算等独立证据。",
+      "publication_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "source": "Odesa National University Herald. Chemistry",
+      "url": "https://doi.org/10.18524/2304-0947.2026.2(92).383650",
+      "doi": "10.18524/2304-0947.2026.2(92).383650",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://api.crossref.org/works/10.18524/2304-0947.2026.2(92).383650"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-08",
+      "report_date": "2026-12-30",
+      "item_no": 8,
+      "title_cn": "硼铝镁石单晶 ¹¹B、²⁷Al NMR 的张量分析公式更正",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "硼铝镁石 MgAlBO₄ 单晶",
+        "四极相互作用张量"
+      ],
+      "information_type": "research_integrity",
+      "summary_cn": "Steinadler 等发布勘误，修正硼铝镁石单晶 ¹¹B、²⁷Al NMR 晶体位点归属研究的两个公式：正文式（13）删去多出的因子 F，附录式（A4）补全括号以明确整体乘法。作者说明科学结论不变，原文也已更新。",
+      "meaning_cn": "若按原文把角度依赖的频率变化写成拟合脚本，应分别检查正文和附录：两处公式对 F 的处理不同。用修正后的表达式复算旧结果时，先对照同一晶体取向及对称操作，再判断已有参数是否受代码实现影响。",
+      "publication_date": "2026-12-29",
+      "time_scope": "24h",
+      "source": "Crystals",
+      "url": "https://www.mdpi.com/2073-4352/17/1/15",
+      "doi": "10.3390/cryst0004773966",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://api.crossref.org/works/10.3390/cryst0004773966"
+        },
+        {
+          "name": "出版商版本时间",
+          "url": "https://www.mdpi.com/2073-4352/17/1/15/notes"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-09",
+      "report_date": "2026-12-30",
+      "item_no": 9,
+      "title_cn": "用 DMPO 和 TEMP 对照检查磁铁矿体系中的氧化物种",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spin_trapping"
+      ],
+      "application_ids": [
+        "environmental_catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "磁铁矿",
+        "过一硫酸盐",
+        "卡马西平"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Huang 等在预印本中结合 EPR 和清除实验，研究磁铁矿体系去除卡马西平时的反应物种。正文报告归属于 DMPO–OH 和 DMPO–SO₄ 加合物的信号，支持自由基反应；TEMP 衍生三重峰随时间增强，与清除实验一起支持单线态氧可能参与。",
+      "meaning_cn": "在同一体系内应分开比较 DMPO 加合物和 TEMP 响应，并对照无催化剂、无氧化剂及清除剂条件。不同探针的响应不能直接比较贡献大小；TEMP 衍生信号和目标物下降也不足以独立定量单线态氧。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Research Square",
+      "url": "https://www.researchsquare.com/article/rs-11722384/v1",
+      "doi": "10.21203/rs.3.rs-11722384/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3APPR1402288&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-30.html"
+    },
+    {
+      "item_id": "SF-20261230-10",
+      "report_date": "2026-12-30",
+      "item_no": 10,
+      "title_cn": "膜蛋白 NMR 专题梳理样品环境和读出方式",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr",
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "mas",
+        "dnp"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "膜蛋白",
+        "仿膜体系",
+        "重构高密度脂蛋白"
+      ],
+      "information_type": "news_feature",
+      "summary_cn": "Chou 等在专题导读中梳理膜蛋白及其相互作用的 NMR 测量，区分溶液态谱、魔角旋转固体谱和取向样品测量，也讨论动态核极化如何补充灵敏度。导读以重构高密度脂蛋白为例，说明 HSQC 的构象读数如何与独立的受体结合测量互相补充；导读本身未报告新实验。",
+      "meaning_cn": "选择仿膜体系时，应先明确要看局部构象、结构动力学还是受体结合，因为三类问题对应的读数不同。HSQC 谱变化可表明蛋白局部环境改变，但不能单独量化受体亲和力；导读所述案例使用了独立的结合测量。",
+      "publication_date": "2026-12-25",
+      "time_scope": "7d_extension",
+      "source": "Health and Metabolism",
+      "url": "https://www.sciltp.com/journals/hm/articles/2612005865",
+      "doi": "10.53941/hm.2026.100034",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及原文核验",
+          "url": "https://api.crossref.org/works/10.53941/hm.2026.100034"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-30",
+      "last_updated": "2026-12-30",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-30.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。采购专项登记26份、均未入选，覆盖意向、需求、招采、变更、结果、废标及合同。莆田学院采购结果、云南大学低温探头合同和云南中医药大学设备意向仅取得转载或索引，未取得官方结果或合同原件；福建、云南部分官方采购入口受限。",
+    "checked_at": "2026-12-30T05:59:31+08:00",
+    "registered_candidates": 26
+  }
+}

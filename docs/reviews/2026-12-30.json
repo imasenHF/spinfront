@@ -128,7 +128,8 @@
       ],
       "content_routes": "综合与专业期刊、预印本、中外机构、厂商软件、会议分别检索；方法词分别覆盖液体、固体与MAS/DNP、低场与TD、谱处理、CW/脉冲/快扫/时间分辨EPR、工况/电化学与硬件。厂商和会议未确认独立新增事项。",
       "procurement": "回扫发布阶段及历史项目；中国政府采购网搜索和东方招标公开列表及 FormNo 正文均尝试。福建政府采购403，电子交易公开列表503，云南政府采购入口503；不把不可访问记作无公告。"
-    }
+    },
+    "procurement_source_limit": "莆田核实到署名代理机构的公开转载和旧招标官方链接，未取得本阶段官方原件；福建电子交易五个公开入口均503。云南大学仅取得当前合同索引，未用旧中标金额代替合同。"
   },
   "selected_candidates": [
     {
@@ -1702,10 +1703,25 @@
     "search": "pass",
     "procurement": "pass: 7 tests",
     "archive": "pass: 1 test",
-    "parity": "pass: local HTML/screen/JSON exact story order, summaries, commentary, dates, tags and sources; procurement scope only; archive/home/search current"
+    "parity": "pass: local HTML/screen/JSON exact story order, summaries, commentary, dates, tags and sources; procurement scope only; archive/home/search current",
+    "public_verification": "pass: five endpoints returned HTTP 200; exact article order, dates, summaries, commentary, tags and URLs. No procurement card; notice only in scope. Daily JSON, archive and search index match."
   },
   "deployment": {
-    "status": "pending_commit"
+    "status": "published",
+    "content_commit": "e1ae7b2ba7fa339cee7d119b7fdba24f3ec92eea",
+    "actions_run": 52623983483,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/52623983483",
+    "build": "success",
+    "build_job_id": 162845322002,
+    "pages_deploy": "success",
+    "deploy_job_id": 162845466860,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-30/",
+    "archive_totals": {
+      "issues": 132,
+      "items": 1195
+    },
+    "verified_at": "2026-12-30T06:07:23+08:00"
   },
   "final_review_status": "approved"
 }

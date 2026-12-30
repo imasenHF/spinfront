@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2026-12-31",
+  "scope_note": "截至 2026-12-31 06:00（北京时间），可按具体时刻核实首发的近24小时资讯不足5条，已启动增强搜索，分查综合及专业期刊、预印本、机构、仪器软件、会议和中外采购。对照全库及最近7期，登记排除30条历史同 DOI 记录。本期10条，均为近7天扩展。本期未检索到新增已核实公告。采购专项登记28份，覆盖意向、需求、招采、变更、结果、废标及合同。北方华锦询价仅取得转载索引，官方询价入口和公开列表接口未返回原件；南京土壤研究所低场核磁为既有招标，12月30日是开标日，未检得可核实的新结果。福建、云南部分官方采购入口仍受限。",
+  "items": [
+    {
+      "item_id": "SF-20261231-01",
+      "report_date": "2026-12-31",
+      "item_no": 1,
+      "title_cn": "100 kHz MAS 提升膜蛋白的 ¹⁹F 位点分辨率",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "fast_mas",
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "脂质双层",
+        "5-氟色氨酸标记的蛋白视紫红质"
+      ],
+      "summary_cn": "Seidl 等将含 5-氟色氨酸标记的蛋白视紫红质重构到脂质双层中。把魔角旋转速度提高到 100 kHz 后，¹⁹F 谱的分辨率明显改善，10 个色氨酸信号中有 9 个得到归属。团队结合计算位移，进一步比较不同位点随 pH 的变化及构象交换。",
+      "meaning_cn": "在膜环境中筛选标记位点时，可先看加快 MAS 后哪些峰真正被分开，再用化学位移及计算结果核对归属。这里的分辨率提升针对该标记体系；不能直接假定其他膜蛋白在 100 kHz 下也能获得同等覆盖率。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c15134",
+      "doi": "10.1021/jacs.6c15134",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://pubs.acs.org/toc/jacsat/0/0?in_more_asap_flag=y"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-02",
+      "report_date": "2026-12-31",
+      "item_no": 2,
+      "title_cn": "在光学腔内用原位 NMR 直接测反应动力学",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "Fabry–Perot 光学腔",
+        "异氰酸酯醇解"
+      ],
+      "summary_cn": "Bascil 等建立了在 Fabry–Perot 光学腔内直接记录反应过程的原位 NMR 方法，处理金镜导致的磁场不均匀后，取得可用于测定动力学的时间序列。用该方法复测一项醇解反应时，作者未观察到先前报道的速率改变，并追踪到一种具有催化活性的副产物。",
+      "meaning_cn": "比较腔内外反应时，可把底物、产物及副产物的信号放在同一时间轴上，以判断光学信号变化是否伴随化学转化。这个阴性速率结果限于所测反应与腔条件；副产物和磁场均匀性都应分别检查。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c22374",
+      "doi": "10.1021/jacs.6c22374",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/jacs.6c22374"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-03",
+      "report_date": "2026-12-31",
+      "item_no": 3,
+      "title_cn": "用既有回波数据重建相敏 J 分辨谱和 Pure Shift 谱",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr",
+        "pure_shift",
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "蔗糖",
+        "啤酒",
+        "常规 J 分辨时域数据"
+      ],
+      "summary_cn": "Jahangiri 等在预印本中从常规 J 分辨实验的复数时域数据重建相敏二维谱，并通过倾斜和投影得到 Pure Shift 谱。蔗糖、啤酒及模拟数据表明，使用通用模拟信号训练的网络可恢复强耦合下的正、负谱成分，并在重叠谱区较好地保持相对积分。",
+      "meaning_cn": "如果历史数据仍保留复数回波，可先做小规模重建，检查弱峰、正负相位和相对积分是否与参考谱相符。该工作并未证明只有幅度谱的存档可以恢复相位，也不能把相对积分保持直接视作绝对定量验证。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15015210/v1",
+      "doi": "10.26434/chemrxiv.15015210/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15015210/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-04",
+      "report_date": "2026-12-31",
+      "item_no": 4,
+      "title_cn": "用 THz-EPR 直接约束高自旋 Fe(II) 的零场分裂",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "高自旋 Fe(II)",
+        "三齿 Jäger 型配体"
+      ],
+      "summary_cn": "Beyer 等用频域傅里叶变换 THz-EPR 测量五种 S = 2 的 Fe(II) 配合物，由零场跃迁能量求取 D 和 E，并确定其中三种的 D 符号。酯配位样品的 |D| 为 7.5–7.9 cm⁻¹，高于其余样品的 6.2–6.8 cm⁻¹；两类多参考计算均高估了零场分裂。",
+      "meaning_cn": "若用磁化率或磁化曲线拟合高自旋 Fe(II)，可先用直接观测的跃迁能量约束 D 和 E，减少参数互相补偿。未能确定符号的配合物应保留不确定性；计算重现配体序列趋势，也不代表它给出了准确的分裂大小。",
+      "publication_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c05209",
+      "doi": "10.1021/acs.inorgchem.6c05209",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.inorgchem.6c05209"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-05",
+      "report_date": "2026-12-31",
+      "item_no": 5,
+      "title_cn": "聚丙烯腈热处理后，EPR 自旋数与电导率并不同步",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "热处理聚丙烯腈",
+        "导电微区"
+      ],
+      "summary_cn": "Ismailov 等将 EPR 与电导测量结合，比较不同热处理温度的聚丙烯腈。顺磁中心浓度先上升，在 600–700 °C 附近趋稳，随后下降，而电导率继续上升。谱线由偏高斯变为偏洛伦兹，并逐渐不易饱和；作者据此提出顺磁中心聚集并形成交换耦合的解释。",
+      "meaning_cn": "工艺对照可同时保留自旋定量、线形、电导和微波功率响应，以区分中心数量变化与交换展窄。谱线变得更接近洛伦兹型可以支持耦合机制变化，但不能单独证明微区已经连成连续导电网络。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "International Journal of Energy and Applied Sciences",
+      "url": "https://doi.org/10.47526/3137-1612.23",
+      "doi": "10.47526/3137-1612.23",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.47526/3137-1612.23"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "published",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-06",
+      "report_date": "2026-12-31",
+      "item_no": 6,
+      "title_cn": "用同一组 ¹H NMR 数据比较 PCA 前处理",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "¹H NMR 教学数据集",
+        "PCA"
+      ],
+      "summary_cn": "Borges 等设计研究生实验，用已发表的 ¹H NMR 数据比较不同预处理对主成分分析的影响。某些数据集上，谱段分箱或标准正态变量变换得到的类别分离比概率商归一化更明显。课程同时比较得分图和载荷图，帮助学生判断哪些谱段贡献了分离。",
+      "meaning_cn": "做组间比较时，宜在同一数据、副本分组和验证规则下对照多种前处理。得分图分得更开并不等于能在新样本中稳定复现，更不能代替载荷归属；须检查分箱是否合并了重叠峰或掩盖了小位移。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "Journal of Chemical Education",
+      "url": "https://doi.org/10.1021/acs.jchemed.6c01486",
+      "doi": "10.1021/acs.jchemed.6c01486",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.1021/acs.jchemed.6c01486"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-07",
+      "report_date": "2026-12-31",
+      "item_no": 7,
+      "title_cn": "¹³C 线宽不足以确认氰基 Bullvalene 的未观测交换支路",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "氰基 Bullvalene",
+        "多位点构象交换",
+        "¹³C 线宽"
+      ],
+      "summary_cn": "Brizius 等在预印本中复查氰基 Bullvalene 的 ¹³C 线宽数据。用文献图中约 19 个线宽读数拟合时，无额外支路和有 1% 额外支路都能给出近似预测，两者最大差约 0.054 Hz。作者提出用更直接的选择性磁化转移实验检验这条支路。",
+      "meaning_cn": "如果只用峰宽识别多位点交换，可先测试不同模型能否在误差内给出相同曲线。拟合良好并不足以证明某一个小支路存在；预印本提出的额外磁化转移检验尚不能当作该支路已经被实验观测。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15015178/v1",
+      "doi": "10.26434/chemrxiv.15015178/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15015178/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-08",
+      "report_date": "2026-12-31",
+      "item_no": 8,
+      "title_cn": "先核对基线，再评价 NMR 结构解析模型的峰间关联",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [
+        "spectral_processing"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "NMR 结构解析",
+        "NMRTrans",
+        "候选结构排序"
+      ],
+      "summary_cn": "Wang 等在预印本中复核 NMRTrans 的峰间注意力评估，发现公开实现的填充遮罩改变了对照结果。修复并重新训练基线后，受测峰间关联方法作为单模型未显示稳定优势；模型组合后的改善主要来自重新给候选结构排序，而非扩大候选搜索本身。",
+      "meaning_cn": "比较自动解谱工具时，应固定数据、训练预算与候选筛选规则，再分别报告单模型和集成的结果。若只看到集成后的首选命中率，无法区分优势来自谱峰关系建模，还是来自候选重排和过滤。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "ChemRxiv",
+      "url": "https://doi.org/10.26434/chemrxiv.15015220/v1",
+      "doi": "10.26434/chemrxiv.15015220/v1",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://api.crossref.org/works/10.26434/chemrxiv.15015220/v1"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "preprint",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-09",
+      "report_date": "2026-12-31",
+      "item_no": 9,
+      "title_cn": "光照 EPR 比较层状分子材料中的光生电荷",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "photocatalysis"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "萘二酰亚胺和芘",
+        "给受体层状组装",
+        "CO₂ 光还原"
+      ],
+      "summary_cn": "Zhong 等改变芘与萘二酰亚胺主体的比例，获得不同的层状堆积方式。1:1 样品同时含给受体电荷转移亚层和主体 π 堆积亚层，并在所比较样品中表现出最高的 CO₂ 光还原活性。光照依赖的 EPR 与光物理数据为光生电荷利用的解释提供支持。",
+      "meaning_cn": "可在相同光照和样品量下比较不同层状组装体的 EPR 信号，再与独立的光还原读数对照。信号变化支持光生顺磁物种的差异；单独增加信号强度不能证明每个电荷都进入目标反应，也不能直接给出量子效率。",
+      "publication_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "source": "Chemistry – A European Journal",
+      "url": "https://doi.org/10.1002/chem.72048",
+      "doi": "10.1002/chem.72048",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43254783&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-31.html"
+    },
+    {
+      "item_id": "SF-20261231-10",
+      "report_date": "2026-12-31",
+      "item_no": 10,
+      "title_cn": "EPR 与淬灭对照追踪电芬顿处理纳米塑料时的氧化路径",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "environmental_catalysis"
+      ],
+      "instrument_component_ids": [],
+      "information_type": "paper",
+      "sample_systems": [
+        "聚苯乙烯纳米塑料",
+        "非晶催化剂",
+        "电芬顿"
+      ],
+      "summary_cn": "Song 等研究非晶催化剂在电芬顿体系中处理聚苯乙烯纳米塑料的作用。EPR 与淬灭实验表明，主要氧化路径由羟基自由基转向与单线态氧相关的非自由基过程。研究还分别报告了颗粒去除和总有机碳下降，后者用于评估矿化程度。",
+      "meaning_cn": "比较两种电芬顿体系时，应同时观察活性物种证据和总有机碳变化，而不是只看颗粒信号是否消失。EPR 与淬灭对照可支持路径变化，但若要定量不同物种的贡献，还需要校准探针响应并排除水质干扰。",
+      "publication_date": "2026-12-24",
+      "time_scope": "7d_extension",
+      "source": "Journal of Colloid and Interface Science",
+      "url": "https://doi.org/10.1016/j.jcis.2026.142265",
+      "doi": "10.1016/j.jcis.2026.142265",
+      "alternative_sources": [
+        {
+          "name": "作者、在线日期及摘要核验",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43250617&resultType=core&format=json"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "publication_status": "early_access",
+      "report_file": "SpinFront_2026-12-31.html"
+    }
+  ],
+  "procurement_status": {
+    "status": "no_verified_updates",
+    "title_cn": "采购与需求动态",
+    "summary_cn": "本期未检索到新增已核实公告。采购专项登记28份，覆盖意向、需求、招采、变更、结果、废标及合同。北方华锦询价仅取得转载索引，官方询价入口和公开列表接口未返回原件；南京土壤研究所低场核磁为既有招标，12月30日是开标日，未检得可核实的新结果。福建、云南部分官方采购入口仍受限。",
+    "checked_at": "2026-12-31T06:00:30+08:00",
+    "registered_candidates": 28
+  }
+}

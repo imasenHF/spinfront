@@ -131,7 +131,8 @@
       ],
       "content_routes": "专业及综合出版商、预印本、中外机构、厂商与会议分别查；扩展到液体与固体MAS/DNP、低场/TD、谱处理、CW/脉冲/快扫/时间分辨EPR、工况与部件；部分页面受限，旧设备页和无技术更新不计。",
       "procurement_routes": "回扫意向、需求、招采、变更、结果、废标、合同；中国政府采购网、全国平台、校方及国内外发布平台。东方招标按关键词及 FormNo 读取；北方华锦按真实门户公开查询接口补查并记录503。动态空白不当作无公告。"
-    }
+    },
+    "targeted_verification": "Seidl 由 ACS ASAP 与批量 Crossref 核验，Crossref 单 DOI 返回429；其余九条题录补查200。中国科学院南京土壤研究所的历史 ZBLX26120164 正文接口可读，未返回同项目新的结果表单。"
   },
   "selected_candidates": [
     {
@@ -1864,10 +1865,25 @@
     "search": "pass",
     "procurement": "pass: 7 tests",
     "archive": "pass: 1 test",
-    "parity": "pass: exact story order, summaries, commentary, dates, tags and sources; procurement scope only; home/archive/search current"
+    "parity": "pass: exact story order, summaries, commentary, dates, tags and sources; procurement scope only; home/archive/search current",
+    "public_verification": "pass: five HTTP 200 endpoints; exact article text, dates, tags, sources, order and totals; procurement only in scope; archive and search current"
   },
   "deployment": {
-    "status": "pending_commit"
+    "status": "published",
+    "content_commit": "a0ce24493f54362ad348c02567990b2f87ac795c",
+    "actions_run": 52849538869,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/52849538869",
+    "build": "success",
+    "build_job_id": 163603398338,
+    "pages_deploy": "success",
+    "deploy_job_id": 163603546587,
+    "public_verification": "pass",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2026-12-31/",
+    "archive_totals": {
+      "issues": 133,
+      "items": 1205
+    },
+    "verified_at": "2026-12-31T06:06:44+08:00"
   },
   "final_review_status": "approved"
 }

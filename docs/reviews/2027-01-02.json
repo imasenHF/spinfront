@@ -247,9 +247,10 @@
       "evidence_urls": [
         "https://api.crossref.org/works/10.1021/acs.inorgchem.6c04828",
         "https://europepmc.org/article/MED/43253091",
-        "https://hadtlab.caltech.edu/publications"
+        "https://hadtlab.caltech.edu/publications",
+        "https://pubs.acs.org/inocaj/article/doi/10.1021/acs.inorgchem.6c04828/5502170/Protein-Ligand-Field-and-Environmental"
       ],
-      "evidence_locator": "ACS 在线摘要、Europe PMC 与 Caltech 课题组 ASAP 书目。用全文关键词与实验描述核对回波测量。",
+      "evidence_locator": "ACS 摘要和可索引的实验部分确认 10 K、三种低自旋 Fe(III) 配合环境、Hahn 两脉冲回波与斜方退相干模型。Europe PMC 和 Caltech 书目复核首发日、作者与 ASAP 状态。",
       "magnetic_resonance_role": "method_core",
       "relevance_basis": "Totoiu 等在 10 K 比较三种低自旋 Fe(III) 体系的电子自旋退相干，包括细胞色素 c、双咪唑配位铁卟啉和引入外源咪唑的细胞色素 c。三类体系的取向依赖曲线均呈上凹。作者据此将原有轴对称超精细退相干模型扩展到斜方对称的血红素。",
       "duplicate_key": "10.1021/acs.inorgchem.6c04828",
@@ -1032,10 +1033,21 @@
     "procurement": "pass (7 tests)",
     "build_tests": "pass (1 test)",
     "html_json_parity": "pass (10 ordered items, dates, full summaries and meanings, source URLs, one final procurement notice)",
-    "public_verification": "pending"
+    "public_verification": "pass (HTTP 200, ten ordered items, complete HTML/JSON/source parity, one last-item notice, home/archive/search indexes)"
   },
   "deployment": {
-    "status": "pending_github"
+    "status": "published",
+    "content_commit": "95465a3c29a5936254ecc07f95aea604ffd2b21f",
+    "build": "success",
+    "pages_deploy": "success",
+    "public_verification": "pass",
+    "actions_run": 53229874020,
+    "actions_url": "https://github.com/imasenHF/spinfront/actions/runs/53229874020",
+    "public_issue_url": "https://plastocyanin.org/spinfront/2027-01-02/",
+    "archive_totals": {
+      "issues": 135,
+      "items": 1225
+    }
   },
   "final_review_status": "approved"
 }

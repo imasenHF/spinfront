@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.4-tag-reviewed",
+  "taxonomy_version": "1.2.0",
+  "report_date": "2027-01-02",
+  "scope_note": "以 2027-01-02 06:00（北京时间）为检索截点。近 24 小时可按具体时刻核实的合格资讯不足 5 条，已启动增强搜索。覆盖重点及磁共振专业期刊、文献数据库、预印本、机构、厂商、会议及中外采购。对照全库及最近 7 期，登记排除 25 条历史同 DOI 记录。本期共 10 条，1 条近 24 小时，9 条近 7 天扩展。采购专项登记 14 份候选，核实 1 份，列于正文末条。部分期刊、Crossref 和采购入口受限，莆田学院中标及云南大学低温探头合同未取得官方原件。",
+  "items": [
+    {
+      "item_id": "SF-20270102-01",
+      "report_date": "2027-01-02",
+      "item_no": 1,
+      "title_cn": "用整数格缩短 NMR 相位循环",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "相干转移路径",
+        "射频相位与接收相位"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Haslehurst 等把 NMR 相干转移路径选择写成整数格问题，用格基直接构造射频与接收相位表。给定同一组待抑制路径，文中单量子示例需要 12 次采集，齿轮与嵌套循环分别需要 14 次和 16 次。双量子示例对应 20、22 和 30 次。",
+      "meaning_cn": "循环长度是达到既定路径选择要求的采集步数。将相位表移植到谱仪时，可在同一样品上比对伪峰、残余相干与单位时间信噪比。理论最短步数取决于所设定的相干阶范围。",
+      "publication_date": "2027-01-01",
+      "time_scope": "24h",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50621",
+      "doi": "10.48550/arxiv.2612.50621",
+      "alternative_sources": [
+        {
+          "name": "arXiv 正文",
+          "url": "https://arxiv.org/pdf/2612.50621"
+        },
+        {
+          "name": "arXiv 公告时序",
+          "url": "https://info.arxiv.org/help/availability.html"
+        },
+        {
+          "name": "DataCite 题录",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.50621"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-02",
+      "report_date": "2027-01-02",
+      "item_no": 2,
+      "title_cn": "用贝叶斯选择下一项 NMR 实验，区分候选结构",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "computation_nmr"
+      ],
+      "application_ids": [
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "小分子候选结构",
+        "选择性脉冲序列"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Teleanu 等对候选结构逐一模拟选择性脉冲实验，以单位谱仪时间的预期信息量决定下一步，并用新谱更新概率。对 10 组有歧义的候选，后续谱由模拟生成。在单次扫描信噪比为 100、¹H 归属已知时，模拟判对比例为 93%，采集时间中位数约 2 min。",
+      "meaning_cn": "流程适用于候选已收敛到有限列表的结构核对。真实采集还需检验脉冲选择性、峰重叠和归属误差。正确结构须已在候选中，文中的时间也属于模拟估计。",
+      "publication_date": "2026-12-31",
+      "time_scope": "7d_extension",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48764",
+      "doi": "10.48550/arxiv.2612.48764",
+      "alternative_sources": [
+        {
+          "name": "arXiv 正文",
+          "url": "https://arxiv.org/pdf/2612.48764"
+        },
+        {
+          "name": "DataCite 题录",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.48764"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-03",
+      "report_date": "2027-01-02",
+      "item_no": 3,
+      "title_cn": "低自旋铁血红素的 EPR 退相干随取向变化",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [
+        "pulsed_epr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "inorganic_coordination",
+        "quantum_spin"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "低自旋 Fe(III) 血红素",
+        "细胞色素 c",
+        "双咪唑铁卟啉"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Totoiu 等在 10 K 比较三种低自旋 Fe(III) 体系的电子自旋退相干，包括细胞色素 c、双咪唑配位铁卟啉和引入外源咪唑的细胞色素 c。三类体系的取向依赖曲线均呈上凹。作者据此将原有轴对称超精细退相干模型扩展到斜方对称的血红素。",
+      "meaning_cn": "取向分辨的退相干数据可与主轴配位和周围核自旋环境对应。对这类低对称体系，单一磁场位置的相干时间不足以代表整条谱线，比较样品时应记录所选谱位和温度。",
+      "publication_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "source": "Inorganic Chemistry",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04828",
+      "doi": "10.1021/acs.inorgchem.6c04828",
+      "alternative_sources": [
+        {
+          "name": "Crossref 出版方题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.inorgchem.6c04828"
+        },
+        {
+          "name": "Europe PMC 出版题录与摘要",
+          "url": "https://europepmc.org/article/MED/43253091"
+        },
+        {
+          "name": "Caltech 作者组书目",
+          "url": "https://hadtlab.caltech.edu/publications"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "early_access",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-04",
+      "report_date": "2027-01-02",
+      "item_no": 4,
+      "title_cn": "表面选择性固体 NMR 追踪 ZSM-5 近表层铝分布",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "mas",
+        "dnp",
+        "cross_polarization"
+      ],
+      "application_ids": [
+        "catalysis"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "硼改性 ZSM-5",
+        "Brønsted 酸位",
+        "三苯基氧膦探针"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Wang 等用三苯基氧膦探针的 ³¹P MAS 谱、表面增强 DNP 的 ²⁷Al–¹H 交叉极化谱及深度剖析 XPS，观察到加硼后铝富集在 ZSM-5 晶体约 0–9 nm 的近表层。样品 Si/Al 约为 50，整体组成与总 Brønsted 酸位密度基本维持原水平。",
+      "meaning_cn": "外表面可接近的酸位比例可以变化，即使整体酸位数量接近。三苯基氧膦谱与 DNP 增强谱对不同局部环境敏感，需借助独立深度分析判断富集区域及厚度。",
+      "publication_date": "2026-12-31",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c20433",
+      "doi": "10.1021/jacs.6c20433",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 出版题录与摘要",
+          "url": "https://europepmc.org/article/MED/43259375"
+        },
+        {
+          "name": "Crossref 出版方题录",
+          "url": "https://api.crossref.org/works/10.1021/jacs.6c20433"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-05",
+      "report_date": "2027-01-02",
+      "item_no": 5,
+      "title_cn": "200 K NMR 辨认 De Mayo 光反应的环丁醇中间体",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [
+        "multidimensional_nmr",
+        "reaction_monitoring"
+      ],
+      "application_ids": [
+        "photocatalysis",
+        "chemical_structure"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "De Mayo 光环加成",
+        "环丁醇中间体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Marzo 等用 200 K NMR 直接表征 De Mayo 光反应中的环丁醇中间体，联合 CLIP-COSY、HSQC、EASY-ROESY 和定量 NOESY，区分两类非对映体的相对构型与折环构象。变温与光开关实验继续追踪环开裂和后续产物形成。",
+      "meaning_cn": "低温有利于保留短寿命中间体的结构信息，光开关与温度阶跃则可对照各组峰的变化顺序。由环丁醇构型推断激发态组装时，需考虑中间自由基阶段的构象保留。",
+      "publication_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c17280",
+      "doi": "10.1021/jacs.6c17280",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 出版题录与摘要",
+          "url": "https://europepmc.org/article/MED/43250231"
+        },
+        {
+          "name": "Crossref 出版方题录",
+          "url": "https://api.crossref.org/works/10.1021/jacs.6c17280"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-06",
+      "report_date": "2027-01-02",
+      "item_no": 6,
+      "title_cn": "¹⁹F NMR 定量比较含氟污染物与蛋白质的结合",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "environment"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "PFOA",
+        "PFOS",
+        "辣木种子储藏蛋白",
+        "血清白蛋白"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Lopez-Marques 等用 ¹⁹F NMR 估计 PFOA、PFOS 与多种蛋白质结合的平衡解离常数。所测样品中，辣木种子储藏蛋白对 PFOA 的亲和力最高，对 PFOS 的亲和力与牛血清白蛋白同属较高一组。溶菌酶的亲和力比其他蛋白弱近一个数量级。",
+      "meaning_cn": "¹⁹F 信号可把目标含氟物与蛋白背景分开。拟合所得解离常数取决于溶液组成和结合模型，不能直接用作实际水样的材料吸附容量或去除率。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "The Journal of Physical Chemistry B",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c07107",
+      "doi": "10.1021/acs.jpcb.6c07107",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 出版题录与摘要",
+          "url": "https://europepmc.org/article/MED/43257569"
+        },
+        {
+          "name": "Crossref 出版方题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.jpcb.6c07107"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-07",
+      "report_date": "2027-01-02",
+      "item_no": 7,
+      "title_cn": "固态 NMR 与冷冻电镜联合解析 α-突触核蛋白纤维",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solid_state_nmr"
+      ],
+      "method_ids": [],
+      "application_ids": [
+        "structural_biology"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "α-突触核蛋白纤维",
+        "成像配体"
+      ],
+      "information_type": "paper",
+      "summary_cn": "Warmuth 等将冷冻电镜与固态 NMR 数据联合用于 α-突触核蛋白纤维结构解析。新结构给出与已知模型不同的局部结构信息，并用于定位一个 PET 成像配体候选的结合区域。研究另用脑组织放射自显影检查相应结合信号。",
+      "meaning_cn": "固态波谱与电镜模型可交叉检查局部构型，减少仅凭既有结构进行配体筛选时的偏差。体外纤维模型中的结合位点和组织自显影结果各有适用范围。",
+      "publication_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "source": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.23.772711",
+      "doi": "10.64898/2026.12.23.772711",
+      "alternative_sources": [
+        {
+          "name": "bioRxiv 首发题录与摘要",
+          "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.23.772711"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "preprint",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-08",
+      "report_date": "2027-01-02",
+      "item_no": 8,
+      "title_cn": "用溶液和固体 NMR 区分丝蛋白中的水与链段运动",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [
+        "solution_nmr",
+        "solid_state_nmr"
+      ],
+      "method_ids": [
+        "multinuclear_nmr",
+        "mas",
+        "cross_polarization",
+        "relaxometry"
+      ],
+      "application_ids": [
+        "polymers"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "蚕丝丝素",
+        "蜘蛛牵引丝",
+        "水合蛋白纤维和膜"
+      ],
+      "information_type": "review",
+      "summary_cn": "Asakura 等综述了 NMR 对丝蛋白水合与结构关系的研究。¹³C 溶液谱用于分析成纤维前的构象与运动，²H 弛豫用于区分与蛋白作用程度不同的水组分，¹³C CP/MAS、直接检测 MAS 和 r-INEPT 则用于比较固态样品中运动程度不同的链段。",
+      "meaning_cn": "水合前后的峰面积可受运动和极化转移效率共同影响。比较 CP 与直接检测、r-INEPT 的变化，有助于判断信号差异更接近结晶比例改变还是链段运动改变。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "International Journal of Biological Macromolecules",
+      "url": "https://doi.org/10.1016/j.ijbiomac.2026.155775",
+      "doi": "10.1016/j.ijbiomac.2026.155775",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 出版题录与摘要",
+          "url": "https://europepmc.org/article/MED/43258856"
+        },
+        {
+          "name": "Crossref 出版方题录",
+          "url": "https://api.crossref.org/works/10.1016/j.ijbiomac.2026.155775"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-09",
+      "report_date": "2027-01-02",
+      "item_no": 9,
+      "title_cn": "EPR 识别自掺杂胶体量子点中的单占据态",
+      "direction_ids": [
+        "epr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [
+        "materials"
+      ],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "自掺杂胶体量子点",
+        "Ag₂Se",
+        "单占据态"
+      ],
+      "information_type": "review",
+      "summary_cn": "Lee 等回顾了自掺杂胶体量子点中的带内光学跃迁。EPR 用于检出单占据量子态，场效应晶体管用于测量载流子迁移率。对于无汞无镉的 Ag₂Se 量子点，团队还通过红外光谱电化学、带内发光和带内光电流相互核对带内跃迁归属。",
+      "meaning_cn": "EPR 回答的是样品中有无可见的未成对载流子。要把信号强度用于比较载流子占据，需核对样品量、弛豫与微波饱和，迁移率仍由独立输运测量确定。",
+      "publication_date": "2026-12-31",
+      "time_scope": "7d_extension",
+      "source": "Accounts of Chemical Research",
+      "url": "https://doi.org/10.1021/acs.accounts.6c00738",
+      "doi": "10.1021/acs.accounts.6c00738",
+      "alternative_sources": [
+        {
+          "name": "Europe PMC 出版题录与摘要",
+          "url": "https://europepmc.org/article/MED/43262336"
+        },
+        {
+          "name": "Crossref 出版方题录",
+          "url": "https://api.crossref.org/works/10.1021/acs.accounts.6c00738"
+        }
+      ],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "published",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    },
+    {
+      "item_id": "SF-20270102-10",
+      "report_date": "2027-01-02",
+      "item_no": 10,
+      "title_cn": "采购与需求动态",
+      "direction_ids": [
+        "nmr"
+      ],
+      "experiment_type_ids": [],
+      "method_ids": [],
+      "application_ids": [],
+      "instrument_component_ids": [],
+      "sample_systems": [
+        "液体核磁共振波谱仪"
+      ],
+      "information_type": "tender",
+      "summary_cn": "2026 年 12 月 30 日，中昊晨光化工研究院有限公司发布晨曦 25001 项目液体核磁共振波谱仪谈判采购成交结果，项目编号 0747-2660SCCZU224，成交供应商为武汉中科牛津波谱技术有限公司。公告所列公示期截至 2026 年 12 月 31 日 17:00（北京时间）。",
+      "meaning_cn": "项目已到谈判采购成交公示阶段。公告确认成交供应商，未披露设备型号、频率和成交金额。",
+      "publication_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "source": "中昊晨光化工研究院｜液体 NMR 采购成交结果",
+      "url": "https://e.sinochem.com/#/notice/detail?noticeId=2138206886881341442",
+      "doi": "",
+      "alternative_sources": [],
+      "related_to": [],
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "publication_status": "unknown",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "report_file": "SpinFront_2027-01-02.html"
+    }
+  ]
+}

@@ -1,0 +1,1041 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2027-01-02",
+  "retrieval_cutoff": "2027-01-02T06:00:00+08:00",
+  "repository": {
+    "base_head": "6148b55bf0331b7838f03371b6c4da0f48155d2f",
+    "historical_issues_reviewed": 134,
+    "historical_items_reviewed": 1215,
+    "recent_issues_reviewed": [
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01"
+    ]
+  },
+  "search_summary": {
+    "scope_note": "以 2027-01-02 06:00（北京时间）为检索截点。近 24 小时可按具体时刻核实的合格资讯不足 5 条，已启动增强搜索。覆盖重点及磁共振专业期刊、文献数据库、预印本、机构、厂商、会议及中外采购。对照全库及最近 7 期，登记排除 25 条历史同 DOI 记录。本期共 10 条，1 条近 24 小时，9 条近 7 天扩展。采购专项登记 14 份候选，核实 1 份，列于正文末条。部分期刊、Crossref 和采购入口受限，莆田学院中标及云南大学低温探头合同未取得官方原件。",
+    "fielded_and_source_status": {
+      "cross:solution": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:solid": {
+        "returned": 65,
+        "reported_hits": 3088
+      },
+      "cross:EPR": {
+        "returned": 65,
+        "reported_hits": 564
+      },
+      "cross:methods": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:instrument": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:processing": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:JMR": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:JMR Open": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:Magnetic Resonance": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:J Biomol NMR": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:Solid State NMR": {
+        "returned": 0,
+        "reported_hits": 0
+      },
+      "cross:MRC": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:Applied MR": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "cross:PNMR": {
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "epmc:NMR": {
+        "returned": 55,
+        "reported_hits": 55
+      },
+      "epmc:EPR": {
+        "returned": 26,
+        "reported_hits": 26
+      },
+      "epmc:Methods": {
+        "returned": 4,
+        "reported_hits": 4
+      },
+      "route:JMR": {
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "route:JMR Open": {
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "route:SSNMR": {
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "route:MR": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "route:JBNMR": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "route:AMR": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "route:MRC": {
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "route:arxiv": {
+        "error": "HTTP Error 400: Bad Request"
+      },
+      "route:ChemRxiv": {
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "route:CCGP": {
+        "bytes": 2946,
+        "status": "HTTP 200"
+      },
+      "route:PublicResources": {
+        "bytes": 68908,
+        "status": "HTTP 200"
+      },
+      "route:Fujian": {
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "route:OITC": {
+        "bytes": 33275,
+        "status": "HTTP 200"
+      },
+      "route:SAM": {
+        "bytes": 48755,
+        "status": "HTTP 200"
+      },
+      "route:TED": {
+        "bytes": 0,
+        "status": "HTTP 200"
+      }
+    },
+    "route_details": {
+      "professional": "核查 JMR、JMR Open、Magnetic Resonance、JB NMR、Solid State NMR、MRC、Applied MR。部分站点返回 403/404，以官方索引、期刊页和 Europe PMC 回查。JMR 当期列表有已提前上线文献，未把卷期日算作首发。",
+      "general": "ACS、Springer Nature、Wiley、Elsevier、RSC、APS 的谱学技术与应用，按首发日、摘要和技术角色核对。",
+      "preprints": "arXiv 官方类别列表与 PDF、DataCite，bioRxiv 官方 API，ChemRxiv 站点受限后补数据库和索引。",
+      "vendors": "Bruker、JEOL、Oxford Instruments、Magritek、Nanalysis、CIQTEK 的官方站点及索引。发现已报道的 MagLab DNP 订购和无可核实更新日期的常驻页面。",
+      "events": "按会名检索 ENC、EUROMAR、ICMRBS、EFEPR、APES、ISMAR 及培训；读取可检索 ENC、ISMAR 及 ESR 会务页。未确认窗口内可独立收录的磁共振议程。",
+      "procurement": "中国政府采购网、全国公共资源、高校、东方招标公开单据、中化、福建、云南、兵器、行业索引，以及 SAM.gov、TED、Find a Tender 和印度采购的公开索引。东方招标两条公开只读详情、中化成交列表、详情及附件已读取。福建官方入口返回 403，云南采购入口返回 503。"
+    },
+    "duplicate_academic_dois": 25,
+    "timing": "仅原始首发日期用于窗口判断。arXiv 以新条目公告和时序区分提交。仅一条精确归入近 24 小时。",
+    "procurement_checked_at": "2027-01-02T09:30:37+08:00",
+    "scheduled_run": {
+      "status": "no_update",
+      "dated_data_initially_missing": true,
+      "reexecution": "inline_run"
+    }
+  },
+  "selected_candidates": [
+    {
+      "item_id": "SF-20270102-01",
+      "title_cn": "用整数格缩短 NMR 相位循环",
+      "doi": "10.48550/arxiv.2612.50621",
+      "url": "https://arxiv.org/abs/2612.50621",
+      "normalized_url": [
+        "arxiv.org",
+        "/abs/2612.50621"
+      ],
+      "source": "arXiv",
+      "actual_online_date": "2027-01-01",
+      "time_scope": "24h",
+      "publication_status": "preprint",
+      "first_author_surname": "Haslehurst",
+      "source_verification": "pass",
+      "time_verification": "verified_announcement_day_and_timing",
+      "evidence_urls": [
+        "https://arxiv.org/pdf/2612.50621",
+        "https://info.arxiv.org/help/availability.html",
+        "https://api.datacite.org/dois/10.48550/arxiv.2612.50621"
+      ],
+      "evidence_locator": "正文表 I、表 II 与相干阶假设。arXiv quant-ph 1 月 1 日新条目列表、公告时序及 DataCite 1 月 1 日入库核对。",
+      "magnetic_resonance_role": "method_core",
+      "relevance_basis": "Haslehurst 等把 NMR 相干转移路径选择写成整数格问题，用格基直接构造射频与接收相位表。给定同一组待抑制路径，文中单量子示例需要 12 次采集，齿轮与嵌套循环分别需要 14 次和 16 次。双量子示例对应 20、22 和 30 次。",
+      "duplicate_key": "10.48550/arxiv.2612.50621",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {},
+        "method_ids": {},
+        "application_ids": {},
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-02",
+      "title_cn": "用贝叶斯选择下一项 NMR 实验，区分候选结构",
+      "doi": "10.48550/arxiv.2612.48764",
+      "url": "https://arxiv.org/abs/2612.48764",
+      "normalized_url": [
+        "arxiv.org",
+        "/abs/2612.48764"
+      ],
+      "source": "arXiv",
+      "actual_online_date": "2026-12-31",
+      "time_scope": "7d_extension",
+      "publication_status": "preprint",
+      "first_author_surname": "Teleanu",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://arxiv.org/pdf/2612.48764",
+        "https://api.datacite.org/dois/10.48550/arxiv.2612.48764"
+      ],
+      "evidence_locator": "作者摘要与正文，模拟后续采集、噪声设置与 10 组候选。arXiv 化学物理 12 月 31 日列表确定公开日。",
+      "magnetic_resonance_role": "method_core",
+      "relevance_basis": "Teleanu 等对候选结构逐一模拟选择性脉冲实验，以单位谱仪时间的预期信息量决定下一步，并用新谱更新概率。对 10 组有歧义的候选，后续谱由模拟生成。在单次扫描信噪比为 100、¹H 归属已知时，模拟判对比例为 93%，采集时间中位数约 2 min。",
+      "duplicate_key": "10.48550/arxiv.2612.48764",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {
+          "solution_nmr": "液相样品的核磁谱或对应小分子实验设计"
+        },
+        "method_ids": {
+          "computation_nmr": "以自旋动力学模拟预测后续实测应答"
+        },
+        "application_ids": {
+          "chemical_structure": "主要任务是判别连接方式、构型或局部构象"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-03",
+      "title_cn": "低自旋铁血红素的 EPR 退相干随取向变化",
+      "doi": "10.1021/acs.inorgchem.6c04828",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04828",
+      "normalized_url": [
+        "doi.org",
+        "/10.1021/acs.inorgchem.6c04828"
+      ],
+      "source": "Inorganic Chemistry",
+      "actual_online_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "publication_status": "early_access",
+      "first_author_surname": "Totoiu",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1021/acs.inorgchem.6c04828",
+        "https://europepmc.org/article/MED/43253091",
+        "https://hadtlab.caltech.edu/publications"
+      ],
+      "evidence_locator": "ACS 在线摘要、Europe PMC 与 Caltech 课题组 ASAP 书目。用全文关键词与实验描述核对回波测量。",
+      "magnetic_resonance_role": "method_core",
+      "relevance_basis": "Totoiu 等在 10 K 比较三种低自旋 Fe(III) 体系的电子自旋退相干，包括细胞色素 c、双咪唑配位铁卟啉和引入外源咪唑的细胞色素 c。三类体系的取向依赖曲线均呈上凹。作者据此将原有轴对称超精细退相干模型扩展到斜方对称的血红素。",
+      "duplicate_key": "10.1021/acs.inorgchem.6c04828",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "epr": "电子自旋谱或自旋捕获直接用于关键归属"
+        },
+        "experiment_type_ids": {
+          "pulsed_epr": "采用脉冲回波表征相干衰减"
+        },
+        "method_ids": {},
+        "application_ids": {
+          "inorganic_coordination": "对比配位或配体场与谱学差异",
+          "quantum_spin": "研究自旋相干、量子位和环境灵敏性"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-04",
+      "title_cn": "表面选择性固体 NMR 追踪 ZSM-5 近表层铝分布",
+      "doi": "10.1021/jacs.6c20433",
+      "url": "https://doi.org/10.1021/jacs.6c20433",
+      "normalized_url": [
+        "doi.org",
+        "/10.1021/jacs.6c20433"
+      ],
+      "source": "Journal of the American Chemical Society",
+      "actual_online_date": "2026-12-31",
+      "time_scope": "7d_extension",
+      "publication_status": "published",
+      "first_author_surname": "Wang",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://europepmc.org/article/MED/43259375",
+        "https://api.crossref.org/works/10.1021/jacs.6c20433"
+      ],
+      "evidence_locator": "ACS 摘要的 0–9 nm 区域、³¹P 探针、²⁷Al 交叉极化及总酸位条件。Crossref 在线日。",
+      "magnetic_resonance_role": "key_evidence",
+      "relevance_basis": "Wang 等用三苯基氧膦探针的 ³¹P MAS 谱、表面增强 DNP 的 ²⁷Al–¹H 交叉极化谱及深度剖析 XPS，观察到加硼后铝富集在 ZSM-5 晶体约 0–9 nm 的近表层。样品 Si/Al 约为 50，整体组成与总 Brønsted 酸位密度基本维持原水平。",
+      "duplicate_key": "10.1021/jacs.6c20433",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {
+          "solid_state_nmr": "固态样品的核磁读出"
+        },
+        "method_ids": {
+          "multinuclear_nmr": "比较多个具体核种波谱结果",
+          "mas": "魔角旋转采集为核心读出",
+          "dnp": "动态核极化实现表面信号增强",
+          "cross_polarization": "实验或综述明确讨论交叉极化"
+        },
+        "application_ids": {
+          "catalysis": "磁共振用于催化位点或催化活性物种判定"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-05",
+      "title_cn": "200 K NMR 辨认 De Mayo 光反应的环丁醇中间体",
+      "doi": "10.1021/jacs.6c17280",
+      "url": "https://doi.org/10.1021/jacs.6c17280",
+      "normalized_url": [
+        "doi.org",
+        "/10.1021/jacs.6c17280"
+      ],
+      "source": "Journal of the American Chemical Society",
+      "actual_online_date": "2026-12-28",
+      "time_scope": "7d_extension",
+      "publication_status": "published",
+      "first_author_surname": "Marzo",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://europepmc.org/article/MED/43250231",
+        "https://api.crossref.org/works/10.1021/jacs.6c17280"
+      ],
+      "evidence_locator": "出版方摘要的 200 K、二维谱名称、光开关和构象结论。",
+      "magnetic_resonance_role": "key_evidence",
+      "relevance_basis": "Marzo 等用 200 K NMR 直接表征 De Mayo 光反应中的环丁醇中间体，联合 CLIP-COSY、HSQC、EASY-ROESY 和定量 NOESY，区分两类非对映体的相对构型与折环构象。变温与光开关实验继续追踪环开裂和后续产物形成。",
+      "duplicate_key": "10.1021/jacs.6c17280",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {
+          "solution_nmr": "液相样品的核磁谱或对应小分子实验设计"
+        },
+        "method_ids": {
+          "multidimensional_nmr": "相关谱给出结构信息",
+          "reaction_monitoring": "改变光照或温度追踪连续反应节点"
+        },
+        "application_ids": {
+          "photocatalysis": "反应以光催化剂活化为核心",
+          "chemical_structure": "主要任务是判别连接方式、构型或局部构象"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-06",
+      "title_cn": "¹⁹F NMR 定量比较含氟污染物与蛋白质的结合",
+      "doi": "10.1021/acs.jpcb.6c07107",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c07107",
+      "normalized_url": [
+        "doi.org",
+        "/10.1021/acs.jpcb.6c07107"
+      ],
+      "source": "The Journal of Physical Chemistry B",
+      "actual_online_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "publication_status": "published",
+      "first_author_surname": "Lopez-Marques",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://europepmc.org/article/MED/43257569",
+        "https://api.crossref.org/works/10.1021/acs.jpcb.6c07107"
+      ],
+      "evidence_locator": "ACS 摘要的两种分析物、四组蛋白及相对 Kd 关系。Crossref 在线日期。",
+      "magnetic_resonance_role": "application_core",
+      "relevance_basis": "Lopez-Marques 等用 ¹⁹F NMR 估计 PFOA、PFOS 与多种蛋白质结合的平衡解离常数。所测样品中，辣木种子储藏蛋白对 PFOA 的亲和力最高，对 PFOS 的亲和力与牛血清白蛋白同属较高一组。溶菌酶的亲和力比其他蛋白弱近一个数量级。",
+      "duplicate_key": "10.1021/acs.jpcb.6c07107",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {
+          "solution_nmr": "液相样品的核磁谱或对应小分子实验设计"
+        },
+        "method_ids": {},
+        "application_ids": {
+          "environment": "测量含氟环境污染物的结合"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-07",
+      "title_cn": "固态 NMR 与冷冻电镜联合解析 α-突触核蛋白纤维",
+      "doi": "10.64898/2026.12.23.772711",
+      "url": "https://doi.org/10.64898/2026.12.23.772711",
+      "normalized_url": [
+        "doi.org",
+        "/10.64898/2026.12.23.772711"
+      ],
+      "source": "bioRxiv",
+      "actual_online_date": "2026-12-29",
+      "time_scope": "7d_extension",
+      "publication_status": "preprint",
+      "first_author_surname": "Warmuth",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.23.772711"
+      ],
+      "evidence_locator": "bioRxiv 原始记录及摘要，联合结构、位点及组织自显影。",
+      "magnetic_resonance_role": "key_evidence",
+      "relevance_basis": "Warmuth 等将冷冻电镜与固态 NMR 数据联合用于 α-突触核蛋白纤维结构解析。新结构给出与已知模型不同的局部结构信息，并用于定位一个 PET 成像配体候选的结合区域。研究另用脑组织放射自显影检查相应结合信号。",
+      "duplicate_key": "10.64898/2026.12.23.772711",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {
+          "solid_state_nmr": "固态样品的核磁读出"
+        },
+        "method_ids": {},
+        "application_ids": {
+          "structural_biology": "解析纤维蛋白结构及配体结合位点"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-08",
+      "title_cn": "用溶液和固体 NMR 区分丝蛋白中的水与链段运动",
+      "doi": "10.1016/j.ijbiomac.2026.155775",
+      "url": "https://doi.org/10.1016/j.ijbiomac.2026.155775",
+      "normalized_url": [
+        "doi.org",
+        "/10.1016/j.ijbiomac.2026.155775"
+      ],
+      "source": "International Journal of Biological Macromolecules",
+      "actual_online_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "publication_status": "published",
+      "first_author_surname": "Asakura",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://europepmc.org/article/MED/43258856",
+        "https://api.crossref.org/works/10.1016/j.ijbiomac.2026.155775"
+      ],
+      "evidence_locator": "综述摘要中分核种、样品相态、脉冲方法和水合读出。出版题录与 Crossref 作者。",
+      "magnetic_resonance_role": "method_core",
+      "relevance_basis": "Asakura 等综述了 NMR 对丝蛋白水合与结构关系的研究。¹³C 溶液谱用于分析成纤维前的构象与运动，²H 弛豫用于区分与蛋白作用程度不同的水组分，¹³C CP/MAS、直接检测 MAS 和 r-INEPT 则用于比较固态样品中运动程度不同的链段。",
+      "duplicate_key": "10.1016/j.ijbiomac.2026.155775",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "实验或序列设计直接依赖核磁共振"
+        },
+        "experiment_type_ids": {
+          "solution_nmr": "液相样品的核磁谱或对应小分子实验设计",
+          "solid_state_nmr": "固态样品的核磁读出"
+        },
+        "method_ids": {
+          "multinuclear_nmr": "比较多个具体核种波谱结果",
+          "mas": "魔角旋转采集为核心读出",
+          "cross_polarization": "实验或综述明确讨论交叉极化",
+          "relaxometry": "²H 弛豫区分水组分"
+        },
+        "application_ids": {
+          "polymers": "对象为丝蛋白高分子纤维与膜"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-09",
+      "title_cn": "EPR 识别自掺杂胶体量子点中的单占据态",
+      "doi": "10.1021/acs.accounts.6c00738",
+      "url": "https://doi.org/10.1021/acs.accounts.6c00738",
+      "normalized_url": [
+        "doi.org",
+        "/10.1021/acs.accounts.6c00738"
+      ],
+      "source": "Accounts of Chemical Research",
+      "actual_online_date": "2026-12-31",
+      "time_scope": "7d_extension",
+      "publication_status": "published",
+      "first_author_surname": "Lee",
+      "source_verification": "pass",
+      "time_verification": "verified_calendar_date",
+      "evidence_urls": [
+        "https://europepmc.org/article/MED/43262336",
+        "https://api.crossref.org/works/10.1021/acs.accounts.6c00738"
+      ],
+      "evidence_locator": "综述摘要关于 EPR 单占据态及独立的输运和光学观测。",
+      "magnetic_resonance_role": "key_evidence",
+      "relevance_basis": "Lee 等回顾了自掺杂胶体量子点中的带内光学跃迁。EPR 用于检出单占据量子态，场效应晶体管用于测量载流子迁移率。对于无汞无镉的 Ag₂Se 量子点，团队还通过红外光谱电化学、带内发光和带内光电流相互核对带内跃迁归属。",
+      "duplicate_key": "10.1021/acs.accounts.6c00738",
+      "dedup_status": "no_match_archive",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "tag_reasons": {
+        "direction_ids": {
+          "epr": "电子自旋谱或自旋捕获直接用于关键归属"
+        },
+        "experiment_type_ids": {},
+        "method_ids": {},
+        "application_ids": {
+          "materials": "磁共振判定胶体半导体能态"
+        },
+        "instrument_component_ids": {}
+      }
+    },
+    {
+      "item_id": "SF-20270102-10",
+      "title_cn": "采购与需求动态",
+      "source": "中昊晨光化工研究院｜液体 NMR 采购成交结果",
+      "url": "https://e.sinochem.com/#/notice/detail?noticeId=2138206886881341442",
+      "actual_online_date": "2026-12-30",
+      "time_scope": "7d_extension",
+      "publication_status": "unknown",
+      "decision": "selected",
+      "review_status": "approved",
+      "tag_review_status": "approved",
+      "magnetic_resonance_role": "tender",
+      "relevance_basis": "2026 年 12 月 30 日，中昊晨光化工研究院有限公司发布晨曦 25001 项目液体核磁共振波谱仪谈判采购成交结果，项目编号 0747-2660SCCZU224，成交供应商为武汉中科牛津波谱技术有限公司。公告所列公示期截至 2026 年 12 月 31 日 17:00（北京时间）。",
+      "evidence_locator": "中化官网结果列表、详情接口和成交公示附件",
+      "evidence_urls": [
+        "https://e.sinochem.com/sinochem-scm/gateway/obs/business/notice/outer/page/queryPageList",
+        "https://e.sinochem.com/sinochem-scm/gateway/obs/business/notice/outer/query/getDetail"
+      ],
+      "duplicate_key": "0747-2660SCCZU224|成交结果|2026-12-30",
+      "tag_reasons": {
+        "direction_ids": {
+          "nmr": "成交标的为液体核磁共振波谱仪"
+        }
+      }
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "title": "Complete Solid-State 13C NMR Peak Assignments for Cellulose Iα, Cellulose Iβ, and Cellulose II",
+      "doi": "10.1021/acs.biomac.6c02670",
+      "url": "https://doi.org/10.1021/acs.biomac.6c02670",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261229-01"
+    },
+    {
+      "title": "Dynamic Nuclear Polarization of Fluid-Phase Lipid Bilayers Using Triarylmethyl Radicals",
+      "doi": "10.1021/acs.analchem.6c06205",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06205",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-01"
+    },
+    {
+      "title": "Boosting Sensitivity of High-Dimensional Solid-State NMR of Proteins by Optimizing Coherence Transfers",
+      "doi": "10.1038/s41467-026-79563-w",
+      "url": "https://doi.org/10.1038/s41467-026-79563-w",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261119-01"
+    },
+    {
+      "title": "Structure and electric field gradients in three fentanyl solid forms from first-principles calculations and solid-state NMR",
+      "doi": "10.1038/s42004-026-02191-4",
+      "url": "https://doi.org/10.1038/s42004-026-02191-4",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20260925-10"
+    },
+    {
+      "title": "19F Ultrafast MAS NMR for Site-Resolved Structure and Dynamics of the Membrane Protein Proteorhodopsin",
+      "doi": "10.1021/jacs.6c15134",
+      "url": "https://doi.org/10.1021/jacs.6c15134",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261231-01"
+    },
+    {
+      "title": "Probing Polymer and CO2 Dynamics in a Triptycene-Containing Fluorinated Aryl Ether Polymer Membrane by Solid-State Nuclear Magnetic Resonance Spectroscopy and Relaxometry",
+      "doi": "10.1021/acs.macromol.6c01775",
+      "url": "https://doi.org/10.1021/acs.macromol.6c01775",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261223-03"
+    },
+    {
+      "title": "Quantification of coupled exchange dynamics in flupyradifurone using solution-state 19 F NMR",
+      "doi": "10.1039/d6cp01830k",
+      "url": "https://doi.org/10.1039/d6cp01830k",
+      "source_route": "cross:solid",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261221-10"
+    },
+    {
+      "title": "An Electron Paramagnetic Resonance-Active Molecular Uranium(IV) Complex",
+      "doi": "10.1021/jacs.6c17510",
+      "url": "https://doi.org/10.1021/jacs.6c17510",
+      "source_route": "cross:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-05"
+    },
+    {
+      "title": "Ten-second electron-spin coherence in isotopically engineered diamond",
+      "doi": "10.1038/s41534-026-01368-y",
+      "url": "https://doi.org/10.1038/s41534-026-01368-y",
+      "source_route": "cross:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20260929-05"
+    },
+    {
+      "title": "Analysis of a Pharmaceutical Mix Using Analytical Scale Fraction Collection With Supercritical Fluid Chromatography and Benchtop Nuclear Magnetic Resonance Spectroscopy.",
+      "doi": "10.1002/jssc.70640",
+      "url": "https://doi.org/10.1002/jssc.70640",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-02"
+    },
+    {
+      "title": "Ammoxidized Lignin as a Valuable Resource for Biobased Lignin-Glyoxal Resins.",
+      "doi": "10.1002/cssc.71344",
+      "url": "https://doi.org/10.1002/cssc.71344",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-07"
+    },
+    {
+      "title": "Structural consequence of fluorine labeling of a protein for the formation of a protein-ligand complex as revealed by NMR spectroscopy and x-ray crystallography.",
+      "doi": "10.1002/pro.70897",
+      "url": "https://doi.org/10.1002/pro.70897",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261212-03"
+    },
+    {
+      "title": "Using Solution NMR to Study the RNA-Binding Properties and Molecular Mechanisms of the RNA Helicase DDX3X.",
+      "doi": "10.1007/978-1-0716-5571-9_18",
+      "url": "https://doi.org/10.1007/978-1-0716-5571-9_18",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261017-08"
+    },
+    {
+      "title": "Phosphorylation-dependent recognition of an N-terminal tau motif by single-domain antibodies",
+      "doi": "10.64898/2026.12.29.777274",
+      "url": "https://doi.org/10.64898/2026.12.29.777274",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-08"
+    },
+    {
+      "title": "Kinetic Monitoring of Reactions under Vibrational Strong Coupling by NMR Spectroscopy.",
+      "doi": "10.1021/jacs.6c22374",
+      "url": "https://doi.org/10.1021/jacs.6c22374",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261231-02"
+    },
+    {
+      "title": "Nuclear magnetic resonance in micro- and nanoplastics research: From polymer quantification to particle tracking.",
+      "doi": "10.1016/j.talanta.2026.131177",
+      "url": "https://doi.org/10.1016/j.talanta.2026.131177",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-06"
+    },
+    {
+      "title": "SPARKLE NMR Spectroscopy: High-Resolution Targeted Compound Detection From Complex Samples and Adverse Magnetic Field Conditions.",
+      "doi": "10.1002/advs.79437",
+      "url": "https://doi.org/10.1002/advs.79437",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261230-01"
+    },
+    {
+      "title": "Characterization of Semaglutide-Preservative Interactions by Small-Angle X-ray Scattering, NMR Spectroscopy, and Molecular Simulations.",
+      "doi": "10.1021/acs.molpharmaceut.6c01068",
+      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01068",
+      "source_route": "epmc:NMR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261227-02"
+    },
+    {
+      "title": "Ensemble models of flexibly linked Fab<sub>2</sub> antibody fragment from long-distance electron paramagnetic resonance measurements and X-ray solution scattering.",
+      "doi": "10.1002/pro.70893",
+      "url": "https://doi.org/10.1002/pro.70893",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261221-01"
+    },
+    {
+      "title": "Expanding the electron paramagnetic resonance toolbox for proteins: Copper(II)-based spin labeling of loops.",
+      "doi": "10.1002/pro.70891",
+      "url": "https://doi.org/10.1002/pro.70891",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261205-01"
+    },
+    {
+      "title": "Electron Paramagnetic Resonance as a Cross-Marker Analytical Platform for Food Oxidation and Antioxidant Capacity Assessment: A Critical Review Across Ten Matrix Classes.",
+      "doi": "10.1111/1541-4337.70715",
+      "url": "https://doi.org/10.1111/1541-4337.70715",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261128-02"
+    },
+    {
+      "title": "Redirecting Charge-Transfer Interactions to Form Hierarchical Donor-Acceptor Lamellae for Photocatalytic CO<sub>2</sub> Reduction.",
+      "doi": "10.1002/chem.72048",
+      "url": "https://doi.org/10.1002/chem.72048",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261231-09"
+    },
+    {
+      "title": "Motion-independent photothermal conversion enabled by long-lived charge separation in a rigid donor-acceptor triad.",
+      "doi": "10.1016/j.saa.2026.129438",
+      "url": "https://doi.org/10.1016/j.saa.2026.129438",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20270101-09"
+    },
+    {
+      "title": "Entropy-Engineered Electronic Structure Regulation in Multication Fluorite Oxides Enables Fuel-Flexible Low-Temperature Carbonate Super-Structured Solid Oxide Fuel Cells.",
+      "doi": "10.1002/smll.77427",
+      "url": "https://doi.org/10.1002/smll.77427",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261230-04"
+    },
+    {
+      "title": "Substituent Effects on the Ground State of Fluorenyl Cations and Photochemistry of 2,7-Bis(diamino)-9H-fluoren-9-ols.",
+      "doi": "10.1021/acs.jpca.6c07727",
+      "url": "https://doi.org/10.1021/acs.jpca.6c07727",
+      "source_route": "epmc:EPR",
+      "decision": "excluded",
+      "reason": "历史日报已收录同一规范化 DOI",
+      "existing_item_id": "SF-20261230-05"
+    },
+    {
+      "title": "¹⁹F CEST 测定 DNA 碱基错配构象的电离动力学",
+      "doi": "10.1016/j.jmr.2026.108232",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186430/",
+      "decision": "excluded",
+      "reason": "在线首发 12 月 11 日，超出窗口；最新卷期页面出现不等于新发表。"
+    },
+    {
+      "title": "Terthiophene as a Spin Label for Peptides",
+      "doi": "10.1002/psc.70169",
+      "url": "https://europepmc.org/article/MED/43200593",
+      "decision": "excluded",
+      "reason": "1 月卷期和 PubMed 索引未证明线上首发属于窗口。"
+    },
+    {
+      "title": "Biocompatible ternary glass-forming matrices for efficient dissolution dynamic nuclear polarization",
+      "doi": "10.1039/d6cp02877b",
+      "url": "https://api.crossref.org/works/10.1039/d6cp02877b",
+      "decision": "excluded",
+      "reason": "Crossref 线上仅到年，创建日期 12 月 22 日，RSC 原文入口未读到精确首发。"
+    },
+    {
+      "title": "Probing fluorine speciation at ceria surfaces by solid-state NMR spectroscopy",
+      "doi": "10.1039/d6qi02037b",
+      "url": "https://api.crossref.org/works/10.1039/d6qi02037b",
+      "decision": "excluded",
+      "reason": "线上日期未可靠核实，DOI 题录创建 12 月 9 日。"
+    },
+    {
+      "title": "CEST 成像发射场不均匀性补偿",
+      "doi": "10.1002/mrm.70734",
+      "url": "https://europepmc.org/article/MED/43261771",
+      "decision": "excluded",
+      "reason": "研究主体为成像，摘要没有独立波谱方法结论。"
+    },
+    {
+      "title": "吡嗪轴向配位调节铁卟啉框架的氧转移",
+      "doi": "10.1021/acsami.6c21036",
+      "url": "https://europepmc.org/article/MED/43251643",
+      "decision": "excluded",
+      "reason": "可读摘要明示自旋捕获和独立对照，未取得全文具体捕获谱和 EPR 条件。"
+    },
+    {
+      "title": "CoFe MOF 重构与过一硫酸盐活化",
+      "doi": "10.1021/acsami.6c22678",
+      "url": "https://europepmc.org/article/MED/43251498",
+      "decision": "excluded",
+      "reason": "满足候选门槛。本期核实采购结果后，将最后一条用于采购。"
+    },
+    {
+      "title": "National MagLab 1.0 GHz DNP-NMR 订购",
+      "doi": "",
+      "url": "https://plastocyanin.org/spinfront/2026-12-22/",
+      "decision": "excluded",
+      "reason": "12 月 21 日原新闻已于 12 月 22 日刊载。"
+    },
+    {
+      "title": "中国科学院台式激光增强 ¹⁹F 磁共振报道",
+      "doi": "",
+      "url": "https://www.cas.cn/syky/202612/t20261228_5127471.shtml",
+      "decision": "excluded",
+      "reason": "对应同一已报道的仪器方法；机构报道未确认独立技术进展。"
+    }
+  ],
+  "procurement_review": {
+    "registered_candidates": 14,
+    "qualified_announcements": 1,
+    "excluded_count": 13,
+    "issue_item_count": 10,
+    "combined_item_id": "SF-20270102-10",
+    "candidates": [
+      {
+        "buyer": "中昊晨光化工研究院有限公司",
+        "title": "晨曦25001项目液体核磁共振波谱仪采购成交结果公示",
+        "date": "2026-12-30",
+        "stage": "谈判采购成交结果公示",
+        "project_no": "0747-2660SCCZU224",
+        "notice_id": "2138206886881341442",
+        "url": "https://e.sinochem.com/#/notice/detail?noticeId=2138206886881341442",
+        "evidence_urls": [
+          "https://e.sinochem.com/sinochem-scm/gateway/obs/business/notice/outer/page/queryPageList",
+          "https://e.sinochem.com/sinochem-scm/gateway/obs/business/notice/outer/query/getDetail"
+        ],
+        "supplier": "武汉中科牛津波谱技术有限公司",
+        "objection_period_end": "2026-12-31T17:00:00+08:00",
+        "amount": null,
+        "model": null,
+        "decision": "selected",
+        "duplicate_key": "0747-2660SCCZU224|成交结果|2026-12-30",
+        "reason": "中化官网公开列表、详情和成交公示附件三者一致。首次核实原件，历史仅登记转载；先前终止的项目 0747-2660SCCZU222 属独立编号。公示未列金额或型号。",
+        "item_id": "SF-20270102-10"
+      },
+      {
+        "buyer": "北方华锦化学工业股份有限公司",
+        "title": "2026-4615 核磁共振波谱仪",
+        "date": "2026-12-30",
+        "stage": "询价线索",
+        "project_no": "XJ126122400671-1",
+        "url": null,
+        "candidate_url": "https://www.bidcenter.com.cn/zhaobiao/zbkeyw-28950-210000.html",
+        "decision": "excluded",
+        "reason": "转载目录有编号和时刻。兵器采购门户公开原件未取得。"
+      },
+      {
+        "buyer": "莆田学院",
+        "title": "核磁共振波谱仪（采购包1）结果",
+        "date": "2026-12-29",
+        "stage": "中标",
+        "project_no": "[350301]zhx[GK]2026007",
+        "url": null,
+        "candidate_url": "https://www.arrbid.com/biddetail/2026-4528F4133DBB42CF8F69B822ECFA8220.html",
+        "decision": "excluded",
+        "reason": "转载结果和代理索引一致，福建政府采购原件未取得；历史原招标为不同阶段。"
+      },
+      {
+        "buyer": "云南大学",
+        "title": "600 MHz 核磁低温探头采购合同",
+        "date": "2026-12-29",
+        "stage": "合同",
+        "project_no": "YNZC2026-G1-06924-YNZZ-0762",
+        "url": null,
+        "candidate_url": "https://www.bidcenter.com.cn/newssearchzb-263653554.html",
+        "decision": "excluded",
+        "reason": "仅有转载合同线索，云南官方原件未取得，较早中标不能代作合同。"
+      },
+      {
+        "buyer": "云南中医药大学",
+        "title": "设备更新采购意向",
+        "date": "2026-12-29",
+        "stage": "意向",
+        "project_no": null,
+        "url": null,
+        "candidate_url": "https://www.ixbang.com/bid/detail/25F697E17D63873E0E9FBAE962188E5D.html",
+        "decision": "excluded",
+        "reason": "复查采购入口和转载，未取得混合科仪包的官方原文及核磁配置。"
+      },
+      {
+        "buyer": "中国科学院南京土壤研究所",
+        "title": "高性能低场核磁共振分析系统",
+        "date": "2026-12-09",
+        "stage": "原招标",
+        "project_no": "OITC-G260364079",
+        "url": "https://www.oitccas.com/pages/tender_online_info.html?FormNo=ZBLX26120164",
+        "candidate_url": "https://www.instrument.com.cn/event/bid/t170797.html",
+        "decision": "excluded",
+        "reason": "代理公开单据 ZBLX26120164 返回原招标，12 月 30 日是开标，未见新中标原件。"
+      },
+      {
+        "buyer": "中国科学院过程工程研究所",
+        "title": "多频率 EPR 二次项目",
+        "date": "2026-12-25",
+        "stage": "更正线索",
+        "project_no": "OITC-G260571726",
+        "url": null,
+        "candidate_url": "https://www.bidcenter.com.cn/news-462180557-6.html",
+        "decision": "excluded",
+        "reason": "更正线索早于窗口。代理公开单据 ZBLX26110548 仍显示原招标正文，列表开标日不是新增公告。"
+      },
+      {
+        "buyer": "上海交通大学桐乡高等研究院",
+        "title": "600 MHz 液体 NMR 第二轮国际招标",
+        "date": "2026-12-28",
+        "stage": "招标",
+        "project_no": "0773-2641SHHW0067",
+        "url": "https://www.ebnew.com/businessShow/711274293.html",
+        "candidate_url": "https://www.arrbid.com/biddetail/2026-54B0165047854AF0BAEBE8CAF4E8F999.html",
+        "decision": "excluded",
+        "reason": "与 12 月 29 日日报已报道阶段和项目号相同。"
+      },
+      {
+        "buyer": "中国石化胜利油田分公司",
+        "title": "长岩心原位核磁系统招标结果",
+        "date": "2026-12-28",
+        "stage": "中标",
+        "project_no": "NWZ261019-3701-140856",
+        "url": "https://ec.sinopec.com/f/supp/notice/bidNotice.do?id=3B9D0CEE87D2CA7C11A570F0E7C7A30B",
+        "candidate_url": "https://ec.sinopec.com/f/supp/notice/bidNotice.do?id=3B9D0CEE87D2CA7C11A570F0E7C7A30B",
+        "decision": "excluded",
+        "reason": "1 月 1 日已刊同一原文和阶段。"
+      },
+      {
+        "buyer": "中天合创能源有限责任公司",
+        "title": "20 MHz 核磁共振波谱仪",
+        "date": "2026-12-25",
+        "stage": "招标",
+        "project_no": "NWZ261230-3833-150584",
+        "url": null,
+        "candidate_url": "https://ec.sinopec.com/f/supp/notice/bidNotice.do?id=5B84083BD829D3210DCEB404D1AB51F2",
+        "decision": "excluded",
+        "reason": "12 月 25 日原招标超出窗口。12 月 31 日为招标文件出售截止，未见新采购节点。"
+      },
+      {
+        "buyer": "复旦大学",
+        "title": "台式 EPR 第二次快速交易",
+        "date": "2026-12-25",
+        "stage": "招标",
+        "project_no": "HW2026120801",
+        "url": "https://xxgk.fudan.edu.cn/5d/27/c13508a810279/page.htm",
+        "candidate_url": "https://xxgk.fudan.edu.cn/5d/27/c13508a810279/page.htm",
+        "decision": "excluded",
+        "reason": "12 月 26 日已报道，1 月 5 日是响应截止。"
+      },
+      {
+        "buyer": "温州医科大学",
+        "title": "400 MHz NMR 废标",
+        "date": "2026-12-25",
+        "stage": "废标",
+        "project_no": "330000263030070000750-WMU-2026ZB986",
+        "url": "https://www.wmu.edu.cn/info/1324/119462.htm",
+        "candidate_url": "https://www.wmu.edu.cn/info/1324/119462.htm",
+        "decision": "excluded",
+        "reason": "1 月 1 日已刊同一阶段。"
+      },
+      {
+        "buyer": "Oak Ridge National Laboratory",
+        "title": "台式 NMR 询价",
+        "date": "2026-12-04",
+        "stage": "询价",
+        "project_no": "PR513752",
+        "url": null,
+        "candidate_url": "https://sam.gov/workspace/contract/opp/00eed76f11b446108cab6f6aac311c8f/view",
+        "decision": "excluded",
+        "reason": "初次公开时间超窗，未核到窗口内新阶段。"
+      },
+      {
+        "buyer": "大连海洋大学",
+        "title": "养殖科研用核磁成像分析系统结果",
+        "date": "2026-12-22",
+        "stage": "结果",
+        "project_no": null,
+        "url": null,
+        "candidate_url": "https://www.bidcenter.com.cn/news-461497386-4.html",
+        "decision": "excluded",
+        "reason": "结果线索提示日期在窗口前，另需区分科研低场谱学与仅成像配置。"
+      }
+    ]
+  },
+  "validation": {
+    "canonical_data": "pass (135 issues, 1225 items)",
+    "build": "pass",
+    "search": "pass",
+    "procurement": "pass (7 tests)",
+    "build_tests": "pass (1 test)",
+    "html_json_parity": "pass (10 ordered items, dates, full summaries and meanings, source URLs, one final procurement notice)",
+    "public_verification": "pending"
+  },
+  "deployment": {
+    "status": "pending_github"
+  },
+  "final_review_status": "approved"
+}
